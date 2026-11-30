@@ -25581,8 +25581,8 @@
     "seats": "5 commissioners. Each must live in their district, but every Pasco voter votes on every seat. The 5 School Board members are elected the same way, on a nonpartisan ballot.",
     "financeUrl": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=pasco&el=38",
     "ballotResults": {
-     "status": "unofficial",
-     "updated": "2026-11-30T04:30:13Z",
+     "status": "official",
+     "updated": "2026-11-30T13:36:34Z",
      "url": "https://enr.electionsfl.org/PAS/4085/Summary/",
      "races": [
       {
@@ -32409,10 +32409,10 @@
     {
      "id": "coward",
      "name": "Kimberly D. Coward",
-     "office": "Candidate, School Board",
+     "office": "School Board Member",
      "district": "1",
      "seatType": "Countywide vote, district residency, nonpartisan",
-     "status": "open",
+     "status": "incumbent",
      "race": "sb-d1",
      "nonpartisan": true,
      "finance": {
@@ -32628,6 +32628,11 @@
       "through": "2026-10-29",
       "source": "soe-itemized"
      },
+     "seatedAfter": {
+      "race": "sb-d1",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": null,
@@ -32738,6 +32743,7 @@
       }
      },
      "required": [
+      "inOfficeSince",
       "raised",
       "promises"
      ],
@@ -32789,10 +32795,10 @@
     {
      "id": "geiger",
      "name": "Matt Geiger",
-     "office": "Candidate, School Board",
+     "office": "School Board Member",
      "district": "3",
      "seatType": "Countywide vote, district residency, nonpartisan",
-     "status": "open",
+     "status": "incumbent",
      "race": "sb-d3",
      "nonpartisan": true,
      "finance": {
@@ -33000,6 +33006,11 @@
       "through": "2026-10-26",
       "source": "soe-itemized"
      },
+     "seatedAfter": {
+      "race": "sb-d3",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": null,
@@ -33113,6 +33124,7 @@
       }
      },
      "required": [
+      "inOfficeSince",
       "raised",
       "promises"
      ],
@@ -33995,7 +34007,7 @@
       "soe-jobs"
      ],
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 122,
       "precincts": 122,
       "total": 236503,
@@ -34017,7 +34029,7 @@
       ],
       "counted": true,
       "leader": "weightman",
-      "updated": "2026-11-30T04:30:13Z",
+      "updated": "2026-11-30T13:36:34Z",
       "source": "enr-2026g"
      }
     },
@@ -34055,7 +34067,7 @@
       "tbt-sb-pri"
      ],
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 122,
       "precincts": 122,
       "total": 210280,
@@ -34077,7 +34089,7 @@
       ],
       "counted": true,
       "leader": "coward",
-      "updated": "2026-11-30T04:30:13Z",
+      "updated": "2026-11-30T13:36:34Z",
       "source": "enr-2026g"
      }
     },
@@ -34098,7 +34110,7 @@
       "tbt-sb-pri"
      ],
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 122,
       "precincts": 122,
       "total": 209105,
@@ -34120,7 +34132,7 @@
       ],
       "counted": true,
       "leader": "geiger",
-      "updated": "2026-11-30T04:30:13Z",
+      "updated": "2026-11-30T13:36:34Z",
       "source": "enr-2026g"
      }
     },
@@ -34941,7 +34953,7 @@
     "single": 59,
     "unverified": 26,
     "conflict": 0,
-    "unknown": 3
+    "unknown": 5
    }
   },
   "hernando": {
@@ -162413,8 +162425,8 @@
      "2022": 27
     },
     "ballotResults": {
-     "status": "unofficial",
-     "updated": "2026-11-30T04:30:11Z",
+     "status": "official",
+     "updated": "2026-11-30T13:36:33Z",
      "url": "https://enr.electionsfl.org/LEE/4111/Summary/",
      "races": [
       {
@@ -166570,13 +166582,18 @@
     {
      "id": "cecilpendergrass",
      "name": "Cecil L Pendergrass",
-     "office": "Candidate, County Commission",
-     "status": "open",
+     "office": "County Commissioner",
+     "status": "incumbent",
      "district": "2",
      "race": "bcc-d2",
      "finance": {
       "voterfocusId": "2235",
       "status": "Active- Elected"
+     },
+     "seatedAfter": {
+      "race": "bcc-d2",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
      },
      "facts": {
       "party": {
@@ -166680,6 +166697,7 @@
      },
      "required": [
       "party",
+      "inOfficeSince",
       "raised",
       "promises"
      ],
@@ -169882,8 +169900,8 @@
     {
      "id": "jordan",
      "name": "Debbie Jordan",
-     "office": "Candidate, School Board",
-     "status": "open",
+     "office": "School Board Member",
+     "status": "incumbent",
      "district": "4",
      "race": "sb-d4",
      "finance": {
@@ -170061,6 +170079,11 @@
       "through": "2026-10-29",
       "source": "soe-itemized"
      },
+     "seatedAfter": {
+      "race": "sb-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": null,
@@ -170162,6 +170185,7 @@
       }
      },
      "required": [
+      "inOfficeSince",
       "raised",
       "promises"
      ],
@@ -170182,8 +170206,8 @@
     {
      "id": "johnson",
      "name": "Crystal Johnson",
-     "office": "Candidate, School Board",
-     "status": "open",
+     "office": "School Board Member",
+     "status": "incumbent",
      "district": "5",
      "race": "sb-d5",
      "finance": {
@@ -170254,6 +170278,11 @@
       "prior": 0,
       "through": "2026-09-28",
       "source": "soe-itemized"
+     },
+     "seatedAfter": {
+      "race": "sb-d5",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
      },
      "facts": {
       "party": {
@@ -170356,6 +170385,7 @@
       }
      },
      "required": [
+      "inOfficeSince",
       "raised",
       "promises"
      ],
@@ -171853,7 +171883,7 @@
      "onNovBallot": false,
      "decided": "Cecil L Pendergrass (elected)",
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 99,
       "precincts": 99,
       "total": 298213,
@@ -171875,7 +171905,7 @@
       ],
       "counted": true,
       "leader": "cecilpendergrass",
-      "updated": "2026-11-30T04:30:11Z",
+      "updated": "2026-11-30T13:36:33Z",
       "source": "enr-2026g"
      }
     },
@@ -171894,7 +171924,7 @@
      "onNovBallot": false,
      "decided": "Brian Hamman (elected)",
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 99,
       "precincts": 99,
       "total": 286264,
@@ -171916,7 +171946,7 @@
       ],
       "counted": true,
       "leader": "hamman",
-      "updated": "2026-11-30T04:30:11Z",
+      "updated": "2026-11-30T13:36:33Z",
       "source": "enr-2026g"
      }
     },
@@ -171967,7 +171997,7 @@
      "onNovBallot": false,
      "decided": "Debbie Jordan (elected)",
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 17,
       "precincts": 17,
       "total": 42446,
@@ -171989,7 +172019,7 @@
       ],
       "counted": true,
       "leader": "jordan",
-      "updated": "2026-11-30T04:30:11Z",
+      "updated": "2026-11-30T13:36:33Z",
       "source": "enr-2026g"
      }
     },
@@ -172009,7 +172039,7 @@
      "onNovBallot": false,
      "decided": "Crystal Johnson (elected)",
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 17,
       "precincts": 17,
       "total": 40471,
@@ -172031,7 +172061,7 @@
       ],
       "counted": true,
       "leader": "johnson",
-      "updated": "2026-11-30T04:30:11Z",
+      "updated": "2026-11-30T13:36:33Z",
       "source": "enr-2026g"
      }
     },
@@ -172090,7 +172120,7 @@
     "single": 31,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 23
+    "unknown": 26
    }
   },
   "leon": {
@@ -310195,8 +310225,8 @@
      "2022": 92
     },
     "ballotResults": {
-     "status": "unofficial",
-     "updated": "2026-11-30T04:30:14Z",
+     "status": "official",
+     "updated": "2026-11-30T13:36:34Z",
      "url": "https://enr.electionsfl.org/SEM/4119/Summary/",
      "races": [
       {
@@ -313341,13 +313371,18 @@
     {
      "id": "charlinesantos",
      "name": "Charline L. Santos",
-     "office": "Candidate, County Commission",
-     "status": "open",
+     "office": "County Commissioner",
+     "status": "incumbent",
      "district": "4",
      "race": "bcc-d4",
      "finance": {
       "voterfocusId": "785",
       "status": "Active- Elected"
+     },
+     "seatedAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
      },
      "facts": {
       "party": {
@@ -313455,6 +313490,7 @@
      },
      "required": [
       "party",
+      "inOfficeSince",
       "raised",
       "promises"
      ],
@@ -315118,7 +315154,7 @@
      "onNovBallot": false,
      "decided": "Charline L. Santos (elected)",
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 82,
       "precincts": 82,
       "total": 192414,
@@ -315140,7 +315176,7 @@
       ],
       "counted": true,
       "leader": "charlinesantos",
-      "updated": "2026-11-30T04:30:14Z",
+      "updated": "2026-11-30T13:36:34Z",
       "source": "enr-2026g"
      }
     },
@@ -315229,7 +315265,7 @@
     "single": 29,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 14
+    "unknown": 15
    }
   },
   "sumter": {
@@ -319070,6 +319106,13 @@
      "tier": 1,
      "accessed": "2026-11-29"
     },
+    "wcjb-suw-d2-recount": {
+     "title": "Suwannee County commission candidate wins race by 1 vote after recount",
+     "url": "https://www.wctv.tv/2026/11/10/suwannee-county-commission-candidate-wins-race-by-1-vote-after-recount/",
+     "publisher": "WCJB / WCTV",
+     "tier": 4,
+     "date": "2026-11-10"
+    },
     "soe-itemized": {
      "title": "Itemized campaign contribution reports, 2026 election",
      "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=suwannee&el=29",
@@ -321367,6 +321410,12 @@
      ],
      "onNovBallot": false,
      "decided": "Shea Deloach (elected)",
+     "recount": {
+      "text": "The county recounted this race on Nov 10. News reports say the recount first came out tied, then officials found one uncounted ballot; the county's count shown here has Walter Shea DeLoach one vote ahead of Stefan Blue.",
+      "sources": [
+       "wcjb-suw-d2-recount"
+      ]
+     },
      "results": {
       "status": "unofficial",
       "reported": 2,
@@ -536445,6 +536494,24 @@
    "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
    "why": "Each county's own results page says its results are official, but in a message box our reader did not check. Lake's page says its canvassing board filed official results with the state on Nov 13. Counties whose pages don't say official still show \"unofficial\".",
    "source": "https://enr.electionsfl.org/HIL/4074/Summary/"
+  },
+  {
+   "date": "2026-11-30",
+   "county": null,
+   "subject": "Results status in Lee, Pasco and Seminole counties",
+   "before": "Labeled \"unofficial\".",
+   "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
+   "why": "Each county's elections office has published that its canvassing board certified the Nov 3 results: Lee (press release, Nov 17), Seminole (Nov 13 notice) and Pasco (post-certification audit report signed by the canvassing board on Nov 16). Their results pages don't say so, which is why our reader missed it.",
+   "source": "https://www.pascovotes.gov/Documents/News/2026Gen_Audit.pdf"
+  },
+  {
+   "date": "2026-11-30",
+   "county": "suwannee",
+   "subject": "Suwannee County Commission, District 2",
+   "before": "\"Close enough for a recount ... We'll show any new count as soon as the county posts it.\"",
+   "after": "Says the county recounted the race on Nov 10 and that the county's count has Walter Shea DeLoach one vote ahead of Stefan Blue.",
+   "why": "The recount had already happened; the page still read as if it might.",
+   "source": "https://www.wctv.tv/2026/11/10/suwannee-county-commission-candidate-wins-race-by-1-vote-after-recount/"
   }
  ],
  "zips": {

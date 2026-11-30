@@ -1,0 +1,22 @@
+{
+ "_about": "What happened in races within recount range, for counties on the automatic setup. Applied by pipeline/bootstrap.py on every rebuild, so the race page explains the recount instead of saying one may be coming. Reviewed counties keep this in their own seed file.",
+ "counties": {
+  "suwannee": {
+   "sources": {
+    "wcjb-suw-d2-recount": {
+     "title": "Suwannee County commission candidate wins race by 1 vote after recount",
+     "url": "https://www.wctv.tv/2026/11/10/suwannee-county-commission-candidate-wins-race-by-1-vote-after-recount/",
+     "publisher": "WCJB / WCTV",
+     "tier": 4,
+     "date": "2026-11-10"
+    }
+   },
+   "races": {
+    "bcc-d2": {
+     "text": "The county recounted this race on Nov 10. News reports say the recount first came out tied, then officials found one uncounted ballot; the county's count shown here has Walter Shea DeLoach one vote ahead of Stefan Blue.",
+     "sources": ["wcjb-suw-d2-recount"]
+    }
+   }
+  }
+ }
+}

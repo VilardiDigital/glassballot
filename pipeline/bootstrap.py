@@ -246,6 +246,21 @@ def apply_decided(k: str, seed: dict) -> None:
         race["sources"] = [*race.get("sources", []), src["id"]] if src["id"] not in race.get("sources", []) else race["sources"]
 
 
+def apply_recounts(k: str, seed: dict) -> None:
+    """Recount outcomes for close races (data/recounts_2026.json), each with a source."""
+    f = ROOT / "data" / "recounts_2026.json"
+    d = json.loads(f.read_text())["counties"].get(k) if f.exists() else None
+    if not d:
+        return
+    for race in seed["races"]:
+        x = d["races"].get(race["id"])
+        if not x:
+            continue
+        for sid in x["sources"]:
+            seed["sources"][sid] = d["sources"][sid]
+        race["recount"] = {"text": x["text"], "sources": list(x["sources"])}
+
+
 def run(k: str, cfg: dict) -> str:
     out = ROOT / "data" / f"seed_{k}.json"
     if out.exists() and not json.loads(out.read_text()).get("county", {}).get("auto"):
@@ -254,6 +269,7 @@ def run(k: str, cfg: dict) -> str:
     if not seed["races"]:
         return f"{k}: no races found; kept the last version"
     apply_decided(k, seed)
+    apply_recounts(k, seed)
     out.write_text(json.dumps(seed, indent=1, ensure_ascii=False))
     return f"{k}: {len(seed['people'])} people, {len(seed['races'])} races, {sum(1 for p in seed['people'] if p.get('status') == 'incumbent')} commissioners (automatic)"
 

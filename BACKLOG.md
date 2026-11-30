@@ -50,18 +50,24 @@ Around elections it is a ballot guide, then a results guide.
       canvassing board filed official results Nov 13; `"certified": true` in data/enr_ids.json). 41 winners were
       seated; logged on /corrections. Still "unofficial" because their pages say nothing either way (or Baker, which
       still says "UNOFFICIAL"): alachua, baker, bay, bradford, calhoun, charlotte, columbia, desoto, escambia,
-      franklin, gadsden, gilchrist, glades, gulf, hardee, hendry, highlands, holmes, lafayette, lee, liberty,
-      okeechobee, pasco, sarasota, seminole, suwannee, union, wakulla, walton, washington. For each, confirm on the
+      franklin, gadsden, gilchrist, glades, gulf, hardee, hendry, highlands, holmes, lafayette, liberty,
+      okeechobee, sarasota, suwannee, union, wakulla, walton, washington. For each, confirm on the
       county Supervisor of Elections' own site (canvass/certification notice or official results PDF), then set
-      `"certified": true` with a `certifiedNote` naming the source. Pasco first (Tampa Bay).
-      Pasco lead: pascovotes.gov posted "2026 General Election - Post-Election Certification Voting System Audit"
-      on Nov 16 (Documents/News/2026Gen_Audit.pdf), but the PDF didn't open from the browser or the cloud; read it
-      or find the canvassing board's certificate before marking Pasco certified.
+      `"certified": true` with a `certifiedNote` naming the source.
+      Done Nov 30: Pasco (canvassing board's signed post-certification audit report, Nov 16; the PDF opens in the
+      browser now), Lee (SOE press release Nov 17) and Seminole (SOE notice Nov 13). Logged on /corrections.
+      Leads: WGCU (Nov 17) reports Charlotte, Sarasota, DeSoto, Okeechobee, Glades, Highlands and Hendry also
+      certified, but news isn't enough; find each SOE's own notice. sarasotavotes.gov's News Flash had nothing.
 - [x] **Pinellas School Board D3 recount.** No recount: Dawn Peters told the elections office she would not contest
       (Tampa Bay Times, Nov 4). The race page now says so. Official margin: 751 votes (0.21%).
 - [x] **Seats missing from county results (14).** All 14 were settled in the Aug 18 primary. Winners and sources
       (each county's primary results on enr.electionsfl.org) are in data/decided_2026.json, which pipeline/bootstrap.py
       applies on every nightly rebuild, so the automatic counties keep them. Logged on /corrections.
+- [x] **Suwannee County Commission D2 recount.** Done Nov 30: the race page said a recount might come; it was held
+      Nov 10 (DeLoach by 1 vote). New data/recounts_2026.json holds recount outcomes for automatic counties and
+      pipeline/bootstrap.py applies it on every rebuild. Logged on /corrections.
+- [ ] **Other races in recount range.** Check every race the site flags "Close enough for a recount" (margin 0.5% or
+      less) for a recount or a written decline, and add it to data/recounts_2026.json (or the reviewed seed).
 - [ ] **Results readers for 5 counties** whose results sites we can't read yet: broward, escambia, martin, osceola,
       volusia. Find each Supervisor of Elections' results system and add it to data/enr_ids.json and
       pipeline/sources/results.py.
@@ -112,3 +118,7 @@ Each weekly check-in adds one short dated line here: what it checked, what it fi
   "districts pull failed" (state TLS) only. Found most counties' "Official Results" sat in a box the reader skipped;
   fixed it, so 33 counties now read official and 41 certified winners are seated (Hillsborough, Hernando and others).
   30 counties still need certification confirmed by hand. Oct builds: 93; Nov so far: 136.
+- 2026-11-30: All nightly and results runs green Nov 23 to 30 (Nov 30 nightly not yet run at check time). Expected
+  "pinellas pull failed" (GitHub blocked) and "districts pull failed" (state TLS) only. Live site loads, Pasco,
+  Hillsborough, Hernando updated Nov 29, Pinellas Nov 27. Confirmed certification for Pasco, Lee and Seminole on
+  their SOE sites (27 counties left). Suwannee D2 page now explains the Nov 10 recount. Nov builds: 158; repo public.

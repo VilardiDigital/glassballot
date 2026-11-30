@@ -131,5 +131,23 @@
   "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
   "why": "Each county's own results page says its results are official, but in a message box our reader did not check. Lake's page says its canvassing board filed official results with the state on Nov 13. Counties whose pages don't say official still show \"unofficial\".",
   "source": "https://enr.electionsfl.org/HIL/4074/Summary/"
+ },
+ {
+  "date": "2026-11-30",
+  "county": null,
+  "subject": "Results status in Lee, Pasco and Seminole counties",
+  "before": "Labeled \"unofficial\".",
+  "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
+  "why": "Each county's elections office has published that its canvassing board certified the Nov 3 results: Lee (press release, Nov 17), Seminole (Nov 13 notice) and Pasco (post-certification audit report signed by the canvassing board on Nov 16). Their results pages don't say so, which is why our reader missed it.",
+  "source": "https://www.pascovotes.gov/Documents/News/2026Gen_Audit.pdf"
+ },
+ {
+  "date": "2026-11-30",
+  "county": "suwannee",
+  "subject": "Suwannee County Commission, District 2",
+  "before": "\"Close enough for a recount ... We'll show any new count as soon as the county posts it.\"",
+  "after": "Says the county recounted the race on Nov 10 and that the county's count has Walter Shea DeLoach one vote ahead of Stefan Blue.",
+  "why": "The recount had already happened; the page still read as if it might.",
+  "source": "https://www.wctv.tv/2026/11/10/suwannee-county-commission-candidate-wins-race-by-1-vote-after-recount/"
  }
 ]

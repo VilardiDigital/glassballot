@@ -514,7 +514,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4111
+  "general": 4111,
+  "certified": true,
+  "certifiedNote": "Lee County Supervisor of Elections press release, Nov 17, 2026: '2026 general election results certified and post-election audit completed'; the canvassing board certified official results Nov 13 (lee.vote/CivicAlerts.aspx?AID=54). Checked 2026-11-30."
  },
  "leon": {
   "code": "LEO",
@@ -736,7 +738,9 @@
    ]
   ],
   "primary": 4045,
-  "general": 4085
+  "general": 4085,
+  "certified": true,
+  "certifiedNote": "Pasco County Supervisor of Elections, 'Voting System Post-Election Audit Report' (form DS-DE 107), signed by the three canvassing board members on 11/16/2026 (pascovotes.gov/Documents/News/2026Gen_Audit.pdf). Florida law has this audit start after the county certifies the election (s. 101.591). Checked 2026-11-30."
  },
  "polk": {
   "code": "POL",
@@ -842,7 +846,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4119
+  "general": 4119,
+  "certified": true,
+  "certifiedNote": "Seminole County Supervisor of Elections, Nov 13, 2026: 'Seminole County Canvassing Board Certifies Official Results of 2026 General Election' (voteseminole.gov/news/seminole-county-certifies-2026-general-election-results-audit-confirms-99-9984-accuracy/). Checked 2026-11-30."
  },
  "sumter": {
   "code": "SUM",
