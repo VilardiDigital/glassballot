@@ -440,8 +440,8 @@ function countingNote(r) {
 function recountNote(x, r) {
   const c = x.candidates; if (!x.counted || !x.total || c.length < 2) return "";
   const m = (c[0].votes - c[1].votes) / x.total * 100; if (m > 0.5) return "";
-  if (r && r.recount && r.recount.text) return `<p class="notice small" style="margin:4px 0"><span><b>Within recount range.</b> The gap is ${(c[0].votes - c[1].votes).toLocaleString()} votes (${m.toFixed(2)}%). ${esc(r.recount.text)} ${srcLinks(r.recount.sources)}</span></p>`;
-  return `<p class="notice small" style="margin:4px 0"><span><b>Close enough for a recount.</b> The gap is ${(c[0].votes - c[1].votes).toLocaleString()} votes (${m.toFixed(2)}%). Florida law calls for a machine recount when the margin is 0.5% or less${m <= 0.25 ? ", and a hand review of over- and undervotes at 0.25% or less" : ""}, unless the trailing candidate declines in writing. We'll show any new count as soon as the county posts it.</span></p>`;
+  if (r && r.recount && r.recount.text) return `<p class="notice small" style="margin:4px 0"><span><b>Within recount range.</b> The gap is ${(c[0].votes - c[1].votes).toLocaleString()} vote${c[0].votes - c[1].votes === 1 ? "" : "s"} (${m.toFixed(2)}%). ${esc(r.recount.text)} ${srcLinks(r.recount.sources)}</span></p>`;
+  return `<p class="notice small" style="margin:4px 0"><span><b>Close enough for a recount.</b> The gap is ${(c[0].votes - c[1].votes).toLocaleString()} vote${c[0].votes - c[1].votes === 1 ? "" : "s"} (${m.toFixed(2)}%). Florida law calls for a machine recount when the margin is 0.5% or less${m <= 0.25 ? ", and a hand review of over- and undervotes at 0.25% or less" : ""}, unless the trailing candidate declines in writing. We'll show any new count as soon as the county posts it.</span></p>`;
 }
 const NOT_IN_RESULTS = "This seat isn't in the county's Nov 3 results, so it was most likely settled in the August primary or had only one qualified candidate. We're checking and will update this page.";
 function resultsBlock(r, big) {
