@@ -1,55 +1,80 @@
 {
- "pulledAt": "2026-11-30T22:39:48Z",
+ "pulledAt": "2026-12-02T07:03:20Z",
  "totals": {
-  "meetings": 25,
-  "meetingsWithRollCalls": 23,
-  "items": 401,
-  "rollCalls": 393,
-  "splitRollCalls": 14
+  "meetings": 26,
+  "meetingsWithRollCalls": 24,
+  "items": 415,
+  "rollCalls": 407,
+  "splitRollCalls": 15
  },
  "stats": {
   "crimi": {
-   "aye": 22,
+   "aye": 36,
    "nay": 1,
    "absent": 0,
    "abstain": 0,
-   "meetingsHeld": 1,
+   "meetingsHeld": 2,
    "meetingsMissed": 0
   },
   "bairstow": {
-   "aye": 22,
+   "aye": 36,
    "nay": 1,
    "absent": 0,
    "abstain": 0,
-   "meetingsHeld": 1,
+   "meetingsHeld": 2,
    "meetingsMissed": 0
   },
   "curry": {
-   "aye": 375,
-   "nay": 6,
+   "aye": 388,
+   "nay": 7,
    "absent": 2,
    "abstain": 0,
-   "meetingsHeld": 23,
+   "meetingsHeld": 24,
    "meetingsMissed": 1
   },
   "stone": {
-   "aye": 384,
+   "aye": 398,
    "nay": 4,
    "absent": 5,
    "abstain": 0,
-   "meetingsHeld": 23,
+   "meetingsHeld": 24,
    "meetingsMissed": 0
   },
   "mcclain": {
-   "aye": 385,
+   "aye": 399,
    "nay": 7,
    "absent": 1,
    "abstain": 0,
-   "meetingsHeld": 23,
+   "meetingsHeld": 24,
    "meetingsMissed": 0
   }
  },
  "splitVotes": [
+  {
+   "item": 206708,
+   "ev": 3632,
+   "date": "2026-12-01",
+   "file": "2026-24919",
+   "topic": "other",
+   "result": "Motion passed 4 to 1",
+   "yes": [
+    "bairstow",
+    "crimi",
+    "mcclain",
+    "stone"
+   ],
+   "no": [
+    "curry"
+   ],
+   "mover": "stone",
+   "seconder": "mcclain",
+   "officialTitle": "Request for Release of Lien on Code Enforcement Case Number 959793, Parcel Number 3578-014-022; Site Address 4765 SW 108th Place, Ocala, FL  34476",
+   "motion": "Motion by Commissioner Stone, second by Chairman McClain, to approve agenda item 9.1. The motion carried 4 / 1.",
+   "headline": "Request for Release of Lien on Code Enforcement Case Number 959793, Parcel Number 3578-014-022; Site Address 4765 SW 108",
+   "inShort": null,
+   "needsReview": true,
+   "minutesNote": "Reduce to administrative costs of $2,070.50 and waive Code Enforcement Board lien."
+  },
   {
    "item": 205707,
    "ev": 3580,
@@ -402,6 +427,7 @@
   "3379": "https://marionfl.legistar.com/MeetingDetail.aspx?ID=3379&GUID=FB6743AA-F708-4ACD-9220-EFBD6146DDF1",
   "3378": "https://marionfl.legistar.com/MeetingDetail.aspx?ID=3378&GUID=D38A4E1E-3C62-4905-BBC9-87C9328BB161",
   "3579": "https://marionfl.legistar.com/MeetingDetail.aspx?ID=3579&GUID=2083F06E-841A-4015-9A01-5B022F0ACFCF",
-  "3580": "https://marionfl.legistar.com/MeetingDetail.aspx?ID=3580&GUID=8B17FDEF-78EF-49B3-A0B7-2E6871BDFE8B"
+  "3580": "https://marionfl.legistar.com/MeetingDetail.aspx?ID=3580&GUID=8B17FDEF-78EF-49B3-A0B7-2E6871BDFE8B",
+  "3632": "https://marionfl.legistar.com/MeetingDetail.aspx?ID=3632&GUID=CB137197-80C4-4FEA-8E93-6E97FEBBF9EC"
  }
 }

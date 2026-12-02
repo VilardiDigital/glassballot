@@ -1,43 +1,51 @@
 {
- "pulledAt": "2026-11-30T22:43:27Z",
+ "pulledAt": "2026-12-02T07:04:41Z",
  "totals": {
-  "meetings": 21,
-  "meetingsWithRollCalls": 21,
-  "items": 1091,
-  "rollCalls": 1089,
+  "meetings": 22,
+  "meetingsWithRollCalls": 22,
+  "items": 1141,
+  "rollCalls": 1139,
   "splitRollCalls": 10
  },
  "stats": {
   "troutman": {
-   "aye": 1074,
+   "aye": 1124,
    "nay": 1,
    "absent": 14,
    "abstain": 0,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
    "meetingsMissed": 1
   },
   "wilson": {
-   "aye": 1085,
+   "aye": 1135,
    "nay": 2,
    "absent": 1,
    "abstain": 1,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
    "meetingsMissed": 0
   },
   "braswell": {
-   "aye": 1086,
+   "aye": 1136,
    "nay": 3,
    "absent": 0,
    "abstain": 0,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
+   "meetingsMissed": 0
+  },
+  "arroyo": {
+   "aye": 50,
+   "nay": 0,
+   "absent": 0,
+   "abstain": 0,
+   "meetingsHeld": 1,
    "meetingsMissed": 0
   },
   "scott": {
-   "aye": 1084,
+   "aye": 1134,
    "nay": 5,
    "absent": 0,
    "abstain": 0,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
    "meetingsMissed": 0
   }
  },
@@ -304,6 +312,7 @@
   "1811": "https://polkcountyfl.legistar.com/MeetingDetail.aspx?ID=1811&GUID=5124A0A9-91B1-4FC2-BAEC-95B3FBE0F6AC",
   "1810": "https://polkcountyfl.legistar.com/MeetingDetail.aspx?ID=1810&GUID=644DEE15-0341-40EF-91F0-0039E45461F8",
   "1809": "https://polkcountyfl.legistar.com/MeetingDetail.aspx?ID=1809&GUID=0F792150-10AC-404D-B0D1-4E618EB4CB34",
-  "1829": "https://polkcountyfl.legistar.com/MeetingDetail.aspx?ID=1829&GUID=64C390F4-6621-4298-A59E-71EA7739E6F3"
+  "1829": "https://polkcountyfl.legistar.com/MeetingDetail.aspx?ID=1829&GUID=64C390F4-6621-4298-A59E-71EA7739E6F3",
+  "1831": "https://polkcountyfl.legistar.com/MeetingDetail.aspx?ID=1831&GUID=AAFB24E9-DA13-4E07-A87C-9D2A21742B12"
  }
 }
