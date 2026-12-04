@@ -2,54 +2,54 @@
  "source": "Hernando County Legistar",
  "api": "https://webapi.legistar.com/v1/hernandocountyfl",
  "calendarUrl": "https://hernandocountyfl.legistar.com/Calendar.aspx",
- "pulledAt": "2026-12-03T11:39:41Z",
+ "pulledAt": "2026-12-04T18:01:47Z",
  "scope": "Nov 19, 2024",
  "totals": {
   "meetings": 80,
-  "meetingsWithRollCalls": 75,
-  "items": 1917,
-  "rollCalls": 1907,
+  "meetingsWithRollCalls": 76,
+  "items": 1924,
+  "rollCalls": 1914,
   "splitRollCalls": 79
  },
  "stats": {
   "amsler": {
-   "aye": 1835,
+   "aye": 1842,
    "nay": 31,
    "absent": 41,
    "abstain": 0,
-   "meetingsHeld": 75,
+   "meetingsHeld": 76,
    "meetingsMissed": 3
   },
   "champion": {
-   "aye": 1775,
+   "aye": 1782,
    "nay": 36,
    "absent": 96,
    "abstain": 0,
-   "meetingsHeld": 75,
+   "meetingsHeld": 76,
    "meetingsMissed": 5
   },
+  "birren": {
+   "aye": 43,
+   "nay": 0,
+   "absent": 4,
+   "abstain": 0,
+   "meetingsHeld": 2,
+   "meetingsMissed": 0
+  },
   "allocco": {
-   "aye": 1836,
+   "aye": 1843,
    "nay": 22,
    "absent": 49,
    "abstain": 0,
-   "meetingsHeld": 75,
+   "meetingsHeld": 76,
    "meetingsMissed": 1
   },
-  "birren": {
-   "aye": 39,
-   "nay": 0,
-   "absent": 1,
-   "abstain": 0,
-   "meetingsHeld": 1,
-   "meetingsMissed": 0
-  },
   "holcomb": {
-   "aye": 38,
+   "aye": 45,
    "nay": 1,
    "absent": 1,
    "abstain": 0,
-   "meetingsHeld": 1,
+   "meetingsHeld": 2,
    "meetingsMissed": 0
   },
   "campbell": {

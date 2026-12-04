@@ -1,7 +1,7 @@
 {
  "county": "hardee",
  "url": "https://enr.electionsfl.org/HAR/4063/Summary/",
- "pulledAt": "2026-12-03T11:37:06Z",
+ "pulledAt": "2026-12-04T17:59:20Z",
  "status": "unofficial",
  "updated": null,
  "races": [],
@@ -14,14 +14,14 @@
     {
      "name": "Ashley Moody",
      "party": "REP",
-     "pct": 68.03,
+     "pct": 68.01,
      "votes": 4104
     },
     {
      "name": "Angie Nixon",
      "party": "DEM",
-     "pct": 30.76,
-     "votes": 1856
+     "pct": 30.78,
+     "votes": 1857
     },
     {
      "name": "Neil J. Gillespie",
@@ -39,14 +39,14 @@
     {
      "name": "Sydney Gruters",
      "party": "REP",
-     "pct": 66.08,
+     "pct": 66.07,
      "votes": 3956
     },
     {
      "name": "Kelly Kirschner",
      "party": "DEM",
-     "pct": 31.72,
-     "votes": 1899
+     "pct": 31.73,
+     "votes": 1900
     },
     {
      "name": "Mark Davis",
@@ -64,14 +64,14 @@
     {
      "name": "Byron Donalds Bryan Avila",
      "party": "REP",
-     "pct": 65.79,
+     "pct": 65.78,
      "votes": 3962
     },
     {
      "name": "David Jolly Gwen Graham",
      "party": "DEM",
-     "pct": 32.1,
-     "votes": 1933
+     "pct": 32.11,
+     "votes": 1934
     },
     {
      "name": "Scott Eckhard Jewett Nicole Skelly",
@@ -125,14 +125,14 @@
     {
      "name": "James Uthmeier",
      "party": "REP",
-     "pct": 68.28,
+     "pct": 68.27,
      "votes": 4045
     },
     {
      "name": "Jose Javier Rodriguez",
      "party": "DEM",
-     "pct": 31.72,
-     "votes": 1879
+     "pct": 31.73,
+     "votes": 1880
     }
    ]
   },
@@ -144,14 +144,14 @@
     {
      "name": "Blaise Ingoglia",
      "party": "REP",
-     "pct": 67.95,
+     "pct": 67.94,
      "votes": 4047
     },
     {
      "name": "Annette Taddeo",
      "party": "DEM",
-     "pct": 32.05,
-     "votes": 1909
+     "pct": 32.06,
+     "votes": 1910
     }
    ]
   },
@@ -163,14 +163,14 @@
     {
      "name": "Wilton Simpson",
      "party": "REP",
-     "pct": 68.43,
+     "pct": 68.42,
      "votes": 4068
     },
     {
      "name": "Joey Mendoza Atkins",
      "party": "DEM",
-     "pct": 30.98,
-     "votes": 1842
+     "pct": 31.0,
+     "votes": 1843
     },
     {
      "name": "Write-in",
@@ -188,14 +188,14 @@
     {
      "name": "Kaylee Tuck",
      "party": "REP",
-     "pct": 69.39,
+     "pct": 69.38,
      "votes": 4121
     },
     {
      "name": "Leigh Estes",
      "party": "DEM",
-     "pct": 30.61,
-     "votes": 1818
+     "pct": 30.62,
+     "votes": 1819
     }
    ]
   },
@@ -207,14 +207,14 @@
     {
      "name": "Yes/Sí",
      "party": null,
-     "pct": 64.39,
+     "pct": 64.38,
      "votes": 3514
     },
     {
      "name": "No/No",
      "party": null,
-     "pct": 35.61,
-     "votes": 1943
+     "pct": 35.62,
+     "votes": 1944
     }
    ]
   },
@@ -226,14 +226,14 @@
     {
      "name": "Yes/Sí",
      "party": null,
-     "pct": 42.2,
+     "pct": 42.19,
      "votes": 2420
     },
     {
      "name": "No/No",
      "party": null,
-     "pct": 57.8,
-     "votes": 3315
+     "pct": 57.81,
+     "votes": 3316
     }
    ]
   },
@@ -246,7 +246,7 @@
      "name": "Yes/Sí",
      "party": null,
      "pct": 69.02,
-     "votes": 4063
+     "votes": 4064
     },
     {
      "name": "No/No",
@@ -264,13 +264,13 @@
     {
      "name": "Yes/Sí",
      "party": null,
-     "pct": 62.34,
-     "votes": 3673
+     "pct": 62.35,
+     "votes": 3674
     },
     {
      "name": "No/No",
      "party": null,
-     "pct": 37.66,
+     "pct": 37.65,
      "votes": 2219
     }
    ]
@@ -283,14 +283,14 @@
     {
      "name": "Yes/Sí",
      "party": null,
-     "pct": 50.47,
+     "pct": 50.46,
      "votes": 2930
     },
     {
      "name": "No/No",
      "party": null,
-     "pct": 49.53,
-     "votes": 2876
+     "pct": 49.54,
+     "votes": 2877
     }
    ]
   },
@@ -302,13 +302,13 @@
     {
      "name": "Yes/Sí",
      "party": null,
-     "pct": 58.62,
-     "votes": 3440
+     "pct": 58.63,
+     "votes": 3441
     },
     {
      "name": "No/No",
      "party": null,
-     "pct": 41.38,
+     "pct": 41.37,
      "votes": 2428
     }
    ]

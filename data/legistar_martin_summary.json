@@ -1,47 +1,71 @@
 {
- "pulledAt": "2026-12-03T11:42:45Z",
+ "pulledAt": "2026-12-04T18:04:58Z",
  "totals": {
   "meetings": 26,
-  "meetingsWithRollCalls": 21,
-  "items": 370,
-  "rollCalls": 345,
-  "splitRollCalls": 79
+  "meetingsWithRollCalls": 22,
+  "items": 386,
+  "rollCalls": 361,
+  "splitRollCalls": 80
  },
  "stats": {
   "vargas": {
-   "aye": 275,
-   "nay": 69,
+   "aye": 290,
+   "nay": 70,
    "absent": 1,
    "abstain": 0,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
    "meetingsMissed": 0
   },
   "capps": {
-   "aye": 338,
+   "aye": 354,
    "nay": 7,
    "absent": 0,
    "abstain": 0,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
    "meetingsMissed": 0
   },
   "heard": {
-   "aye": 328,
+   "aye": 344,
    "nay": 17,
    "absent": 0,
    "abstain": 0,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
    "meetingsMissed": 0
   },
   "ciampi": {
-   "aye": 338,
+   "aye": 354,
    "nay": 6,
    "absent": 1,
    "abstain": 0,
-   "meetingsHeld": 21,
+   "meetingsHeld": 22,
    "meetingsMissed": 0
   }
  },
  "splitVotes": [
+  {
+   "item": 247501,
+   "ev": 2919,
+   "date": "2026-11-17",
+   "file": "27-0001",
+   "topic": "other",
+   "result": "Motion passed 3 to 1",
+   "yes": [
+    "capps",
+    "ciampi",
+    "heard"
+   ],
+   "no": [
+    "vargas"
+   ],
+   "mover": "capps",
+   "seconder": "ciampi",
+   "officialTitle": "ORGANIZATION OF THE BOARD OF COUNTY COMMISSIONERS",
+   "motion": "A motion was made by Vice Chairman Capps, seconded by Chairman Ciampi, that this agenda item be approved.. The motion carried by the following vote:",
+   "headline": "ORGANIZATION OF THE BOARD OF COUNTY COMMISSIONERS",
+   "inShort": null,
+   "needsReview": true,
+   "minutesNote": "Comm Collins would like to continue current structure\n\nComm Ciampi congratulated incoming commissioner\n\nComm Ciampi will have a change in LPA john mccalith\n\nComm Collins submitting next meeting\n\ncomm heard jim moir -will return with boxa\n\ncapps and vargas will keeo\n\n\u0000"
+  },
   {
    "item": 245023,
    "ev": 2918,
@@ -64,103 +88,7 @@
    "headline": "PUBLIC HEARING TO REQUEST APPROVAL OF THE MAJOR FINAL SITE PLAN FOR MARTIN COUNTY FAIR (M242-002)",
    "inShort": null,
    "needsReview": true,
-   "minutesNote": "RESOLUTION NO. 26-11.2\n\nEx parte communication disclosures were filed by the Commissioners. There were no interveners. The participants were sworn in by the deputy clerk.\n\nCOUNTY: Growth Management Principal Planner John Sinnott presented staff's presentation to the Board. Growth Management Deputy Director Peter Walden, County Engineer Michael Grzelka, County Administrator Don Donaldson, County Attorney Elysse Elder, and Senior Assistant County Attorney Sebastian Fox assisted with Board questions. \n\nThe following County exhibits were filed for the record: (1) agenda item/staff report and (2) John Sinnott's resume.\n\nAPPLICANT: Susan Gibbs Thomas addressed the Board on behalf of the Martin County FAIR Association. Erika Breitler with Kimley Horn provided the applicants presentation to the Board; notices were filed at the LPA. Bridget Edwards with Kimley Horn assisted with Board questions.\n\nThe following members of the public addressed the Board regarding this item: Frank McChrystal and Dennis Ciaglo."
-  },
-  {
-   "item": 246324,
-   "ev": 2918,
-   "date": "2026-11-10",
-   "file": "27-0144",
-   "topic": "other",
-   "result": "Motion passed 3 to 2",
-   "yes": [
-    "capps",
-    "heard",
-    "vargas"
-   ],
-   "no": [
-    "ciampi"
-   ],
-   "mover": "capps",
-   "seconder": "vargas",
-   "officialTitle": "RAILROAD SAFETY CAPITAL IMPROVEMENT PROGRAM AND FLORIDA EAST COAST RAILROAD QUIET ZONE UPDATE",
-   "motion": "A motion was made by Commissioner Capps, seconded by Commissioner Vargas, that this agenda item be approved.. The motion carried by the following vote:",
-   "headline": "RAILROAD SAFETY CAPITAL IMPROVEMENT PROGRAM AND FLORIDA EAST COAST RAILROAD QUIET ZONE UPDATE",
-   "inShort": null,
-   "needsReview": true,
-   "minutesNote": "Comm Capps cautioned against picking\n\nComm Capps requested information at the most dangerous crossings/ crossings without intersections\n\nJim Gorton answered crossings with roundabouts have highest risk index"
-  },
-  {
-   "item": 246328,
-   "ev": 2918,
-   "date": "2026-11-10",
-   "file": "27-0142",
-   "topic": "other",
-   "result": "Motion passed 3 to 2",
-   "yes": [
-    "capps",
-    "ciampi"
-   ],
-   "no": [
-    "heard",
-    "vargas"
-   ],
-   "mover": "ciampi",
-   "seconder": "capps",
-   "officialTitle": "REQUEST FOR APPROVAL OF AN AMENDED AND RESTATED PUBLIC PURPOSE LEASE AGREEMENT WITH TREASURE COAST ROWING CLUB IN PALM CITY",
-   "motion": "A motion was made by Vice Chair Ciampi, seconded by Commissioner Capps, that this agenda item be adjourned.. The motion carried by the following vote:",
-   "headline": "REQUEST FOR APPROVAL OF AN AMENDED AND RESTATED PUBLIC PURPOSE LEASE AGREEMENT WITH TREASURE COAST ROWING CLUB IN PALM C",
-   "inShort": null,
-   "needsReview": true,
-   "minutesNote": "Comm Ciampi\n\nVice President of Treasure Coast Rowing Club Evette Yerda addressed the Board regarding this item.\n\nCommissioner Heard, opposed the lease in light of amendment 3. does not support lease\n\nCommissioner Hetherington supports\n\n\u0000"
-  },
-  {
-   "item": 246331,
-   "ev": 2918,
-   "date": "2026-11-10",
-   "file": "27-0187",
-   "topic": "other",
-   "result": "Motion passed 3 to 2",
-   "yes": [
-    "capps",
-    "ciampi"
-   ],
-   "no": [
-    "heard",
-    "vargas"
-   ],
-   "mover": "ciampi",
-   "seconder": "hetherington",
-   "officialTitle": "APPROVAL OF A SOVEREIGNTY SUBMERGED LANDS LEASE MODIFICATION WITH THE TRUSTEES OF THE INTERNAL IMPROVEMENT TRUST FUND (TIITF) FOR THE DOCKING AND LOADING FACILITY ADJACENT TO COUNTY OWNED PROPERTY IN PORT SALERNO",
-   "motion": "A motion was made by Vice Chair Ciampi, seconded by Commissioner Hetherington, that this agenda item be approved.. The motion carried by the following vote:",
-   "headline": "APPROVAL OF A SOVEREIGNTY SUBMERGED LANDS LEASE MODIFICATION WITH THE TRUSTEES OF THE INTERNAL IMPROVEMENT TRUST FUND (T",
-   "inShort": null,
-   "needsReview": true,
-   "minutesNote": null
-  },
-  {
-   "item": 246332,
-   "ev": 2918,
-   "date": "2026-11-10",
-   "file": "27-0185",
-   "topic": "other",
-   "result": "Motion passed 3 to 2",
-   "yes": [
-    "capps",
-    "ciampi"
-   ],
-   "no": [
-    "heard",
-    "vargas"
-   ],
-   "mover": "ciampi",
-   "seconder": "hetherington",
-   "officialTitle": "REQUEST APPROVAL OF A FOURTH AMENDMENT TO LEASE BETWEEN MARTIN COUNTY AND THE PORT SALERNO COMMERCIAL FISHING DOCK AUTHORITY FOR THE USE OF THE HISTORIC COMMERCIAL DOCKING FACILITY IN PORT SALERNO",
-   "motion": "A motion was made by Vice Chair Ciampi, seconded by Commissioner Hetherington, that this agenda item be approved.. The motion carried by the following vote:",
-   "headline": "REQUEST APPROVAL OF A FOURTH AMENDMENT TO LEASE BETWEEN MARTIN COUNTY AND THE PORT SALERNO COMMERCIAL FISHING DOCK AUTHO",
-   "inShort": null,
-   "needsReview": true,
-   "minutesNote": "Commissioner Vargas requested clarification\n\nS Fox- 65 slips 35 slips for lessor members 20 comm transients slips and 10 slips temp rented to general public when not in use\n\nDon Donaldson wont alllow restrictions\n\n\u0000"
+   "minutesNote": "RESOLUTION NO. 26-11.2\n\nEx parte communication disclosures were filed by the Commissioners. There were no interveners. The participants were sworn in by the deputy clerk.\n\nCOUNTY: Growth Management Principal Planner John Sinnott presented staff's presentation to the Board. Growth Management Deputy Director Peter Walden, County Engineer Michael Grzelka, County Administrator Don Donaldson, County Attorney Elysse Elder, and Senior Assistant County Attorney Sebastian Fox assisted with Board questions. \n\nThe following County exhibits were filed for the record: (1) agenda item/staff report and (2) John Sinnott's resume.\n\nAPPLICANT: Susan Gibbs Thomas addressed the Board on behalf of the Martin County FAIR Association. Erika Breitler with Kimley Horn provided the applicant's presentation to the Board; notices were filed at the LPA. Bridget Edwards with Kimley Horn assisted with Board questions.\n\nThe following members of the public addressed the Board regarding this item: Frank McChrystal and Dennis Ciaglo."
   },
   {
    "item": 243718,

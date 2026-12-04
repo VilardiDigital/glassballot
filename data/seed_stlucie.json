@@ -18,28 +18,28 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=stlucie&el=26",
    "publisher": "St. Lucie County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-03"
+   "accessed": "2026-12-04"
   },
   "soe-vf-2024": {
    "title": "St. Lucie County Supervisor of Elections: 2024 candidates",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=stlucie&el=22",
    "publisher": "St. Lucie County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-03"
+   "accessed": "2026-12-04"
   },
   "soe-vf-2022": {
    "title": "St. Lucie County Supervisor of Elections: 2022 candidates",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=stlucie&el=21",
    "publisher": "St. Lucie County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-03"
+   "accessed": "2026-12-04"
   },
   "soe-cf-stlucie": {
    "title": "Stlucie Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=stlucie&el=26",
    "publisher": "Stlucie County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-03"
+   "accessed": "2026-12-04"
   }
  },
  "people": [
@@ -153,7 +153,7 @@
     ],
     "raised": [
      {
-      "value": "$49,020 in contributions, plus $2,328.01 in-kind (as of Dec 3, 2026)",
+      "value": "$49,020 in contributions, plus $2,328.01 in-kind (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -180,7 +180,7 @@
     ],
     "raised": [
      {
-      "value": "$13,500 in contributions, plus $1,200 in-kind (as of Dec 3, 2026)",
+      "value": "$13,500 in contributions, plus $1,200 in-kind (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -191,7 +191,7 @@
    "race": "bcc-d2",
    "finance": {
     "voterfocusId": "744",
-    "status": "Active- Defeated"
+    "status": "Inactive - Defeated"
    }
   },
   {
@@ -226,7 +226,7 @@
     ],
     "raised": [
      {
-      "value": "$5,069 in contributions (as of Dec 3, 2026)",
+      "value": "$5,069 in contributions (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -237,7 +237,7 @@
    "race": "bcc-d4",
    "finance": {
     "voterfocusId": "762",
-    "status": "Active- Defeated"
+    "status": "Inactive - Defeated"
    }
   },
   {
@@ -256,7 +256,7 @@
     ],
     "raised": [
      {
-      "value": "$65,747.97 in contributions, plus $897.27 in-kind (as of Dec 3, 2026)",
+      "value": "$65,747.97 in contributions, plus $897.27 in-kind (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -286,7 +286,7 @@
     ],
     "raised": [
      {
-      "value": "$27,790 in contributions, plus $110 in-kind (as of Dec 3, 2026)",
+      "value": "$27,790 in contributions, plus $110 in-kind (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -297,7 +297,7 @@
    "race": "bcc-d4",
    "finance": {
     "voterfocusId": "771",
-    "status": "Active- Defeated"
+    "status": "Inactive - Defeated"
    }
   },
   {
@@ -306,7 +306,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$4,960 in contributions, plus $2,465.23 in-kind (as of Dec 3, 2026)",
+      "value": "$4,960 in contributions, plus $2,465.23 in-kind (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -317,7 +317,7 @@
    "race": "sb-d1",
    "finance": {
     "voterfocusId": "743",
-    "status": "Active- Defeated"
+    "status": "Inactive - Defeated"
    },
    "nonpartisan": true
   },
@@ -327,7 +327,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$11,945 in contributions (as of Dec 3, 2026)",
+      "value": "$11,945 in contributions (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -338,7 +338,7 @@
    "race": "sb-d1",
    "finance": {
     "voterfocusId": "758",
-    "status": "Active- Elected"
+    "status": "Inactive - Elected"
    },
    "nonpartisan": true
   },
@@ -348,7 +348,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$13,975 in contributions (as of Dec 3, 2026)",
+      "value": "$13,975 in contributions (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -369,7 +369,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$0 in contributions (as of Dec 3, 2026)",
+      "value": "$0 in contributions (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -390,7 +390,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$4,730 in contributions, plus $1,450 in-kind (as of Dec 3, 2026)",
+      "value": "$4,730 in contributions, plus $1,450 in-kind (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -401,7 +401,7 @@
    "race": "sb-d5",
    "finance": {
     "voterfocusId": "751",
-    "status": "Active- Defeated"
+    "status": "Inactive - Defeated"
    },
    "nonpartisan": true
   },
@@ -411,7 +411,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$18,420 in contributions (as of Dec 3, 2026)",
+      "value": "$18,420 in contributions (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
@@ -422,7 +422,7 @@
    "race": "sb-d5",
    "finance": {
     "voterfocusId": "754",
-    "status": "Active- Elected"
+    "status": "Inactive - Elected"
    },
    "nonpartisan": true
   },
@@ -432,7 +432,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$11,576 in contributions, plus $11,101.95 in-kind (as of Dec 3, 2026)",
+      "value": "$11,576 in contributions, plus $11,101.95 in-kind (as of Dec 4, 2026)",
       "source": "soe-cf-stlucie"
      }
     ]
