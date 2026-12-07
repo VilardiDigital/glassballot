@@ -18,98 +18,114 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=seminole&el=116",
    "publisher": "Seminole County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   },
   "legistar": {
    "title": "Seminole County Board of County Commissioners meeting records (Legistar)",
    "url": "https://seminolecountyfl.legistar.com/Calendar.aspx",
    "publisher": "Seminole County Board of County Commissioners",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2024": {
+   "title": "Seminole County Supervisor of Elections: 2024 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=seminole&el=104",
+   "publisher": "Seminole County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2022": {
+   "title": "Seminole County Supervisor of Elections: 2022 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=seminole&el=92",
+   "publisher": "Seminole County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
   },
   "soe-cf-seminole": {
    "title": "Seminole Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=seminole&el=116",
    "publisher": "Seminole County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   }
  },
  "people": [
   {
    "id": "dallari",
-   "name": "Commissioner Bob Dallari",
+   "name": "Bob Dallari",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2024",
-      "source": "legistar"
+      "value": "Elected unopposed in 2024 (County Commissioner, District 1)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
-   "status": "incumbent"
+   "status": "incumbent",
+   "district": "1",
+   "fromElections": true
   },
   {
    "id": "constantine",
-   "name": "Commissioner Lee Constantine",
+   "name": "Lee Constantine",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2024",
-      "source": "legistar"
+      "value": "Elected unopposed in 2024 (County Commissioner, District 3)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
-   "status": "incumbent"
+   "status": "incumbent",
+   "district": "3",
+   "fromElections": true
   },
   {
    "id": "herr",
-   "name": "Chairman Andria Herr",
+   "name": "Andria Herr",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2025",
-      "source": "legistar"
+      "value": "Elected in 2024 (County Commissioner, District 5)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
-   "status": "incumbent"
+   "status": "incumbent",
+   "district": "5",
+   "fromElections": true
   },
   {
    "id": "zembower",
-   "name": "Commissioner Jay Zembower",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2025",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "santos",
-   "name": "Commissioner Charline Santos",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2026",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "jayzembower",
    "name": "Jay Zembower",
    "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2022 (County Commissioner, District 2)",
+      "source": "soe-vf-2022"
+     }
+    ],
     "party": [
      {
       "value": "Republican",
@@ -122,14 +138,15 @@
     ],
     "raised": [
      {
-      "value": "$86,050 in contributions (as of Dec 6, 2026)",
+      "value": "$86,050 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
    },
-   "office": "Candidate, County Commission",
-   "status": "open",
+   "office": "County Commissioner",
+   "status": "incumbent",
    "district": "2",
+   "fromElections": true,
    "race": "bcc-d2",
    "finance": {
     "voterfocusId": "764",
@@ -140,6 +157,12 @@
    "id": "lockhart",
    "name": "Amy Lockhart",
    "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2022 (County Commissioner, District 4)",
+      "source": "soe-vf-2022"
+     }
+    ],
     "party": [
      {
       "value": "Republican",
@@ -152,14 +175,15 @@
     ],
     "raised": [
      {
-      "value": "$128,135 in contributions, plus $76,438.82 in-kind (as of Dec 6, 2026)",
+      "value": "$128,135 in contributions, plus $76,438.82 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
    },
-   "office": "Candidate, County Commission",
-   "status": "open",
+   "office": "County Commissioner",
+   "status": "incumbent",
    "district": "4",
+   "fromElections": true,
    "race": "bcc-d4",
    "finance": {
     "voterfocusId": "766",
@@ -167,7 +191,7 @@
    }
   },
   {
-   "id": "charlinesantos",
+   "id": "santos",
    "name": "Charline L. Santos",
    "claims": {
     "party": [
@@ -182,7 +206,7 @@
     ],
     "raised": [
      {
-      "value": "$28,980.98 in contributions, plus $870 in-kind (as of Dec 6, 2026)",
+      "value": "$28,980.98 in contributions, plus $870 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
@@ -202,7 +226,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$81,352.41 in contributions, plus $9,046.31 in-kind (as of Dec 6, 2026)",
+      "value": "$81,352.41 in contributions, plus $9,046.31 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
@@ -223,7 +247,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$6,358 in contributions, plus $120 in-kind (as of Dec 6, 2026)",
+      "value": "$6,358 in contributions, plus $120 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
@@ -244,7 +268,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$23,995.73 in contributions, plus $395 in-kind (as of Dec 6, 2026)",
+      "value": "$23,995.73 in contributions, plus $395 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
@@ -265,7 +289,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$26,730.04 in contributions, plus $1,749.88 in-kind (as of Dec 6, 2026)",
+      "value": "$26,730.04 in contributions, plus $1,749.88 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
@@ -286,7 +310,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$56,507.97 in contributions, plus $5,850.66 in-kind (as of Dec 6, 2026)",
+      "value": "$56,507.97 in contributions, plus $5,850.66 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
@@ -307,7 +331,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$10,641.24 in contributions (as of Dec 6, 2026)",
+      "value": "$10,641.24 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-seminole"
      }
     ]
@@ -330,7 +354,7 @@
    "title": "County Commission, District 2",
    "office": "County Commissioner, District 2",
    "people": [
-    "jayzembower"
+    "zembower"
    ],
    "sources": [
     "soe-vf"
@@ -345,7 +369,7 @@
    "office": "County Commissioner, District 4",
    "people": [
     "lockhart",
-    "charlinesantos"
+    "santos"
    ],
    "sources": [
     "soe-vf"

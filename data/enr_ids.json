@@ -85,26 +85,6 @@
   ],
   "general": 4064
  },
- "broward": {
-  "vendor": "broward",
-  "base": "https://results.browardvotes.gov/ENR/browardflenr",
-  "general": 240,
-  "primary": 239,
-  "home": "https://browardvotes.gov/",
-  "all": [
-   [
-    239,
-    "2026 Primary Election",
-    "8/18/2026"
-   ],
-   [
-    240,
-    "2026 General Election",
-    "11/3/2026"
-   ]
-  ],
-  "saved": "Official results (published Nov 16, 2026) pulled 2026-12-07. The page is 31 MB, so the nightly job doesn't pull it again; run python -m pipeline.sources.results broward."
- },
  "calhoun": {
   "code": "CAL",
   "all": [
@@ -642,22 +622,6 @@
   "primary": 4007,
   "general": 4099
  },
- "martin": {
-  "vendor": "clarity",
-  "base": "https://results.enr.clarityelections.com/FL/Martin",
-  "general": 127353,
-  "home": "https://www.martinvotes.gov/",
-  "all": [
-   [
-    127353,
-    "2026 General Election",
-    "11/3/2026"
-   ]
-  ],
-  "certified": true,
-  "certifiedNote": "The county's results page is headed 'Official Results' (last updated Nov 13, 2026). Checked 2026-12-07.",
-  "saved": "Read in a browser 2026-12-07 (the site blocks scripts) and saved with tools/import_clarity.py."
- },
  "miamidade": {
   "code": "DAD",
   "all": [
@@ -749,26 +713,6 @@
    ]
   ],
   "general": 4090
- },
- "osceola": {
-  "vendor": "clarity",
-  "base": "https://results.enr.clarityelections.com/FL/Osceola",
-  "general": 127292,
-  "home": "https://www.voteosceola.gov/",
-  "all": [
-   [
-    126781,
-    "2026 Primary Election",
-    "8/18/2026"
-   ],
-   [
-    127292,
-    "2026 General Election",
-    "11/3/2026"
-   ]
-  ],
-  "primary": 126781,
-  "saved": "Read in a browser 2026-12-07 (the site blocks scripts) and saved with tools/import_clarity.py. Page last updated Nov 17; it doesn't say official."
  },
  "palmbeach": {
   "code": "PAL",
@@ -970,19 +914,6 @@
   ],
   "general": 4121
  },
- "volusia": {
-  "vendor": "enhanced",
-  "base": "https://app.enhancedvoting.com/results/public/volusia-county-fl",
-  "general": "2026GeneralElection",
-  "home": "https://www.volusiaelections.gov/",
-  "all": [
-   [
-    "2026GeneralElection",
-    "2026 General Election",
-    "11/3/2026"
-   ]
-  ]
- },
  "wakulla": {
   "code": "WAK",
   "all": [
@@ -1029,6 +960,75 @@
   ],
   "primary": 4034,
   "general": 4104
+ },
+ "broward": {
+  "vendor": "broward",
+  "base": "https://results.browardvotes.gov/ENR/browardflenr",
+  "general": 240,
+  "primary": 239,
+  "home": "https://browardvotes.gov/",
+  "all": [
+   [
+    239,
+    "2026 Primary Election",
+    "8/18/2026"
+   ],
+   [
+    240,
+    "2026 General Election",
+    "11/3/2026"
+   ]
+  ],
+  "saved": "Official results (published Nov 16, 2026) pulled 2026-12-07. The page is 31 MB, so the nightly job doesn't pull it again; run python -m pipeline.sources.results broward."
+ },
+ "martin": {
+  "vendor": "clarity",
+  "base": "https://results.enr.clarityelections.com/FL/Martin",
+  "general": 127353,
+  "home": "https://www.martinvotes.gov/",
+  "all": [
+   [
+    127353,
+    "2026 General Election",
+    "11/3/2026"
+   ]
+  ],
+  "certified": true,
+  "certifiedNote": "The county's results page is headed 'Official Results' (last updated Nov 13, 2026). Checked 2026-12-07.",
+  "saved": "Read in a browser 2026-12-07 (the site blocks scripts) and saved with tools/import_clarity.py."
+ },
+ "osceola": {
+  "vendor": "clarity",
+  "base": "https://results.enr.clarityelections.com/FL/Osceola",
+  "general": 127292,
+  "home": "https://www.voteosceola.gov/",
+  "all": [
+   [
+    126781,
+    "2026 Primary Election",
+    "8/18/2026"
+   ],
+   [
+    127292,
+    "2026 General Election",
+    "11/3/2026"
+   ]
+  ],
+  "primary": 126781,
+  "saved": "Read in a browser 2026-12-07 (the site blocks scripts) and saved with tools/import_clarity.py. Page last updated Nov 17; it doesn't say official."
+ },
+ "volusia": {
+  "vendor": "enhanced",
+  "base": "https://app.enhancedvoting.com/results/public/volusia-county-fl",
+  "general": "2026GeneralElection",
+  "home": "https://www.volusiaelections.gov/",
+  "all": [
+   [
+    "2026GeneralElection",
+    "2026 General Election",
+    "11/3/2026"
+   ]
+  ]
  },
  "pinellas": {
   "vendor": "clarity",

@@ -18,34 +18,101 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=martin&el=16",
    "publisher": "Martin County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   },
   "legistar": {
    "title": "Martin County Board of County Commissioners meeting records (Legistar)",
    "url": "https://martin.legistar.com/Calendar.aspx",
    "publisher": "Martin County Board of County Commissioners",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2024": {
+   "title": "Martin County Supervisor of Elections: 2024 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=martin&el=15",
+   "publisher": "Martin County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
   },
   "soe-cf-martin": {
    "title": "Martin Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=martin&el=16",
    "publisher": "Martin County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   }
  },
  "people": [
   {
-   "id": "heard",
-   "name": "Sarah Heard",
+   "id": "vargas",
+   "name": "Eileen Vargas",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2024",
-      "source": "legistar"
+      "value": "Elected in 2024 (County Commissioner, District 1)",
+      "source": "soe-vf-2024"
      }
     ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "1",
+   "fromElections": true
+  },
+  {
+   "id": "capps",
+   "name": "Blake Capps",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2024 (County Commissioner, District 3)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "3",
+   "fromElections": true
+  },
+  {
+   "id": "ciampi",
+   "name": "Edward V. Ciampi",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2024 (County Commissioner, District 5)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "5",
+   "fromElections": true
+  },
+  {
+   "id": "collins",
+   "name": "Christopher \"Doc\" Collins",
+   "claims": {
     "party": [
      {
       "value": "Republican",
@@ -58,96 +125,8 @@
     ],
     "raised": [
      {
-      "value": "$73,505 in contributions, plus $128.56 in-kind (as of Dec 6, 2026)",
+      "value": "$48,938.53 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent",
-   "district": "4",
-   "race": "bcc-d4",
-   "finance": {
-    "voterfocusId": "561",
-    "status": "Active- Elected"
-   }
-  },
-  {
-   "id": "ciampi",
-   "name": "Edward V. Ciampi",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2024",
-      "source": "legistar"
-     }
-    ],
-    "leadership": [
-     {
-      "value": "Chairman",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "vargas",
-   "name": "Eileen Vargas",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2024",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "capps",
-   "name": "J. Blake Capps",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2024",
-      "source": "legistar"
-     }
-    ],
-    "leadership": [
-     {
-      "value": "Vice Chairman",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "collins",
-   "name": "Christopher Collins",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2026",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "christophercollins",
-   "name": "Christopher \"Doc\" Collins",
-   "claims": {
-    "party": [
-     {
-      "value": "Republican",
-      "source": "soe-vf"
      }
     ]
    },
@@ -176,7 +155,7 @@
     ],
     "raised": [
      {
-      "value": "$68,550 in contributions, plus $4,140.86 in-kind (as of Dec 6, 2026)",
+      "value": "$68,550 in contributions, plus $4,140.86 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -206,7 +185,7 @@
     ],
     "raised": [
      {
-      "value": "$5,295 in contributions (as of Dec 6, 2026)",
+      "value": "$5,295 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -236,7 +215,7 @@
     ],
     "raised": [
      {
-      "value": "$122,255 in contributions, plus $250 in-kind (as of Dec 6, 2026)",
+      "value": "$122,255 in contributions, plus $250 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -248,6 +227,36 @@
    "finance": {
     "voterfocusId": "564",
     "status": "Active- Defeated"
+   }
+  },
+  {
+   "id": "heard",
+   "name": "Sarah Heard",
+   "claims": {
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Republican",
+      "source": "soe-cf-martin"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$73,505 in contributions, plus $128.56 in-kind (as of Dec 7, 2026)",
+      "source": "soe-cf-martin"
+     }
+    ]
+   },
+   "office": "Candidate, County Commission",
+   "status": "open",
+   "district": "4",
+   "race": "bcc-d4",
+   "finance": {
+    "voterfocusId": "561",
+    "status": "Active- Elected"
    }
   },
   {
@@ -266,7 +275,7 @@
     ],
     "raised": [
      {
-      "value": "$7,300 in contributions (as of Dec 6, 2026)",
+      "value": "$7,300 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -286,7 +295,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$34,742 in contributions, plus $1,284.46 in-kind (as of Dec 6, 2026)",
+      "value": "$34,742 in contributions, plus $1,284.46 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -307,7 +316,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$11,945 in contributions, plus $267.09 in-kind (as of Dec 6, 2026)",
+      "value": "$11,945 in contributions, plus $267.09 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -328,7 +337,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$9,800.69 in contributions (as of Dec 6, 2026)",
+      "value": "$9,800.69 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -349,7 +358,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$5,918.70 in contributions, plus $851.73 in-kind (as of Dec 6, 2026)",
+      "value": "$5,918.70 in contributions, plus $851.73 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -370,7 +379,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$24,430 in contributions, plus $1,450.69 in-kind (as of Dec 6, 2026)",
+      "value": "$24,430 in contributions, plus $1,450.69 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -391,7 +400,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$32,295 in contributions (as of Dec 6, 2026)",
+      "value": "$32,295 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -412,7 +421,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$4,140 in contributions (as of Dec 6, 2026)",
+      "value": "$4,140 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -433,7 +442,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$20,800.60 in contributions, plus $2,006.12 in-kind (as of Dec 6, 2026)",
+      "value": "$20,800.60 in contributions, plus $2,006.12 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-martin"
      }
     ]
@@ -456,7 +465,7 @@
    "title": "County Commission, District 2",
    "office": "County Commissioner, District 2",
    "people": [
-    "christophercollins",
+    "collins",
     "orourke",
     "wiley"
    ],

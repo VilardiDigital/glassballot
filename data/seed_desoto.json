@@ -18,115 +18,74 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=desoto&el=6",
    "publisher": "DeSoto County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   },
   "legistar": {
    "title": "DeSoto County Board of County Commissioners meeting records (Legistar)",
    "url": "https://desotobocc.legistar.com/Calendar.aspx",
    "publisher": "DeSoto County Board of County Commissioners",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2024": {
+   "title": "DeSoto County Supervisor of Elections: 2024 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=desoto&el=5",
+   "publisher": "DeSoto County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
   },
   "soe-cf-desoto": {
    "title": "Desoto Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=desoto&el=6",
    "publisher": "Desoto County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   }
  },
  "people": [
   {
-   "id": "langford",
-   "name": "Elton Langford",
+   "id": "schaefer",
+   "name": "Judy Schaefer",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2020",
-      "source": "legistar"
+      "value": "Elected in 2024 (Board of County Commissioners District 3)",
+      "source": "soe-vf-2024"
      }
     ],
     "party": [
      {
       "value": "Republican",
-      "source": "soe-vf"
-     },
-     {
-      "value": "Republican",
-      "source": "soe-cf-desoto"
-     }
-    ],
-    "raised": [
-     {
-      "value": "$3,200 in contributions (as of Dec 6, 2026)",
-      "source": "soe-cf-desoto"
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
    "status": "incumbent",
-   "district": "4",
-   "race": "bcc-d4",
-   "finance": {
-    "voterfocusId": "84",
-    "status": "Active- Unopposed"
-   }
-  },
-  {
-   "id": "schaefer",
-   "name": "Judy Schaefer",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2020",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "gross",
-   "name": "Jerod Gross",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2021",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
+   "district": "3",
+   "fromElections": true
   },
   {
    "id": "hickox",
    "name": "Steven Hickox",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2022",
-      "source": "legistar"
+      "value": "Elected in 2024 (Board of County Commissioners District 5)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "johnson",
-   "name": "Jerald \"Buddy\" Johnson",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2026",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
+   "status": "incumbent",
+   "district": "5",
+   "fromElections": true
   },
   {
    "id": "dixon",
@@ -140,7 +99,7 @@
     ],
     "raised": [
      {
-      "value": "$9,000 in contributions (as of Dec 6, 2026)",
+      "value": "$9,000 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-desoto"
      }
     ]
@@ -155,7 +114,7 @@
    }
   },
   {
-   "id": "buddyjohnson",
+   "id": "johnson",
    "name": "Buddy Johnson",
    "claims": {
     "party": [
@@ -170,7 +129,7 @@
     ],
     "raised": [
      {
-      "value": "$20,781.88 in contributions, plus $291.45 in-kind (as of Dec 6, 2026)",
+      "value": "$20,781.88 in contributions, plus $291.45 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-desoto"
      }
     ]
@@ -200,7 +159,7 @@
     ],
     "raised": [
      {
-      "value": "$8,400 in contributions (as of Dec 6, 2026)",
+      "value": "$8,400 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-desoto"
      }
     ]
@@ -215,12 +174,42 @@
    }
   },
   {
+   "id": "langford",
+   "name": "Elton Langford",
+   "claims": {
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Republican",
+      "source": "soe-cf-desoto"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$3,200 in contributions (as of Dec 7, 2026)",
+      "source": "soe-cf-desoto"
+     }
+    ]
+   },
+   "office": "Candidate, County Commission",
+   "status": "open",
+   "district": "4",
+   "race": "bcc-d4",
+   "finance": {
+    "voterfocusId": "84",
+    "status": "Active- Unopposed"
+   }
+  },
+  {
    "id": "schueneman",
    "name": "Jami Schueneman",
    "claims": {
     "raised": [
      {
-      "value": "$35 in contributions (as of Dec 6, 2026)",
+      "value": "$35 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-desoto"
      }
     ]
@@ -241,7 +230,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$1,425 in contributions (as of Dec 6, 2026)",
+      "value": "$1,425 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-desoto"
      }
     ]
@@ -262,7 +251,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$1,448.04 in contributions (as of Dec 6, 2026)",
+      "value": "$1,448.04 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-desoto"
      }
     ]
@@ -286,7 +275,7 @@
    "office": "Board of County Commissioners District 2",
    "people": [
     "dixon",
-    "buddyjohnson",
+    "johnson",
     "martin"
    ],
    "sources": [

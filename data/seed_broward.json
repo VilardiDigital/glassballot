@@ -18,98 +18,180 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=broward&el=150",
    "publisher": "Broward County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   },
   "legistar": {
    "title": "Broward County Board of County Commissioners meeting records (Legistar)",
    "url": "https://broward.legistar.com/Calendar.aspx",
    "publisher": "Broward County Board of County Commissioners",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2024": {
+   "title": "Broward County Supervisor of Elections: 2024 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=broward&el=149",
+   "publisher": "Broward County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2022": {
+   "title": "Broward County Supervisor of Elections: 2022 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=broward&el=148",
+   "publisher": "Broward County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
   },
   "soe-cf-broward": {
    "title": "Broward Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=broward&el=150",
    "publisher": "Broward County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   }
  },
  "people": [
   {
-   "id": "geller",
-   "name": "Steve Geller",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2018",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "fisher",
-   "name": "Lamar P. Fisher",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2018",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
    "id": "rich",
    "name": "Nan H. Rich",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2018",
-      "source": "legistar"
+      "value": "Elected in 2024 (County Commission, Dist. 1)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
-   "status": "incumbent"
+   "status": "incumbent",
+   "district": "1",
+   "fromElections": true
   },
   {
    "id": "udine",
    "name": "Michael Udine",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2018",
-      "source": "legistar"
+      "value": "Elected unopposed in 2024 (County Commission, Dist. 3)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
-   "status": "incumbent"
+   "status": "incumbent",
+   "district": "3",
+   "fromElections": true
+  },
+  {
+   "id": "geller",
+   "name": "Steven A. Geller",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected unopposed in 2024 (County Commission, Dist. 5)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "5",
+   "fromElections": true
   },
   {
    "id": "davis",
-   "name": "Alexandra P. Davis",
+   "name": "Alexandra Paljoy Davis",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2024",
-      "source": "legistar"
+      "value": "Elected unopposed in 2024 (County Commission, Dist. 7)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf-2024"
      }
     ]
    },
    "office": "County Commissioner",
-   "status": "incumbent"
+   "status": "incumbent",
+   "district": "7",
+   "fromElections": true
+  },
+  {
+   "id": "rogers",
+   "name": "Hazelle Rogers",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected unopposed in 2024 (County Commission, Dist. 9)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "9",
+   "fromElections": true
   },
   {
    "id": "bogen",
-   "name": "Mark D. Bogen",
+   "name": "Mark David Bogen",
    "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2022 (County Commission, Dist. 2)",
+      "source": "soe-vf-2022"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf-2022"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "2",
+   "fromElections": true
+  },
+  {
+   "id": "fisher",
+   "name": "Lamar Fisher",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected unopposed in 2022 (County Commission, Dist. 4)",
+      "source": "soe-vf-2022"
+     }
+    ],
     "party": [
      {
       "value": "Democrat",
@@ -122,23 +204,83 @@
     ],
     "raised": [
      {
-      "value": "$281,900 in contributions (as of Dec 6, 2026)",
+      "value": "$136,750 in contributions, plus $498.54 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
    },
-   "office": "Candidate, County Commission",
-   "status": "open",
-   "district": "2",
-   "race": "bcc-d2",
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "4",
+   "fromElections": true,
+   "race": "bcc-d4",
    "finance": {
-    "voterfocusId": "1179",
+    "voterfocusId": "1178",
     "status": "Active- Unopposed"
    }
   },
   {
-   "id": "lamarfisher",
-   "name": "Lamar Fisher",
+   "id": "furr",
+   "name": "Beam Furr",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2022 (County Commission, Dist. 6)",
+      "source": "soe-vf-2022"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf-2022"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "6",
+   "fromElections": true
+  },
+  {
+   "id": "mckinzie",
+   "name": "Robert McKinzie",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2022 (County Commission, Dist. 8)",
+      "source": "soe-vf-2022"
+     }
+    ],
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Democrat",
+      "source": "soe-cf-broward"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$122,375 in contributions, plus $498.54 in-kind (as of Dec 7, 2026)",
+      "source": "soe-cf-broward"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "8",
+   "fromElections": true,
+   "race": "bcc-d8",
+   "finance": {
+    "voterfocusId": "1182",
+    "status": "Active- Unopposed"
+   }
+  },
+  {
+   "id": "markbogen",
+   "name": "Mark D. Bogen",
    "claims": {
     "party": [
      {
@@ -149,10 +291,10 @@
    },
    "office": "Candidate, County Commission",
    "status": "open",
-   "district": "4",
-   "race": "bcc-d4",
+   "district": "2",
+   "race": "bcc-d2",
    "finance": {
-    "voterfocusId": "1178",
+    "voterfocusId": "1179",
     "status": "Active- Unopposed"
    }
   },
@@ -172,7 +314,7 @@
     ],
     "raised": [
      {
-      "value": "$118,410.85 in contributions, plus $2,802.67 in-kind (as of Dec 6, 2026)",
+      "value": "$118,410.85 in contributions, plus $2,802.67 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -202,7 +344,7 @@
     ],
     "raised": [
      {
-      "value": "$14,550.30 in contributions (as of Dec 6, 2026)",
+      "value": "$14,550.30 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -232,7 +374,7 @@
     ],
     "raised": [
      {
-      "value": "$144,140 in contributions, plus $2,910.90 in-kind (as of Dec 6, 2026)",
+      "value": "$144,140 in contributions, plus $2,910.90 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -262,7 +404,7 @@
     ],
     "raised": [
      {
-      "value": "$354,350 in contributions, plus $2,985.70 in-kind (as of Dec 6, 2026)",
+      "value": "$354,350 in contributions, plus $2,985.70 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -277,42 +419,12 @@
    }
   },
   {
-   "id": "mckinzie",
-   "name": "Robert McKinzie",
-   "claims": {
-    "party": [
-     {
-      "value": "Democrat",
-      "source": "soe-vf"
-     },
-     {
-      "value": "Democrat",
-      "source": "soe-cf-broward"
-     }
-    ],
-    "raised": [
-     {
-      "value": "$122,375 in contributions, plus $498.54 in-kind (as of Dec 6, 2026)",
-      "source": "soe-cf-broward"
-     }
-    ]
-   },
-   "office": "Candidate, County Commission",
-   "status": "open",
-   "district": "8",
-   "race": "bcc-d8",
-   "finance": {
-    "voterfocusId": "1182",
-    "status": "Active- Unopposed"
-   }
-  },
-  {
    "id": "bulman",
    "name": "Maura McCarthy Bulman",
    "claims": {
     "raised": [
      {
-      "value": "$44,225 in contributions (as of Dec 6, 2026)",
+      "value": "$44,225 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -333,7 +445,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$3,441.57 in contributions (as of Dec 6, 2026)",
+      "value": "$3,441.57 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -354,7 +466,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$90,094 in contributions, plus $3,830.69 in-kind (as of Dec 6, 2026)",
+      "value": "$90,094 in contributions, plus $3,830.69 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -375,7 +487,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$49,147 in contributions, plus $4,479.48 in-kind (as of Dec 6, 2026)",
+      "value": "$49,147 in contributions, plus $4,479.48 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -396,7 +508,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$62,375 in contributions, plus $3,368.58 in-kind (as of Dec 6, 2026)",
+      "value": "$62,375 in contributions, plus $3,368.58 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -417,7 +529,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$372,010 in contributions, plus $1,000 in-kind (as of Dec 6, 2026)",
+      "value": "$372,010 in contributions, plus $1,000 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -438,7 +550,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$55,258 in contributions, plus $15,705.36 in-kind (as of Dec 6, 2026)",
+      "value": "$55,258 in contributions, plus $15,705.36 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -459,7 +571,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$3,437 in contributions, plus $230.39 in-kind (as of Dec 6, 2026)",
+      "value": "$3,437 in contributions, plus $230.39 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -480,7 +592,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$8,800 in contributions (as of Dec 6, 2026)",
+      "value": "$8,800 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -501,7 +613,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$33,359.60 in contributions, plus $500 in-kind (as of Dec 6, 2026)",
+      "value": "$33,359.60 in contributions, plus $500 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -522,7 +634,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$9,813 in contributions, plus $2,117.73 in-kind (as of Dec 6, 2026)",
+      "value": "$9,813 in contributions, plus $2,117.73 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -543,7 +655,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$24,335 in contributions, plus $1,243.96 in-kind (as of Dec 6, 2026)",
+      "value": "$24,335 in contributions, plus $1,243.96 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -564,7 +676,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$33,678 in contributions, plus $57.47 in-kind (as of Dec 6, 2026)",
+      "value": "$33,678 in contributions, plus $57.47 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-broward"
      }
     ]
@@ -587,7 +699,7 @@
    "title": "County Commission, District 2",
    "office": "County Commission, Dist. 2",
    "people": [
-    "bogen"
+    "markbogen"
    ],
    "sources": [
     "soe-vf"
@@ -601,7 +713,7 @@
    "title": "County Commission, District 4",
    "office": "County Commission, Dist. 4",
    "people": [
-    "lamarfisher"
+    "fisher"
    ],
    "sources": [
     "soe-vf"

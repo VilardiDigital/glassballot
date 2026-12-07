@@ -18,21 +18,35 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=marion&el=47",
    "publisher": "Marion County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   },
   "legistar": {
    "title": "Marion County Board of County Commissioners meeting records (Legistar)",
    "url": "https://marionfl.legistar.com/Calendar.aspx",
    "publisher": "Marion County Board of County Commissioners",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2024": {
+   "title": "Marion County Supervisor of Elections: 2024 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=marion&el=40",
+   "publisher": "Marion County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
+  },
+  "soe-vf-2022": {
+   "title": "Marion County Supervisor of Elections: 2022 candidates",
+   "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=marion&el=35",
+   "publisher": "Marion County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
   },
   "soe-cf-marion": {
    "title": "Marion Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=marion&el=47",
    "publisher": "Marion County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-06"
+   "accessed": "2026-12-07"
   }
  },
  "people": [
@@ -40,127 +54,111 @@
    "id": "curry",
    "name": "Craig Curry",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2024",
-      "source": "legistar"
-     }
-    ],
-    "leadership": [
-     {
-      "value": "Vice Chair",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "stone",
-   "name": "Michelle Stone",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2024",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "mcclain",
-   "name": "Matt McClain",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2024",
-      "source": "legistar"
-     }
-    ],
-    "leadership": [
-     {
-      "value": "Chairman",
-      "source": "legistar"
-     }
-    ]
-   },
-   "office": "County Commissioner",
-   "status": "incumbent"
-  },
-  {
-   "id": "crimi",
-   "name": "Mike Crimi",
-   "claims": {
-    "inOfficeSince": [
-     {
-      "value": "2026",
-      "source": "legistar"
+      "value": "Elected in 2024 (COUNTY COMMISSIONER - 1)",
+      "source": "soe-vf-2024"
      }
     ],
     "party": [
      {
       "value": "Republican",
-      "source": "soe-vf"
-     },
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "1",
+   "fromElections": true
+  },
+  {
+   "id": "mcclain",
+   "name": "Matt McClain",
+   "claims": {
+    "lastElection": [
      {
-      "value": "Republican",
-      "source": "soe-cf-marion"
+      "value": "Elected in 2024 (COUNTY COMMISSIONER - 3)",
+      "source": "soe-vf-2024"
      }
     ],
-    "raised": [
+    "party": [
      {
-      "value": "$176,662.70 in contributions, plus $275.93 in-kind (as of Dec 6, 2026)",
-      "source": "soe-cf-marion"
+      "value": "Republican",
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "3",
+   "fromElections": true
+  },
+  {
+   "id": "stone",
+   "name": "Michelle Stone",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2024 (COUNTY COMMISSIONER - 5)",
+      "source": "soe-vf-2024"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2024"
+     }
+    ]
+   },
+   "office": "County Commissioner",
+   "status": "incumbent",
+   "district": "5",
+   "fromElections": true
+  },
+  {
+   "id": "bryant",
+   "name": "Kathy Bryant",
+   "claims": {
+    "lastElection": [
+     {
+      "value": "Elected in 2022 (COUNTY COMMISSIONER - 2)",
+      "source": "soe-vf-2022"
+     }
+    ],
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf-2022"
      }
     ]
    },
    "office": "County Commissioner",
    "status": "incumbent",
    "district": "2",
-   "race": "bcc-d2",
-   "finance": {
-    "voterfocusId": "790",
-    "status": "Inactive - Elected"
-   }
+   "fromElections": true
   },
   {
-   "id": "bairstow",
-   "name": "Jeff Bairstow",
+   "id": "zalak",
+   "name": "Carl Zalak III",
    "claims": {
-    "inOfficeSince": [
+    "lastElection": [
      {
-      "value": "2026",
-      "source": "legistar"
+      "value": "Elected in 2022 (COUNTY COMMISSIONER - 4)",
+      "source": "soe-vf-2022"
      }
     ],
     "party": [
      {
       "value": "Republican",
-      "source": "soe-vf"
-     },
-     {
-      "value": "Republican",
-      "source": "soe-cf-marion"
-     }
-    ],
-    "raised": [
-     {
-      "value": "$42,367.34 in contributions, plus $7,732.23 in-kind (as of Dec 6, 2026)",
-      "source": "soe-cf-marion"
+      "source": "soe-vf-2022"
      }
     ]
    },
    "office": "County Commissioner",
    "status": "incumbent",
    "district": "4",
-   "race": "bcc-d4",
-   "finance": {
-    "voterfocusId": "789",
-    "status": "Active- Elected"
-   }
+   "fromElections": true
   },
   {
    "id": "cretul",
@@ -178,7 +176,7 @@
     ],
     "raised": [
      {
-      "value": "$49,098.02 in contributions, plus $1,284.25 in-kind (as of Dec 6, 2026)",
+      "value": "$49,098.02 in contributions, plus $1,284.25 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -190,6 +188,36 @@
    "finance": {
     "voterfocusId": "791",
     "status": "Inactive - Defeated"
+   }
+  },
+  {
+   "id": "crimi",
+   "name": "Mike Crimi",
+   "claims": {
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Republican",
+      "source": "soe-cf-marion"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$176,662.70 in contributions, plus $275.93 in-kind (as of Dec 7, 2026)",
+      "source": "soe-cf-marion"
+     }
+    ]
+   },
+   "office": "Candidate, County Commission",
+   "status": "open",
+   "district": "2",
+   "race": "bcc-d2",
+   "finance": {
+    "voterfocusId": "790",
+    "status": "Inactive - Elected"
    }
   },
   {
@@ -208,7 +236,7 @@
     ],
     "raised": [
      {
-      "value": "$33,756.69 in contributions (as of Dec 6, 2026)",
+      "value": "$33,756.69 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -238,7 +266,7 @@
     ],
     "raised": [
      {
-      "value": "$37,838.51 in contributions, plus $2,548.93 in-kind (as of Dec 6, 2026)",
+      "value": "$37,838.51 in contributions, plus $2,548.93 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -250,6 +278,36 @@
    "finance": {
     "voterfocusId": "792",
     "status": "Inactive - Defeated"
+   }
+  },
+  {
+   "id": "bairstow",
+   "name": "Jeff Bairstow",
+   "claims": {
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Republican",
+      "source": "soe-cf-marion"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$42,367.34 in contributions, plus $7,732.23 in-kind (as of Dec 7, 2026)",
+      "source": "soe-cf-marion"
+     }
+    ]
+   },
+   "office": "Candidate, County Commission",
+   "status": "open",
+   "district": "4",
+   "race": "bcc-d4",
+   "finance": {
+    "voterfocusId": "789",
+    "status": "Active- Elected"
    }
   },
   {
@@ -268,7 +326,7 @@
     ],
     "raised": [
      {
-      "value": "$48,235 in contributions, plus $2,485.62 in-kind (as of Dec 6, 2026)",
+      "value": "$48,235 in contributions, plus $2,485.62 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -298,7 +356,7 @@
     ],
     "raised": [
      {
-      "value": "$114,816.90 in contributions, plus $362 in-kind (as of Dec 6, 2026)",
+      "value": "$114,816.90 in contributions, plus $362 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -324,7 +382,7 @@
     ],
     "raised": [
      {
-      "value": "$0 in contributions (as of Dec 6, 2026)",
+      "value": "$0 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -344,7 +402,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$17,794 in contributions, plus $500 in-kind (as of Dec 6, 2026)",
+      "value": "$17,794 in contributions, plus $500 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -365,7 +423,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$5,149.30 in contributions (as of Dec 6, 2026)",
+      "value": "$5,149.30 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -386,7 +444,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$14,897.03 in contributions (as of Dec 6, 2026)",
+      "value": "$14,897.03 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -407,7 +465,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$33,725 in contributions, plus $448.19 in-kind (as of Dec 6, 2026)",
+      "value": "$33,725 in contributions, plus $448.19 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -428,7 +486,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$25,828.47 in contributions, plus $1,093.77 in-kind (as of Dec 6, 2026)",
+      "value": "$25,828.47 in contributions, plus $1,093.77 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -449,7 +507,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$5,312 in contributions (as of Dec 6, 2026)",
+      "value": "$5,312 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -470,7 +528,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$17,760.32 in contributions (as of Dec 6, 2026)",
+      "value": "$17,760.32 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -491,7 +549,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$5,784.32 in contributions (as of Dec 6, 2026)",
+      "value": "$5,784.32 in contributions (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
@@ -512,7 +570,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$57,931.71 in contributions, plus $4,500 in-kind (as of Dec 6, 2026)",
+      "value": "$57,931.71 in contributions, plus $4,500 in-kind (as of Dec 7, 2026)",
       "source": "soe-cf-marion"
      }
     ]
