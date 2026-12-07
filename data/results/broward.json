@@ -1,0 +1,2788 @@
+{
+ "county": "broward",
+ "url": "https://results.browardvotes.gov/ENR/browardflenr/240/en/Index_240.html",
+ "pulledAt": "2026-12-07T13:41:14Z",
+ "status": "official",
+ "updated": null,
+ "races": [
+  {
+   "office": "School Board, District 6",
+   "reported": 52,
+   "precincts": 52,
+   "candidates": [
+    {
+     "name": "Adam Cervera",
+     "party": null,
+     "pct": 54.24,
+     "votes": 47129
+    },
+    {
+     "name": "Roberto Fernandez III",
+     "party": null,
+     "pct": 45.76,
+     "votes": 39754
+    }
+   ]
+  }
+ ],
+ "all": [
+  {
+   "office": "United States Senator",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "Ashley Moody",
+     "party": "REP",
+     "pct": 33.35,
+     "votes": 220265
+    },
+    {
+     "name": "Angie Nixon",
+     "party": "DEM",
+     "pct": 65.64,
+     "votes": 433491
+    },
+    {
+     "name": "Neil J. Gillespie",
+     "party": null,
+     "pct": 1.01,
+     "votes": 6661
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress, District 20",
+   "reported": 144,
+   "precincts": 144,
+   "candidates": [
+    {
+     "name": "Brent Andersen",
+     "party": "REP",
+     "pct": 21.73,
+     "votes": 53403
+    },
+    {
+     "name": "Debbie Wasserman Schultz",
+     "party": "DEM",
+     "pct": 74.36,
+     "votes": 182752
+    },
+    {
+     "name": "Kedner Maxime",
+     "party": "IND",
+     "pct": 3.91,
+     "votes": 9599
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress, District 22",
+   "reported": 58,
+   "precincts": 58,
+   "candidates": [
+    {
+     "name": "Casey Askar",
+     "party": "REP",
+     "pct": 40.44,
+     "votes": 49581
+    },
+    {
+     "name": "Pia Dandiya",
+     "party": "DEM",
+     "pct": 59.56,
+     "votes": 73009
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress, District 24",
+   "reported": 48,
+   "precincts": 48,
+   "candidates": [
+    {
+     "name": "Te Mayonna Brown",
+     "party": "REP",
+     "pct": 22.68,
+     "votes": 14856
+    },
+    {
+     "name": "Oliver G. Gilbert III",
+     "party": "DEM",
+     "pct": 77.0,
+     "votes": 50438
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.32,
+     "votes": 209
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress, District 25",
+   "reported": 68,
+   "precincts": 68,
+   "candidates": [
+    {
+     "name": "Scott Singer",
+     "party": "REP",
+     "pct": 47.35,
+     "votes": 52008
+    },
+    {
+     "name": "Jared Moskowitz",
+     "party": "DEM",
+     "pct": 50.07,
+     "votes": 54988
+    },
+    {
+     "name": "Peter Jassenoff",
+     "party": "LPF",
+     "pct": 2.31,
+     "votes": 2538
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.27,
+     "votes": 292
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress, District 26",
+   "reported": 60,
+   "precincts": 60,
+   "candidates": [
+    {
+     "name": "Mario Diaz-Balart",
+     "party": "REP",
+     "pct": 38.52,
+     "votes": 42451
+    },
+    {
+     "name": "Nicole Locklin",
+     "party": "DEM",
+     "pct": 60.42,
+     "votes": 66580
+    },
+    {
+     "name": "Deborah Ann Meidinger Hosey",
+     "party": null,
+     "pct": 1.05,
+     "votes": 1161
+    }
+   ]
+  },
+  {
+   "office": "Governor and Lieutenant Governor",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "Byron Donalds",
+     "party": "REP",
+     "pct": 33.36,
+     "votes": 220869
+    },
+    {
+     "name": "David Jolly",
+     "party": "DEM",
+     "pct": 65.43,
+     "votes": 433259
+    },
+    {
+     "name": "Scott Eckhard Jewett",
+     "party": "LPF",
+     "pct": 0.34,
+     "votes": 2240
+    },
+    {
+     "name": "Charles Burkett",
+     "party": null,
+     "pct": 0.15,
+     "votes": 992
+    },
+    {
+     "name": "Frank J. Russo",
+     "party": null,
+     "pct": 0.27,
+     "votes": 1801
+    },
+    {
+     "name": "Moliere \"Moe\" Dimanche",
+     "party": null,
+     "pct": 0.11,
+     "votes": 708
+    },
+    {
+     "name": "Dean Ocean Abrams",
+     "party": null,
+     "pct": 0.13,
+     "votes": 883
+    },
+    {
+     "name": "Jeffrey Peter \"Dr. Jeff\" Datto",
+     "party": null,
+     "pct": 0.11,
+     "votes": 704
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.1,
+     "votes": 687
+    }
+   ]
+  },
+  {
+   "office": "Attorney General",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "James Uthmeier",
+     "party": "REP",
+     "pct": 32.69,
+     "votes": 214486
+    },
+    {
+     "name": "Jose Javier Rodriguez",
+     "party": "DEM",
+     "pct": 67.31,
+     "votes": 441577
+    }
+   ]
+  },
+  {
+   "office": "Chief Financial Officer",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "Blaise Ingoglia",
+     "party": "REP",
+     "pct": 33.21,
+     "votes": 215705
+    },
+    {
+     "name": "Annette Taddeo",
+     "party": "DEM",
+     "pct": 66.79,
+     "votes": 433836
+    }
+   ]
+  },
+  {
+   "office": "Commissioner of Agriculture",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "Wilton Simpson",
+     "party": "REP",
+     "pct": 33.38,
+     "votes": 217561
+    },
+    {
+     "name": "Joey Mendoza Atkins",
+     "party": "DEM",
+     "pct": 66.29,
+     "votes": 432003
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.33,
+     "votes": 2125
+    }
+   ]
+  },
+  {
+   "office": "State Senator, District 30",
+   "reported": 63,
+   "precincts": 63,
+   "candidates": [
+    {
+     "name": "Hector Rivera",
+     "party": "REP",
+     "pct": 33.05,
+     "votes": 43743
+    },
+    {
+     "name": "Lauren Book",
+     "party": "DEM",
+     "pct": 66.95,
+     "votes": 88606
+    }
+   ]
+  },
+  {
+   "office": "State Senator, District 32",
+   "reported": 99,
+   "precincts": 99,
+   "candidates": [
+    {
+     "name": "Rosalind Osgood",
+     "party": "DEM",
+     "pct": 86.13,
+     "votes": 142988
+    },
+    {
+     "name": "Crescente Furnaguera",
+     "party": null,
+     "pct": 13.87,
+     "votes": 23029
+    }
+   ]
+  },
+  {
+   "office": "State Representative, District 100",
+   "reported": 39,
+   "precincts": 39,
+   "candidates": [
+    {
+     "name": "Yoni Anijar",
+     "party": "REP",
+     "pct": 47.98,
+     "votes": 34825
+    },
+    {
+     "name": "Michael Terence Ferguson",
+     "party": "DEM",
+     "pct": 52.02,
+     "votes": 37761
+    }
+   ]
+  },
+  {
+   "office": "State Representative, District 101",
+   "reported": 35,
+   "precincts": 35,
+   "candidates": [
+    {
+     "name": "Hillary Cassel",
+     "party": "REP",
+     "pct": 44.0,
+     "votes": 22287
+    },
+    {
+     "name": "Todd Delmay",
+     "party": "DEM",
+     "pct": 56.0,
+     "votes": 28362
+    }
+   ]
+  },
+  {
+   "office": "State Representative, District 102",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Mery Lopez-Palma",
+     "party": "REP",
+     "pct": 40.12,
+     "votes": 28770
+    },
+    {
+     "name": "Michael \"Mike\" Friend",
+     "party": "DEM",
+     "pct": 59.88,
+     "votes": 42937
+    }
+   ]
+  },
+  {
+   "office": "State Representative, District 103",
+   "reported": 33,
+   "precincts": 33,
+   "candidates": [
+    {
+     "name": "Imtiaz Mohammad",
+     "party": "REP",
+     "pct": 30.65,
+     "votes": 20932
+    },
+    {
+     "name": "Robin Bartleman",
+     "party": "DEM",
+     "pct": 69.35,
+     "votes": 47351
+    }
+   ]
+  },
+  {
+   "office": "Justice of the Supreme Court, Carlos G. Muniz",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 47.39,
+     "votes": 283509
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 52.61,
+     "votes": 314783
+    }
+   ]
+  },
+  {
+   "office": "Fourth District Court of Appeal, Alan O. Forst",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 50.17,
+     "votes": 296234
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 49.83,
+     "votes": 294260
+    }
+   ]
+  },
+  {
+   "office": "Fourth District Court of Appeal, Mark W. Klingensmith",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 48.91,
+     "votes": 286096
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 51.09,
+     "votes": 298827
+    }
+   ]
+  },
+  {
+   "office": "Fourth District Court of Appeal, Johnathan D. Lott",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 50.31,
+     "votes": 294176
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 49.69,
+     "votes": 290499
+    }
+   ]
+  },
+  {
+   "office": "Fourth District Court of Appeal, Shannon K. Shaw",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 52.04,
+     "votes": 304891
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 47.96,
+     "votes": 280969
+    }
+   ]
+  },
+  {
+   "office": "Fourth District Court of Appeal, Caroline Cahill Shepherd",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 52.48,
+     "votes": 306700
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 47.52,
+     "votes": 277692
+    }
+   ]
+  },
+  {
+   "office": "Circuit Judge, 17th Judicial Circuit, Group 52",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "David Andrew Fry",
+     "party": null,
+     "pct": 46.22,
+     "votes": 261511
+    },
+    {
+     "name": "Tamar Hamilton",
+     "party": null,
+     "pct": 53.78,
+     "votes": 304328
+    }
+   ]
+  },
+  {
+   "office": "School Board, District 6",
+   "reported": 52,
+   "precincts": 52,
+   "candidates": [
+    {
+     "name": "Adam Cervera",
+     "party": null,
+     "pct": 54.24,
+     "votes": 47129
+    },
+    {
+     "name": "Roberto Fernandez III",
+     "party": null,
+     "pct": 45.76,
+     "votes": 39754
+    }
+   ]
+  },
+  {
+   "office": "Coral Springs, Mayor",
+   "reported": 17,
+   "precincts": 17,
+   "candidates": [
+    {
+     "name": "Scott J. Brook",
+     "party": null,
+     "pct": 55.85,
+     "votes": 23414
+    },
+    {
+     "name": "Joshua Antonio Simmons",
+     "party": null,
+     "pct": 44.15,
+     "votes": 18511
+    }
+   ]
+  },
+  {
+   "office": "Coral Springs, Commissioner, Seat 3",
+   "reported": 17,
+   "precincts": 17,
+   "candidates": [
+    {
+     "name": "William \"Bill\" Capplis",
+     "party": null,
+     "pct": 38.91,
+     "votes": 15616
+    },
+    {
+     "name": "Kohy Holmes",
+     "party": null,
+     "pct": 6.76,
+     "votes": 2714
+    },
+    {
+     "name": "Marly Metayer",
+     "party": null,
+     "pct": 35.0,
+     "votes": 14048
+    },
+    {
+     "name": "Erick Nyatenya",
+     "party": null,
+     "pct": 4.16,
+     "votes": 1671
+    },
+    {
+     "name": "Terry Ann Williams Edden",
+     "party": null,
+     "pct": 15.16,
+     "votes": 6085
+    }
+   ]
+  },
+  {
+   "office": "Coral Springs, Commissioner, Seat 4",
+   "reported": 17,
+   "precincts": 17,
+   "candidates": [
+    {
+     "name": "Jeffrey \"Jeff\" Adelman",
+     "party": null,
+     "pct": 43.13,
+     "votes": 17407
+    },
+    {
+     "name": "Tristan Celestin",
+     "party": null,
+     "pct": 12.36,
+     "votes": 4987
+    },
+    {
+     "name": "Jennifer Levi",
+     "party": null,
+     "pct": 44.51,
+     "votes": 17961
+    }
+   ]
+  },
+  {
+   "office": "Dania Beach, Commissioner",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Kristof Von Anderson",
+     "party": null,
+     "pct": 11.75,
+     "votes": 1376
+    },
+    {
+     "name": "Maoz Druskin",
+     "party": null,
+     "pct": 12.62,
+     "votes": 1478
+    },
+    {
+     "name": "Diana Fahmie",
+     "party": null,
+     "pct": 23.59,
+     "votes": 2762
+    },
+    {
+     "name": "Aaron \"A-1\" Hollis",
+     "party": null,
+     "pct": 4.99,
+     "votes": 584
+    },
+    {
+     "name": "Kevin Johnson",
+     "party": null,
+     "pct": 20.96,
+     "votes": 2454
+    },
+    {
+     "name": "Colman W. Ryan",
+     "party": null,
+     "pct": 26.1,
+     "votes": 3056
+    }
+   ]
+  },
+  {
+   "office": "Davie, Mayor, At-Large",
+   "reported": 23,
+   "precincts": 23,
+   "candidates": [
+    {
+     "name": "Judith \"Judy\" Paul",
+     "party": null,
+     "pct": 59.82,
+     "votes": 18671
+    },
+    {
+     "name": "Jacqueline \"Jackie\" Rocha",
+     "party": null,
+     "pct": 40.18,
+     "votes": 12543
+    }
+   ]
+  },
+  {
+   "office": "Davie, Councilmember, District 1",
+   "reported": 6,
+   "precincts": 6,
+   "candidates": [
+    {
+     "name": "Lains Love Albert",
+     "party": null,
+     "pct": 21.06,
+     "votes": 1047
+    },
+    {
+     "name": "Heloise Giraldo",
+     "party": null,
+     "pct": 26.21,
+     "votes": 1303
+    },
+    {
+     "name": "Michelle Whitman",
+     "party": null,
+     "pct": 52.73,
+     "votes": 2621
+    }
+   ]
+  },
+  {
+   "office": "Davie, Councilmember, District 3",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "Toula Amanna",
+     "party": null,
+     "pct": 8.07,
+     "votes": 646
+    },
+    {
+     "name": "Stephen Korka",
+     "party": null,
+     "pct": 18.93,
+     "votes": 1515
+    },
+    {
+     "name": "Jordan Nelson",
+     "party": null,
+     "pct": 14.44,
+     "votes": 1156
+    },
+    {
+     "name": "Susan Starkey",
+     "party": null,
+     "pct": 58.56,
+     "votes": 4687
+    }
+   ]
+  },
+  {
+   "office": "Davie, Councilmember, District 4",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "Alexander \"Alex\" Barr",
+     "party": null,
+     "pct": 42.73,
+     "votes": 4126
+    },
+    {
+     "name": "Marlon Luis",
+     "party": null,
+     "pct": 39.23,
+     "votes": 3788
+    },
+    {
+     "name": "Roxana Milan",
+     "party": null,
+     "pct": 18.05,
+     "votes": 1743
+    }
+   ]
+  },
+  {
+   "office": "Fort Lauderdale, Commissioner, District 1",
+   "reported": 11,
+   "precincts": 11,
+   "candidates": [
+    {
+     "name": "Heather Moraitis",
+     "party": null,
+     "pct": 49.04,
+     "votes": 8553
+    },
+    {
+     "name": "John E. Rodstrom",
+     "party": null,
+     "pct": 46.68,
+     "votes": 8142
+    },
+    {
+     "name": "Garry Smyth",
+     "party": null,
+     "pct": 4.28,
+     "votes": 746
+    }
+   ]
+  },
+  {
+   "office": "Hallandale Beach, Commissioner, Seat 1",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Mike Butler",
+     "party": null,
+     "pct": 56.02,
+     "votes": 5073
+    },
+    {
+     "name": "Matthew Mickens",
+     "party": null,
+     "pct": 20.3,
+     "votes": 1838
+    },
+    {
+     "name": "Viktor Vaynshteyn",
+     "party": null,
+     "pct": 23.68,
+     "votes": 2144
+    }
+   ]
+  },
+  {
+   "office": "Hallandale Beach, Commissioner, Seat 2",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Joy D. Adams",
+     "party": null,
+     "pct": 72.46,
+     "votes": 6570
+    },
+    {
+     "name": "Cheryl \"WhoDat\" Robinson",
+     "party": null,
+     "pct": 27.54,
+     "votes": 2497
+    }
+   ]
+  },
+  {
+   "office": "Hollywood, Commissioner, District 1",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "I. Feldman",
+     "party": null,
+     "pct": 16.45,
+     "votes": 1395
+    },
+    {
+     "name": "Brian A. Paruas",
+     "party": null,
+     "pct": 22.8,
+     "votes": 1933
+    },
+    {
+     "name": "Catherine \"Cat\" Uden",
+     "party": null,
+     "pct": 60.75,
+     "votes": 5150
+    }
+   ]
+  },
+  {
+   "office": "Hollywood, Commissioner, District 3",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "David Raskind",
+     "party": null,
+     "pct": 39.73,
+     "votes": 3068
+    },
+    {
+     "name": "Alex Recio",
+     "party": null,
+     "pct": 60.27,
+     "votes": 4655
+    }
+   ]
+  },
+  {
+   "office": "Hollywood, Commissioner, District 5",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Erin Marvasti",
+     "party": null,
+     "pct": 47.01,
+     "votes": 3324
+    },
+    {
+     "name": "Adam Roberti",
+     "party": null,
+     "pct": 52.99,
+     "votes": 3747
+    }
+   ]
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Mayor",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Edmund Fred Malkoon",
+     "party": null,
+     "pct": 46.18,
+     "votes": 1398
+    },
+    {
+     "name": "Randolph \"Randy\" Strauss",
+     "party": null,
+     "pct": 53.82,
+     "votes": 1629
+    }
+   ]
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Commissioner, Seat 1",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Howard Goldberg",
+     "party": null,
+     "pct": 49.47,
+     "votes": 1491
+    },
+    {
+     "name": "Theo Poulopoulos",
+     "party": null,
+     "pct": 50.53,
+     "votes": 1523
+    }
+   ]
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Commissioner, Seat 2",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Justin Bartholomew",
+     "party": null,
+     "pct": 42.55,
+     "votes": 1236
+    },
+    {
+     "name": "Patrick Ferguson",
+     "party": null,
+     "pct": 57.45,
+     "votes": 1669
+    }
+   ]
+  },
+  {
+   "office": "Lauderhill, Mayor",
+   "reported": 10,
+   "precincts": 10,
+   "candidates": [
+    {
+     "name": "Denise D. Grant",
+     "party": null,
+     "pct": 84.77,
+     "votes": 17677
+    },
+    {
+     "name": "Pauline L. Ricketts",
+     "party": null,
+     "pct": 15.23,
+     "votes": 3177
+    }
+   ]
+  },
+  {
+   "office": "Lauderhill, Commissioner, Seat 4",
+   "reported": 10,
+   "precincts": 10,
+   "candidates": [
+    {
+     "name": "Richard Campbell",
+     "party": null,
+     "pct": 54.38,
+     "votes": 11121
+    },
+    {
+     "name": "Jalecia K. Mack",
+     "party": null,
+     "pct": 6.44,
+     "votes": 1317
+    },
+    {
+     "name": "Madline Noel",
+     "party": null,
+     "pct": 17.1,
+     "votes": 3497
+    },
+    {
+     "name": "Mary Smith",
+     "party": null,
+     "pct": 22.07,
+     "votes": 4514
+    }
+   ]
+  },
+  {
+   "office": "Margate, Commissioner, Seat 3",
+   "reported": 10,
+   "precincts": 10,
+   "candidates": [
+    {
+     "name": "Antonio V. Arserio",
+     "party": null,
+     "pct": 49.44,
+     "votes": 9060
+    },
+    {
+     "name": "Jonathan Kraljic",
+     "party": null,
+     "pct": 12.98,
+     "votes": 2378
+    },
+    {
+     "name": "Mindy W. Lee",
+     "party": null,
+     "pct": 31.77,
+     "votes": 5821
+    },
+    {
+     "name": "Sloan Robbins",
+     "party": null,
+     "pct": 5.81,
+     "votes": 1065
+    }
+   ]
+  },
+  {
+   "office": "Margate, Commissioner, Seat 5",
+   "reported": 10,
+   "precincts": 10,
+   "candidates": [
+    {
+     "name": "Theresa Booker",
+     "party": null,
+     "pct": 35.8,
+     "votes": 6392
+    },
+    {
+     "name": "Nina Culver",
+     "party": null,
+     "pct": 40.93,
+     "votes": 7308
+    },
+    {
+     "name": "Lesa \"LE\" Peerman",
+     "party": null,
+     "pct": 23.26,
+     "votes": 4153
+    }
+   ]
+  },
+  {
+   "office": "North Lauderdale, Mayor, At-Large",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "Samson Borgelin",
+     "party": null,
+     "pct": 57.18,
+     "votes": 6405
+    },
+    {
+     "name": "Tosha Chambers",
+     "party": null,
+     "pct": 11.95,
+     "votes": 1339
+    },
+    {
+     "name": "Willnae LaCroix",
+     "party": null,
+     "pct": 30.87,
+     "votes": 3458
+    }
+   ]
+  },
+  {
+   "office": "Oakland Park, Commissioner",
+   "reported": 9,
+   "precincts": 9,
+   "candidates": [
+    {
+     "name": "David Anderson",
+     "party": null,
+     "pct": 19.02,
+     "votes": 3481
+    },
+    {
+     "name": "Steven R. Arnst",
+     "party": null,
+     "pct": 19.0,
+     "votes": 3477
+    },
+    {
+     "name": "Chris Fischer",
+     "party": null,
+     "pct": 28.97,
+     "votes": 5300
+    },
+    {
+     "name": "Tim Lonergan",
+     "party": null,
+     "pct": 33.01,
+     "votes": 6039
+    }
+   ]
+  },
+  {
+   "office": "Plantation, Mayor",
+   "reported": 16,
+   "precincts": 16,
+   "candidates": [
+    {
+     "name": "Timothy J. Fadgen",
+     "party": null,
+     "pct": 35.65,
+     "votes": 12212
+    },
+    {
+     "name": "Nick Sortal",
+     "party": null,
+     "pct": 64.35,
+     "votes": 22042
+    }
+   ]
+  },
+  {
+   "office": "Plantation, Councilmember, Group 4",
+   "reported": 16,
+   "precincts": 16,
+   "candidates": [
+    {
+     "name": "Aston Bright",
+     "party": null,
+     "pct": 63.08,
+     "votes": 19932
+    },
+    {
+     "name": "H. Wayne Clark Jr.",
+     "party": null,
+     "pct": 36.92,
+     "votes": 11666
+    }
+   ]
+  },
+  {
+   "office": "Pompano Beach, Commissioner, District 1",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Audrey Anne Fesik",
+     "party": null,
+     "pct": 52.82,
+     "votes": 4759
+    },
+    {
+     "name": "Keriann Worley",
+     "party": null,
+     "pct": 47.18,
+     "votes": 4251
+    }
+   ]
+  },
+  {
+   "office": "Pompano Beach, Commissioner, District 2",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Rhonda Eaton",
+     "party": null,
+     "pct": 64.51,
+     "votes": 3358
+    },
+    {
+     "name": "Freddy York",
+     "party": null,
+     "pct": 19.5,
+     "votes": 1015
+    },
+    {
+     "name": "Brandi Zabadal",
+     "party": null,
+     "pct": 15.98,
+     "votes": 832
+    }
+   ]
+  },
+  {
+   "office": "Pompano Beach, Commissioner, District 3",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Alison Fournier",
+     "party": null,
+     "pct": 63.53,
+     "votes": 3941
+    },
+    {
+     "name": "Tom McMahon",
+     "party": null,
+     "pct": 36.47,
+     "votes": 2262
+    }
+   ]
+  },
+  {
+   "office": "Pompano Beach, Commissioner, District 4",
+   "reported": 6,
+   "precincts": 6,
+   "candidates": [
+    {
+     "name": "Patricia Hawkins-Williams",
+     "party": null,
+     "pct": 57.65,
+     "votes": 2606
+    },
+    {
+     "name": "Beverly Perkins",
+     "party": null,
+     "pct": 34.25,
+     "votes": 1548
+    },
+    {
+     "name": "Mary Phillips",
+     "party": null,
+     "pct": 8.1,
+     "votes": 366
+    }
+   ]
+  },
+  {
+   "office": "Sunrise, Commissioner, Seat C",
+   "reported": 17,
+   "precincts": 17,
+   "candidates": [
+    {
+     "name": "Evelyn B. Bryant",
+     "party": null,
+     "pct": 39.17,
+     "votes": 11358
+    },
+    {
+     "name": "Neil C. Kerch",
+     "party": null,
+     "pct": 47.62,
+     "votes": 13807
+    },
+    {
+     "name": "Emoni Nicole McGregor",
+     "party": null,
+     "pct": 13.21,
+     "votes": 3831
+    }
+   ]
+  },
+  {
+   "office": "Sunrise, Commissioner, Seat D",
+   "reported": 17,
+   "precincts": 17,
+   "candidates": [
+    {
+     "name": "Jacqueline A. Guzman",
+     "party": null,
+     "pct": 68.57,
+     "votes": 20002
+    },
+    {
+     "name": "Niccole M. Pazos",
+     "party": null,
+     "pct": 31.43,
+     "votes": 9170
+    }
+   ]
+  },
+  {
+   "office": "Tamarac, Commissioner, District 4",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Kicia Daniel",
+     "party": null,
+     "pct": 65.36,
+     "votes": 4180
+    },
+    {
+     "name": "Carol Mendelson",
+     "party": null,
+     "pct": 34.64,
+     "votes": 2215
+    }
+   ]
+  },
+  {
+   "office": "West Park, Commissioner, Seat 1",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Derrick Jones Jr.",
+     "party": null,
+     "pct": 51.4,
+     "votes": 2252
+    },
+    {
+     "name": "Katrina V. Touchstone",
+     "party": null,
+     "pct": 48.6,
+     "votes": 2129
+    }
+   ]
+  },
+  {
+   "office": "West Park, Commissioner, Seat 2",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Jajuan Burton",
+     "party": null,
+     "pct": 55.15,
+     "votes": 2368
+    },
+    {
+     "name": "Brandon Smith",
+     "party": null,
+     "pct": 44.85,
+     "votes": 1926
+    }
+   ]
+  },
+  {
+   "office": "Weston, Commissioner, Seat 3",
+   "reported": 9,
+   "precincts": 9,
+   "candidates": [
+    {
+     "name": "Patricia C. Bernardini",
+     "party": null,
+     "pct": 67.67,
+     "votes": 14616
+    },
+    {
+     "name": "German Melo",
+     "party": null,
+     "pct": 32.33,
+     "votes": 6982
+    }
+   ]
+  },
+  {
+   "office": "Weston, Commissioner, Seat 4",
+   "reported": 9,
+   "precincts": 9,
+   "candidates": [
+    {
+     "name": "Jaime A. Herrero",
+     "party": null,
+     "pct": 48.4,
+     "votes": 10386
+    },
+    {
+     "name": "Alfredo Ortega",
+     "party": null,
+     "pct": 51.6,
+     "votes": 11071
+    }
+   ]
+  },
+  {
+   "office": "Wilton Manors, Mayor",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Julie A. Carson",
+     "party": null,
+     "pct": 63.41,
+     "votes": 3639
+    },
+    {
+     "name": "Jerry Fisichelli",
+     "party": null,
+     "pct": 3.76,
+     "votes": 216
+    },
+    {
+     "name": "Paul Rolli",
+     "party": null,
+     "pct": 32.83,
+     "votes": 1884
+    }
+   ]
+  },
+  {
+   "office": "Wilton Manors, Commissioner",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Angel Burgos",
+     "party": null,
+     "pct": 30.33,
+     "votes": 2712
+    },
+    {
+     "name": "Don D'Arminio",
+     "party": null,
+     "pct": 36.13,
+     "votes": 3231
+    },
+    {
+     "name": "Manish Kalra",
+     "party": null,
+     "pct": 7.88,
+     "votes": 705
+    },
+    {
+     "name": "Scott Newton",
+     "party": null,
+     "pct": 25.65,
+     "votes": 2294
+    }
+   ]
+  },
+  {
+   "office": "Central Broward Water Control District, Zone 6",
+   "reported": 12,
+   "precincts": 12,
+   "candidates": [
+    {
+     "name": "David Donzella",
+     "party": null,
+     "pct": 64.83,
+     "votes": 5381
+    },
+    {
+     "name": "Patrick J. Mason",
+     "party": null,
+     "pct": 35.17,
+     "votes": 2919
+    }
+   ]
+  },
+  {
+   "office": "Coral Springs Improvement District, Seat 4",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Travis McEwen",
+     "party": null,
+     "pct": 57.03,
+     "votes": 6850
+    },
+    {
+     "name": "Maryam Omidi",
+     "party": null,
+     "pct": 42.97,
+     "votes": 5162
+    }
+   ]
+  },
+  {
+   "office": "Coral Springs Improvement District, Seat 5",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Michael Kraus",
+     "party": null,
+     "pct": 60.54,
+     "votes": 7386
+    },
+    {
+     "name": "Curt Tiefenbrun",
+     "party": null,
+     "pct": 39.46,
+     "votes": 4815
+    }
+   ]
+  },
+  {
+   "office": "Monterra Community Development District, Seat 2",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Syed Hashem",
+     "party": null,
+     "pct": 37.46,
+     "votes": 466
+    },
+    {
+     "name": "Adam Zee",
+     "party": null,
+     "pct": 62.54,
+     "votes": 778
+    }
+   ]
+  },
+  {
+   "office": "Orchid Grove Community Development District, Seat 5",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Jill Jernigan Quigley",
+     "party": null,
+     "pct": 64.2,
+     "votes": 208
+    },
+    {
+     "name": "Edward K. Wolling",
+     "party": null,
+     "pct": 35.8,
+     "votes": 116
+    }
+   ]
+  },
+  {
+   "office": "South Broward Drainage District, Zone 2",
+   "reported": 6,
+   "precincts": 6,
+   "candidates": [
+    {
+     "name": "Alanna Orlen Mersinger",
+     "party": null,
+     "pct": 64.51,
+     "votes": 8342
+    },
+    {
+     "name": "Steven Zucker",
+     "party": null,
+     "pct": 35.49,
+     "votes": 4589
+    }
+   ]
+  },
+  {
+   "office": "South Broward Drainage District, Zone 4",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Luis Pedraza",
+     "party": null,
+     "pct": 48.87,
+     "votes": 6954
+    },
+    {
+     "name": "Mercedes B. Santana-Woodall",
+     "party": null,
+     "pct": 51.13,
+     "votes": 7277
+    }
+   ]
+  },
+  {
+   "office": "South Broward Drainage District, Zone 5",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "Richard Andrews",
+     "party": null,
+     "pct": 59.49,
+     "votes": 5931
+    },
+    {
+     "name": "Sean Knowles",
+     "party": null,
+     "pct": 40.51,
+     "votes": 4039
+    }
+   ]
+  },
+  {
+   "office": "Sunshine Water Control District, Seat 4",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Angelo \"Chuck\" LaRussell",
+     "party": null,
+     "pct": 39.67,
+     "votes": 5259
+    },
+    {
+     "name": "Jose \"Joe\" Morera",
+     "party": null,
+     "pct": 60.33,
+     "votes": 7998
+    }
+   ]
+  },
+  {
+   "office": "Sunshine Water Control District, Seat 5",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Prem Mirpuri",
+     "party": null,
+     "pct": 38.62,
+     "votes": 4839
+    },
+    {
+     "name": "Paul Stepler",
+     "party": null,
+     "pct": 61.38,
+     "votes": 7690
+    }
+   ]
+  },
+  {
+   "office": "Turtle Run Community Development District, Seat 1",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Chris Kapish",
+     "party": null,
+     "pct": 33.11,
+     "votes": 391
+    },
+    {
+     "name": "James \"Rob\" Shipe",
+     "party": null,
+     "pct": 66.89,
+     "votes": 790
+    }
+   ]
+  },
+  {
+   "office": "Turtle Run Community Development District, Seat 2",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Lloyd List",
+     "party": null,
+     "pct": 50.91,
+     "votes": 586
+    },
+    {
+     "name": "Virginia \"Ginny\" Tropea",
+     "party": null,
+     "pct": 49.09,
+     "votes": 565
+    }
+   ]
+  },
+  {
+   "office": "Turtle Run Community Development District, Seat 3",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Elzbieta \"Liz\" Jochim",
+     "party": null,
+     "pct": 52.09,
+     "votes": 585
+    },
+    {
+     "name": "Kenneth Murray",
+     "party": null,
+     "pct": 47.91,
+     "votes": 538
+    }
+   ]
+  },
+  {
+   "office": "Walnut Creek Community Development District, Seat 1",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Allan Beckmann Jr.",
+     "party": null,
+     "pct": 62.88,
+     "votes": 642
+    },
+    {
+     "name": "Michael Cuevas",
+     "party": null,
+     "pct": 37.12,
+     "votes": 379
+    }
+   ]
+  },
+  {
+   "office": "Walnut Creek Community Development District, Seat 3",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Alison Hibbert Saffold",
+     "party": null,
+     "pct": 67.79,
+     "votes": 705
+    },
+    {
+     "name": "Juan Manuel Vazquez Canas",
+     "party": null,
+     "pct": 32.21,
+     "votes": 335
+    }
+   ]
+  },
+  {
+   "office": "No. 1 Constitutional Amendment",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 37.96,
+     "votes": 233271
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 62.04,
+     "votes": 381225
+    }
+   ]
+  },
+  {
+   "office": "No. 2 Constitutional Amendment",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 48.8,
+     "votes": 300630
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 51.2,
+     "votes": 315398
+    }
+   ]
+  },
+  {
+   "office": "No. 3 Constitutional Amendment",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 57.2,
+     "votes": 356415
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 42.8,
+     "votes": 266715
+    }
+   ]
+  },
+  {
+   "office": "Broward County, Question 1",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "FOR THE 0.25 CENT TAX",
+     "party": null,
+     "pct": 54.67,
+     "votes": 335295
+    },
+    {
+     "name": "AGAINST THE 0.25 CENT TAX",
+     "party": null,
+     "pct": 45.33,
+     "votes": 278053
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Broward County, Question 2",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 50.7,
+     "votes": 301461
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 49.3,
+     "votes": 293094
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Broward County, Question 3",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 69.38,
+     "votes": 419893
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 30.62,
+     "votes": 185308
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "School Board, Question 1",
+   "reported": 346,
+   "precincts": 346,
+   "candidates": [
+    {
+     "name": "YES - For the one-mill property tax levy",
+     "party": null,
+     "pct": 66.59,
+     "votes": 418526
+    },
+    {
+     "name": "NO - Against the one-mill property tax levy",
+     "party": null,
+     "pct": 33.41,
+     "votes": 209964
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Coconut Creek, Question 1",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 81.98,
+     "votes": 14965
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 18.02,
+     "votes": 3289
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Coconut Creek, Question 2",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 83.65,
+     "votes": 15827
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 16.35,
+     "votes": 3094
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Coconut Creek, Question 3",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 65.49,
+     "votes": 11867
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 34.51,
+     "votes": 6252
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Coconut Creek, Question 4",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 59.66,
+     "votes": 10599
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 40.34,
+     "votes": 7168
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Coconut Creek, Question 5",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 82.43,
+     "votes": 14859
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 17.57,
+     "votes": 3168
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Cooper City, Question 1",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 49.8,
+     "votes": 6667
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 50.2,
+     "votes": 6721
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Cooper City, Question 2",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 52.96,
+     "votes": 6920
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 47.04,
+     "votes": 6147
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Cooper City, Question 3",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 69.79,
+     "votes": 9308
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 30.21,
+     "votes": 4029
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question A",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 55.89,
+     "votes": 12513
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 44.11,
+     "votes": 9877
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question B",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 54.28,
+     "votes": 12228
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 45.72,
+     "votes": 10300
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question C",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 69.38,
+     "votes": 16122
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 30.62,
+     "votes": 7116
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question D",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 41.75,
+     "votes": 9605
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 58.25,
+     "votes": 13401
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question E",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 22.51,
+     "votes": 5077
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 77.49,
+     "votes": 17482
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question F",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 47.08,
+     "votes": 10474
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 52.92,
+     "votes": 11773
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question G",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 29.02,
+     "votes": 6477
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 70.98,
+     "votes": 15844
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question H",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 26.35,
+     "votes": 5967
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 73.65,
+     "votes": 16677
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Deerfield Beach, Question I",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 48.79,
+     "votes": 10951
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 51.21,
+     "votes": 11492
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 1",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 78.61,
+     "votes": 45981
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 21.39,
+     "votes": 12513
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 2",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 81.08,
+     "votes": 47895
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 18.92,
+     "votes": 11174
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 3",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 62.6,
+     "votes": 36910
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 37.4,
+     "votes": 22048
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 4",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 82.1,
+     "votes": 48533
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 17.9,
+     "votes": 10578
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 5",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 65.2,
+     "votes": 37013
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 34.8,
+     "votes": 19754
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 6",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 46.17,
+     "votes": 26374
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 53.83,
+     "votes": 30754
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 7",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 62.27,
+     "votes": 35243
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 37.73,
+     "votes": 21352
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 8",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 70.66,
+     "votes": 41304
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 29.34,
+     "votes": 17153
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 9",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 54.06,
+     "votes": 31269
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 45.94,
+     "votes": 26567
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Fort Lauderdale, Question 10",
+   "reported": 42,
+   "precincts": 42,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 54.75,
+     "votes": 31720
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 45.25,
+     "votes": 26214
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Hollywood, Question 1",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 64.43,
+     "votes": 26561
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 35.57,
+     "votes": 14664
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Hollywood, Question 2",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 59.99,
+     "votes": 25786
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 40.01,
+     "votes": 17201
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 1",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 60.12,
+     "votes": 1738
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 39.88,
+     "votes": 1153
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 2",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 46.5,
+     "votes": 1394
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 53.5,
+     "votes": 1604
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 3",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 46.85,
+     "votes": 1400
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 53.15,
+     "votes": 1588
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 4",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 42.68,
+     "votes": 1245
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 57.32,
+     "votes": 1672
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 5",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 60.24,
+     "votes": 1759
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 39.76,
+     "votes": 1161
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 6",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 57.25,
+     "votes": 1658
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 42.75,
+     "votes": 1238
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 7",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 63.25,
+     "votes": 1852
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 36.75,
+     "votes": 1076
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Lauderdale-by-the-Sea, Question 8",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 67.88,
+     "votes": 2003
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 32.12,
+     "votes": 948
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "North Lauderdale, Question 1",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 76.01,
+     "votes": 7908
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 23.99,
+     "votes": 2496
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "North Lauderdale, Question 2",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 79.0,
+     "votes": 8609
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 21.0,
+     "votes": 2288
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "North Lauderdale, Question 3",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 62.24,
+     "votes": 6774
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 37.76,
+     "votes": 4110
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "North Lauderdale, Question 4",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 77.63,
+     "votes": 8315
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 22.37,
+     "votes": 2396
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "North Lauderdale, Question 5",
+   "reported": 7,
+   "precincts": 7,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 69.0,
+     "votes": 7292
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 31.0,
+     "votes": 3276
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Pembroke Pines, Question",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 53.97,
+     "votes": 31537
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 46.03,
+     "votes": 26900
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Southwest Ranches, Question",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 32.93,
+     "votes": 1100
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 67.07,
+     "votes": 2240
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Wilton Manors, Question",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "YES",
+     "party": null,
+     "pct": 70.12,
+     "votes": 4008
+    },
+    {
+     "name": "NO",
+     "party": null,
+     "pct": 29.88,
+     "votes": 1708
+    }
+   ],
+   "group": "measure"
+  }
+ ]
+}

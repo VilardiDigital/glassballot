@@ -49,13 +49,18 @@ Around elections it is a ballot guide, then a results guide.
       31 counties read official on their own, plus Pinellas (Clarity, set by hand) and Lake (its box says the
       canvassing board filed official results Nov 13; `"certified": true` in data/enr_ids.json). 41 winners were
       seated; logged on /corrections. Still "unofficial" because their pages say nothing either way (or Baker, which
-      still says "UNOFFICIAL"): alachua, baker, bay, bradford, calhoun, charlotte, columbia, desoto, escambia,
-      franklin, gadsden, gilchrist, glades, gulf, hardee, hendry, highlands, holmes, lafayette, liberty,
-      okeechobee, sarasota, suwannee, union, wakulla, walton, washington. For each, confirm on the
+      still says "UNOFFICIAL"): baker, bay, charlotte, franklin, gadsden, gilchrist, gulf, hardee, hendry, highlands,
+      holmes, lafayette, liberty, osceola, sarasota, suwannee, union, walton, washington (19). For each, confirm on the
       county Supervisor of Elections' own site (canvass/certification notice or official results PDF), then set
       `"certified": true` with a `certifiedNote` naming the source.
       Done Nov 30: Pasco (canvassing board's signed post-certification audit report, Nov 16; the PDF opens in the
       browser now), Lee (SOE press release Nov 17) and Seminole (SOE notice Nov 13). Logged on /corrections.
+      Done Dec 7: Alachua (signed canvassing board certificate), Bradford, Calhoun, DeSoto and Glades (post-certification
+      audit reports), Columbia, Okeechobee and Wakulla (home page labels the results "OFFICIAL"), Escambia (its full
+      results page says official). Charlotte's and Gilchrist's home pages still said "UNOFFICIAL RESULTS" on Dec 7.
+      Baker's home page says "OFFICIAL RESULTS" but the results page it links says "UNOFFICIAL", so it stays unofficial.
+      Gulf, Suwannee and Lafayette have a "View Official Results" button, which could be standard wording; look for a
+      certificate or audit report before counting it.
       Leads: WGCU (Nov 17) reports Charlotte, Sarasota, DeSoto, Okeechobee, Glades, Highlands and Hendry also
       certified, but news isn't enough; find each SOE's own notice. sarasotavotes.gov's News Flash had nothing.
 - [x] **Pinellas School Board D3 recount.** No recount: Dawn Peters told the elections office she would not contest
@@ -66,12 +71,24 @@ Around elections it is a ballot guide, then a results guide.
 - [x] **Suwannee County Commission D2 recount.** Done Nov 30: the race page said a recount might come; it was held
       Nov 10 (DeLoach by 1 vote). New data/recounts_2026.json holds recount outcomes for automatic counties and
       pipeline/bootstrap.py applies it on every rebuild. Logged on /corrections.
-- [ ] **Other races in recount range.** Check every race the site flags "Close enough for a recount" (margin 0.5% or
+- [x] **November races shown as "settled before November".** Found and fixed Dec 7. Once counties marked candidates
+      Elected/Defeated, the nightly rebuild treated Nov 3 races in most automatic counties as decided earlier and added
+      primary losers to race pages. A seat with votes in the county's Nov 3 results now counts as a November race
+      (november_race() in pipeline/sources/results.py; data/nov_candidates_2026.json has who was on the ballot).
+- [x] **Other races in recount range.** Done Dec 7: only Pinellas SB D3, Suwannee D2 and Escambia D4 are within 0.5%, and
+      all three now say what happened. Was: check every race the site flags "Close enough for a recount" (margin 0.5% or
       less) for a recount or a written decline, and add it to data/recounts_2026.json (or the reviewed seed).
-- [ ] **Results readers for 5 counties** whose results sites we can't read yet: broward, escambia, martin, osceola,
+- [x] **Results readers for 5 counties.** Done Dec 7: Escambia (full page 3977 plus recount page 4133), Volusia (Enhanced
+      Voting JSON, nightly), Broward (own page, 31 MB, saved once), Martin and Osceola (Clarity, blocks scripts, read in
+      the browser). Counties with "saved" in data/enr_ids.json are skipped by the nightly job. Osceola is not marked
+      official yet: re-read it in the browser. Was: broward, escambia, martin, osceola,
       volusia. Find each Supervisor of Elections' results system and add it to data/enr_ids.json and
       pipeline/sources/results.py.
 
+- [ ] **Seats won without a November race.** seat_winners() only seats winners with Nov 3 results, so people elected in
+      August or unopposed may still not show as in office (and the person they replaced may still show). Check and fix.
+- [ ] **Calhoun counts blank ballots.** Its results page lists "UnderVotes" and "OverVotes" as rows, so they show like
+      candidates. Label or separate them without changing the county's numbers.
 - [ ] **Write-in candidates on race pages.** Hernando County Commission D4 lists Donald Bigelow as a candidate, but
       the county reports his votes only as "Write-in" (11.8%), so his row shows no votes. Show write-in candidates'
       votes under their own name when the county lists them as write-ins, or label the row "Write-in (Donald Bigelow)"
@@ -122,3 +139,8 @@ Each weekly check-in adds one short dated line here: what it checked, what it fi
   "pinellas pull failed" (GitHub blocked) and "districts pull failed" (state TLS) only. Live site loads, Pasco,
   Hillsborough, Hernando updated Nov 29, Pinellas Nov 27. Confirmed certification for Pasco, Lee and Seminole on
   their SOE sites (27 counties left). Suwannee D2 page now explains the Nov 10 recount. Nov builds: 158; repo public.
+- 2026-12-07: Every nightly run since Nov 30 succeeded, but GitHub started none on Dec 1 UTC (the next began 06:55 UTC
+  Dec 2). Expected "pinellas" and "districts pull failed" only. Live site loads; Hillsborough, Pasco, Hernando updated
+  Dec 6, Pinellas Nov 27 (certified). Fixed Nov 3 races shown as "settled before November" in most automatic counties.
+  Added results for Broward, Martin, Osceola, Volusia and full Escambia. 9 more counties official (19 left). Nov pushes:
+  161; repo public. Last reader-facing correction before today was Nov 30.

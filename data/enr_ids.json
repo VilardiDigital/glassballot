@@ -14,7 +14,9 @@
    ]
   ],
   "primary": 4023,
-  "general": 4097
+  "general": 4097,
+  "certified": true,
+  "certifiedNote": "Alachua County Supervisor of Elections, 'Official Results, Certificate of County Canvassing Board', signed by the board, Nov 13, 2026 (votealachua.gov/DocumentCenter/View/667). Its governor, attorney general, CFO, agriculture and County Commission D4 totals match the results page. Checked 2026-12-07."
  },
  "baker": {
   "code": "BAK",
@@ -68,7 +70,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4113
+  "general": 4113,
+  "certified": true,
+  "certifiedNote": "Bradford County Supervisor of Elections, 'Voting System Post-Election Audit Report' (form DS-DE 107) for the Nov 3, 2026 election, dated 11/18/2026 by the canvassing board (votebradfordfl.gov, Manual Audit Reports, 2026 General Audit Report). Florida law has this audit start after the county certifies the election (s. 101.591). Checked 2026-12-07."
  },
  "brevard": {
   "code": "BRE",
@@ -82,8 +86,24 @@
   "general": 4064
  },
  "broward": {
-  "code": "BRO",
-  "all": []
+  "vendor": "broward",
+  "base": "https://results.browardvotes.gov/ENR/browardflenr",
+  "general": 240,
+  "primary": 239,
+  "home": "https://browardvotes.gov/",
+  "all": [
+   [
+    239,
+    "2026 Primary Election",
+    "8/18/2026"
+   ],
+   [
+    240,
+    "2026 General Election",
+    "11/3/2026"
+   ]
+  ],
+  "saved": "Official results (published Nov 16, 2026) pulled 2026-12-07. The page is 31 MB, so the nightly job doesn't pull it again; run python -m pipeline.sources.results broward."
  },
  "calhoun": {
   "code": "CAL",
@@ -94,7 +114,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4054
+  "general": 4054,
+  "certified": true,
+  "certifiedNote": "Calhoun County Supervisor of Elections, 'Voting System Post-Election Audit Report' (form DS-DE 107) for the Nov 3, 2026 election, dated 11/17/2026 by the canvassing board (votecalhounfl.gov/wp-content/uploads/2026/11/2026VSPostAuditRep.pdf). Florida law has this audit start after the county certifies the election (s. 101.591). Checked 2026-12-07."
  },
  "charlotte": {
   "code": "CHA",
@@ -167,7 +189,9 @@
    ]
   ],
   "primary": 4020,
-  "general": 4069
+  "general": 4069,
+  "certified": true,
+  "certifiedNote": "Columbia County Supervisor of Elections' home page (votecolumbiafl.gov) links this results page as '2026 General Election (11/3/2026) OFFICIAL RESULTS'. Checked 2026-12-07."
  },
  "desoto": {
   "code": "DES",
@@ -178,7 +202,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4094
+  "general": 4094,
+  "certified": true,
+  "certifiedNote": "DeSoto County Supervisor of Elections, 'Voting System Post-Election Audit Report' (form DS-DE 107) for the Nov 3, 2026 election, dated 11/17/2026 by the canvassing board (votedesotofl.gov/wp-content/uploads/2026/08/Post-Election-Audit.-General-2026.pdf). Florida law has this audit start after the county certifies the election (s. 101.591). Checked 2026-12-07."
  },
  "dixie": {
   "code": "DIX",
@@ -216,12 +242,18 @@
   "code": "ESC",
   "all": [
    [
+    3977,
+    "2026 General Election",
+    "11/3/2026"
+   ],
+   [
     4133,
     "2026 General Election Recount",
     "11/3/2026"
    ]
   ],
-  "general": 4133
+  "general": 3977,
+  "recount": 4133
  },
  "flagler": {
   "code": "FLA",
@@ -294,7 +326,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4065
+  "general": 4065,
+  "certified": true,
+  "certifiedNote": "Glades County Supervisor of Elections, 'Voting System Post-Election Audit Report' (form DS-DE 107) for the Nov 3, 2026 election, dated 11/17/2026 by the canvassing board (voteglades.gov/wp-content/uploads/2026/08/2026-General-Manual-Audit.pdf). Florida law has this audit start after the county certifies the election (s. 101.591). Checked 2026-12-07."
  },
  "gulf": {
   "code": "GUL",
@@ -609,8 +643,20 @@
   "general": 4099
  },
  "martin": {
-  "code": "MRT",
-  "all": []
+  "vendor": "clarity",
+  "base": "https://results.enr.clarityelections.com/FL/Martin",
+  "general": 127353,
+  "home": "https://www.martinvotes.gov/",
+  "all": [
+   [
+    127353,
+    "2026 General Election",
+    "11/3/2026"
+   ]
+  ],
+  "certified": true,
+  "certifiedNote": "The county's results page is headed 'Official Results' (last updated Nov 13, 2026). Checked 2026-12-07.",
+  "saved": "Read in a browser 2026-12-07 (the site blocks scripts) and saved with tools/import_clarity.py."
  },
  "miamidade": {
   "code": "DAD",
@@ -689,7 +735,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4060
+  "general": 4060,
+  "certified": true,
+  "certifiedNote": "Okeechobee County Supervisor of Elections' home page (voteokeechobee.gov) links this results page as 'OFFICIAL RESULTS'. Checked 2026-12-07."
  },
  "orange": {
   "code": "ORA",
@@ -703,8 +751,24 @@
   "general": 4090
  },
  "osceola": {
-  "code": "OSC",
-  "all": []
+  "vendor": "clarity",
+  "base": "https://results.enr.clarityelections.com/FL/Osceola",
+  "general": 127292,
+  "home": "https://www.voteosceola.gov/",
+  "all": [
+   [
+    126781,
+    "2026 Primary Election",
+    "8/18/2026"
+   ],
+   [
+    127292,
+    "2026 General Election",
+    "11/3/2026"
+   ]
+  ],
+  "primary": 126781,
+  "saved": "Read in a browser 2026-12-07 (the site blocks scripts) and saved with tools/import_clarity.py. Page last updated Nov 17; it doesn't say official."
  },
  "palmbeach": {
   "code": "PAL",
@@ -907,15 +971,17 @@
   "general": 4121
  },
  "volusia": {
-  "code": "VOL",
+  "vendor": "enhanced",
+  "base": "https://app.enhancedvoting.com/results/public/volusia-county-fl",
+  "general": "2026GeneralElection",
+  "home": "https://www.volusiaelections.gov/",
   "all": [
    [
-    4004,
-    "2026 Primary Election",
-    "8/18/2026"
+    "2026GeneralElection",
+    "2026 General Election",
+    "11/3/2026"
    ]
-  ],
-  "primary": 4004
+  ]
  },
  "wakulla": {
   "code": "WAK",
@@ -926,7 +992,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4128
+  "general": 4128,
+  "certified": true,
+  "certifiedNote": "Wakulla County Supervisor of Elections' home page (wakullavotes.gov) links this results page as '2026 General Election (11/3/2026) OFFICIAL RESULTS'. Checked 2026-12-07."
  },
  "walton": {
   "code": "WAL",
@@ -980,6 +1048,7 @@
   ],
   "primary": 126780,
   "general": 127357,
-  "home": "https://www.votepinellas.gov/"
+  "home": "https://www.votepinellas.gov/",
+  "saved": "Official results, read in a browser (the site blocks scripts). Re-import with tools/import_clarity.py if the county amends them."
  }
 }

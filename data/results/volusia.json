@@ -1,0 +1,1468 @@
+{
+ "county": "volusia",
+ "url": "https://app.enhancedvoting.com/results/public/volusia-county-fl/elections/2026GeneralElection",
+ "pulledAt": "2026-12-07T13:40:31Z",
+ "status": "official",
+ "updated": null,
+ "races": [
+  {
+   "office": "County Council at Large",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Nancy Miller",
+     "party": null,
+     "pct": 56.71,
+     "votes": 118142
+    },
+    {
+     "name": "Mike Poniatowski",
+     "party": null,
+     "pct": 43.29,
+     "votes": 90191
+    }
+   ]
+  },
+  {
+   "office": "County Council Member District 1",
+   "reported": 33,
+   "precincts": 33,
+   "candidates": [
+    {
+     "name": "Wendy Anderson",
+     "party": null,
+     "pct": 59.23,
+     "votes": 24791
+    },
+    {
+     "name": "Don Dempsey",
+     "party": null,
+     "pct": 40.77,
+     "votes": 17065
+    }
+   ]
+  },
+  {
+   "office": "County Council Member District 3",
+   "reported": 35,
+   "precincts": 35,
+   "candidates": [
+    {
+     "name": "Danny Robins",
+     "party": null,
+     "pct": 53.13,
+     "votes": 26418
+    },
+    {
+     "name": "Bryon White",
+     "party": null,
+     "pct": 46.87,
+     "votes": 23307
+    }
+   ]
+  },
+  {
+   "office": "County Council Member District 5",
+   "reported": 22,
+   "precincts": 22,
+   "candidates": [
+    {
+     "name": "David Santiago",
+     "party": null,
+     "pct": 49.31,
+     "votes": 18137
+    },
+    {
+     "name": "J. David Sosa",
+     "party": null,
+     "pct": 50.69,
+     "votes": 18643
+    }
+   ]
+  },
+  {
+   "office": "School Board Member District 1",
+   "reported": 30,
+   "precincts": 30,
+   "candidates": [
+    {
+     "name": "Brenda Beery",
+     "party": null,
+     "pct": 59.03,
+     "votes": 26016
+    },
+    {
+     "name": "Jamie Haynes",
+     "party": null,
+     "pct": 40.97,
+     "votes": 18059
+    }
+   ]
+  }
+ ],
+ "all": [
+  {
+   "office": "United States Senator",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Ashley Moody",
+     "party": "REP",
+     "pct": 57.13,
+     "votes": 135244
+    },
+    {
+     "name": "Angie Nixon",
+     "party": "DEM",
+     "pct": 41.54,
+     "votes": 98331
+    },
+    {
+     "name": "Neil J. Gillespie",
+     "party": null,
+     "pct": 1.33,
+     "votes": 3153
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress District 6",
+   "reported": 82,
+   "precincts": 82,
+   "candidates": [
+    {
+     "name": "Randy Fine",
+     "party": "REP",
+     "pct": 51.96,
+     "votes": 54293
+    },
+    {
+     "name": "Eric Yonce",
+     "party": "DEM",
+     "pct": 46.77,
+     "votes": 48866
+    },
+    {
+     "name": "Andrew Parrott",
+     "party": "LPF",
+     "pct": 1.15,
+     "votes": 1198
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.12,
+     "votes": 123
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress District 7",
+   "reported": 74,
+   "precincts": 74,
+   "candidates": [
+    {
+     "name": "Ryan Elijah",
+     "party": "REP",
+     "pct": 57.26,
+     "votes": 74212
+    },
+    {
+     "name": "Bale Dalton",
+     "party": "DEM",
+     "pct": 41.56,
+     "votes": 53866
+    },
+    {
+     "name": "Christopher Dennison",
+     "party": "LPF",
+     "pct": 1.18,
+     "votes": 1532
+    }
+   ]
+  },
+  {
+   "office": "Governor and Lieutenant Governor",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Byron Donalds and Bryan Avila",
+     "party": "REP",
+     "pct": 55.45,
+     "votes": 131312
+    },
+    {
+     "name": "David Jolly and Gwen Graham",
+     "party": "DEM",
+     "pct": 43.01,
+     "votes": 101857
+    },
+    {
+     "name": "Scott Eckhard Jewett and Nicole Skelly",
+     "party": "LPF",
+     "pct": 0.58,
+     "votes": 1366
+    },
+    {
+     "name": "Charles Burkett and Ruben A. Coto",
+     "party": null,
+     "pct": 0.2,
+     "votes": 465
+    },
+    {
+     "name": "Frank J. Russo and Rachel Rodriguez",
+     "party": null,
+     "pct": 0.27,
+     "votes": 642
+    },
+    {
+     "name": "Moliere \"Moe\" Dimanche and Benjiman Rojas",
+     "party": null,
+     "pct": 0.07,
+     "votes": 155
+    },
+    {
+     "name": "Dean Ocean Abrams and Joe Van Vactor",
+     "party": null,
+     "pct": 0.16,
+     "votes": 386
+    },
+    {
+     "name": "Jeffrey Peter \"Dr. Jeff\" Datto and Juan Santana",
+     "party": null,
+     "pct": 0.1,
+     "votes": 231
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.17,
+     "votes": 412
+    }
+   ]
+  },
+  {
+   "office": "Attorney General",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "James Uthmeier",
+     "party": "REP",
+     "pct": 57.14,
+     "votes": 134391
+    },
+    {
+     "name": "Jose Javier Rodriguez",
+     "party": "DEM",
+     "pct": 42.86,
+     "votes": 100801
+    }
+   ]
+  },
+  {
+   "office": "Chief Financial Office",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Blaise Ingoglia",
+     "party": "REP",
+     "pct": 57.1,
+     "votes": 133220
+    },
+    {
+     "name": "Annette Taddeo",
+     "party": "DEM",
+     "pct": 42.9,
+     "votes": 100093
+    }
+   ],
+   "group": "statewide"
+  },
+  {
+   "office": "Commissioner of Agriculture",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Wilton Simpson",
+     "party": "REP",
+     "pct": 56.55,
+     "votes": 132194
+    },
+    {
+     "name": "Joey Mendoza Atkins",
+     "party": "DEM",
+     "pct": 43.21,
+     "votes": 100999
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.24,
+     "votes": 569
+    }
+   ]
+  },
+  {
+   "office": "State Senator District 8",
+   "reported": 135,
+   "precincts": 135,
+   "candidates": [
+    {
+     "name": "Jake Johansson",
+     "party": "REP",
+     "pct": 54.89,
+     "votes": 107712
+    },
+    {
+     "name": "Judy M. Ngying",
+     "party": "DEM",
+     "pct": 43.37,
+     "votes": 85109
+    },
+    {
+     "name": "Gabriel Jude Wozniak",
+     "party": "LPF",
+     "pct": 1.74,
+     "votes": 3422
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 27",
+   "reported": 24,
+   "precincts": 24,
+   "candidates": [
+    {
+     "name": "Richard Gentry",
+     "party": "REP",
+     "pct": 61.09,
+     "votes": 16697
+    },
+    {
+     "name": "Andy Ferrari",
+     "party": "DEM",
+     "pct": 38.91,
+     "votes": 10633
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 28",
+   "reported": 65,
+   "precincts": 65,
+   "candidates": [
+    {
+     "name": "Bill Partington",
+     "party": "REP",
+     "pct": 55.68,
+     "votes": 41127
+    },
+    {
+     "name": "Sammy Jackson",
+     "party": "DEM",
+     "pct": 42.47,
+     "votes": 31366
+    },
+    {
+     "name": "Joseph \"Joe\" Hannoush",
+     "party": "LPF",
+     "pct": 1.85,
+     "votes": 1370
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 29",
+   "reported": 39,
+   "precincts": 39,
+   "candidates": [
+    {
+     "name": "Webster Barnaby",
+     "party": "REP",
+     "pct": 51.47,
+     "votes": 35105
+    },
+    {
+     "name": "Don Kanfer",
+     "party": "DEM",
+     "pct": 48.53,
+     "votes": 33099
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 30",
+   "reported": 35,
+   "precincts": 35,
+   "candidates": [
+    {
+     "name": "Chase Tramont",
+     "party": "REP",
+     "pct": 62.51,
+     "votes": 39837
+    },
+    {
+     "name": "Edwin Munoz",
+     "party": "DEM",
+     "pct": 37.49,
+     "votes": 23892
+    }
+   ]
+  },
+  {
+   "office": "Amendment No. 1 - Budget",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 42.05,
+     "votes": 93013
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 57.95,
+     "votes": 128180
+    }
+   ]
+  },
+  {
+   "office": "Amendment No. 2 - Ag Land Exemption",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 60.22,
+     "votes": 134618
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 39.78,
+     "votes": 88927
+    }
+   ]
+  },
+  {
+   "office": "Amendment No. 3 - Homestead",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 61.95,
+     "votes": 140510
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 38.05,
+     "votes": 86297
+    }
+   ]
+  },
+  {
+   "office": "Justice of the Supreme Court - Muñiz",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 60.41,
+     "votes": 127441
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 39.59,
+     "votes": 83535
+    }
+   ]
+  },
+  {
+   "office": "5th District Court of Appeal - Harris",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 64.32,
+     "votes": 134185
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 35.68,
+     "votes": 74448
+    }
+   ]
+  },
+  {
+   "office": "5th District Court of Appeal - Makar",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 62.73,
+     "votes": 129636
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 37.27,
+     "votes": 77011
+    }
+   ]
+  },
+  {
+   "office": "5th District Court of Appeal - Wallis",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 63.18,
+     "votes": 130396
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 36.82,
+     "votes": 75980
+    }
+   ]
+  },
+  {
+   "office": "County Council at Large",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Nancy Miller",
+     "party": null,
+     "pct": 56.71,
+     "votes": 118142
+    },
+    {
+     "name": "Mike Poniatowski",
+     "party": null,
+     "pct": 43.29,
+     "votes": 90191
+    }
+   ]
+  },
+  {
+   "office": "County Council Member District 1",
+   "reported": 33,
+   "precincts": 33,
+   "candidates": [
+    {
+     "name": "Wendy Anderson",
+     "party": null,
+     "pct": 59.23,
+     "votes": 24791
+    },
+    {
+     "name": "Don Dempsey",
+     "party": null,
+     "pct": 40.77,
+     "votes": 17065
+    }
+   ]
+  },
+  {
+   "office": "County Council Member District 3",
+   "reported": 35,
+   "precincts": 35,
+   "candidates": [
+    {
+     "name": "Danny Robins",
+     "party": null,
+     "pct": 53.13,
+     "votes": 26418
+    },
+    {
+     "name": "Bryon White",
+     "party": null,
+     "pct": 46.87,
+     "votes": 23307
+    }
+   ]
+  },
+  {
+   "office": "County Council Member District 5",
+   "reported": 22,
+   "precincts": 22,
+   "candidates": [
+    {
+     "name": "David Santiago",
+     "party": null,
+     "pct": 49.31,
+     "votes": 18137
+    },
+    {
+     "name": "J. David Sosa",
+     "party": null,
+     "pct": 50.69,
+     "votes": 18643
+    }
+   ]
+  },
+  {
+   "office": "School Board Member District 1",
+   "reported": 30,
+   "precincts": 30,
+   "candidates": [
+    {
+     "name": "Brenda Beery",
+     "party": null,
+     "pct": 59.03,
+     "votes": 26016
+    },
+    {
+     "name": "Jamie Haynes",
+     "party": null,
+     "pct": 40.97,
+     "votes": 18059
+    }
+   ]
+  },
+  {
+   "office": "WV Hospital Authority Group B, Seat 2",
+   "reported": 61,
+   "precincts": 61,
+   "candidates": [
+    {
+     "name": "Voloria Manning",
+     "party": null,
+     "pct": 46.26,
+     "votes": 36275
+    },
+    {
+     "name": "David Markle",
+     "party": null,
+     "pct": 53.74,
+     "votes": 42146
+    }
+   ]
+  },
+  {
+   "office": "County Amendment 1",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 61.06,
+     "votes": 131369
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 38.94,
+     "votes": 83782
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "County Amendment 2",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 27.96,
+     "votes": 59524
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 72.04,
+     "votes": 153339
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "County Amendment 3",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 51.11,
+     "votes": 106836
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 48.89,
+     "votes": 102183
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "County Amendment 4",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 44.41,
+     "votes": 91155
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 55.59,
+     "votes": 114100
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "County Amendment 5",
+   "reported": 156,
+   "precincts": 156,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 50.38,
+     "votes": 107070
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 49.62,
+     "votes": 105461
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "City Commissioner Zone 1 Daytona Beach",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "John Navarra",
+     "party": null,
+     "pct": 48.54,
+     "votes": 1593
+    },
+    {
+     "name": "Monica Paris",
+     "party": null,
+     "pct": 51.46,
+     "votes": 1689
+    }
+   ]
+  },
+  {
+   "office": "City Commissioner Zone 3 Daytona Beach",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Quanita May",
+     "party": null,
+     "pct": 48.4,
+     "votes": 1486
+    },
+    {
+     "name": "Steve Miller",
+     "party": null,
+     "pct": 51.6,
+     "votes": 1584
+    }
+   ]
+  },
+  {
+   "office": "Amendment - Daytona Beach",
+   "reported": 34,
+   "precincts": 34,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 67.55,
+     "votes": 17075
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 32.45,
+     "votes": 8203
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment - Daytona Beach Shores",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "?'s",
+     "pct": 46.05,
+     "votes": 1340
+    },
+    {
+     "name": "No",
+     "party": "?'s",
+     "pct": 53.95,
+     "votes": 1570
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Mayor DeBary",
+   "reported": 6,
+   "precincts": 6,
+   "candidates": [
+    {
+     "name": "Phyllis Butlien",
+     "party": null,
+     "pct": 70.23,
+     "votes": 7399
+    },
+    {
+     "name": "Lita Handy-Peters",
+     "party": null,
+     "pct": 29.77,
+     "votes": 3136
+    }
+   ]
+  },
+  {
+   "office": "Referendum - Land Bank DeBary",
+   "reported": 6,
+   "precincts": 6,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 43.95,
+     "votes": 4680
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 56.05,
+     "votes": 5969
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Creation of St. John's River Estates",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Yes, for Improvement District",
+     "party": null,
+     "pct": 78.39,
+     "votes": 156
+    },
+    {
+     "name": "No, against Improvement District.",
+     "party": null,
+     "pct": 21.61,
+     "votes": 43
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Assessment - St. John's River Estates",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Yes, for assessment.",
+     "party": null,
+     "pct": 71.36,
+     "votes": 147
+    },
+    {
+     "name": "No, against assessment.",
+     "party": null,
+     "pct": 28.64,
+     "votes": 59
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Mayor Deltona",
+   "reported": 13,
+   "precincts": 13,
+   "candidates": [
+    {
+     "name": "Maritza A. Vazquez",
+     "party": null,
+     "pct": 60.68,
+     "votes": 18486
+    },
+    {
+     "name": "Jason M. Voelz",
+     "party": null,
+     "pct": 39.32,
+     "votes": 11978
+    }
+   ]
+  },
+  {
+   "office": "City Commission District 1 Deltona",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Davison Heriot",
+     "party": null,
+     "pct": 44.39,
+     "votes": 1870
+    },
+    {
+     "name": "Brandy White",
+     "party": null,
+     "pct": 55.61,
+     "votes": 2343
+    }
+   ]
+  },
+  {
+   "office": "City Commission District 3 Deltona",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Tara D'Errico",
+     "party": null,
+     "pct": 59.9,
+     "votes": 2542
+    },
+    {
+     "name": "Sean O'Donnell",
+     "party": null,
+     "pct": 40.1,
+     "votes": 1702
+    }
+   ]
+  },
+  {
+   "office": "City Commission District 5 Deltona",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Christopher Bellingham",
+     "party": null,
+     "pct": 66.35,
+     "votes": 3129
+    },
+    {
+     "name": "Stephen R. Colwell Jr",
+     "party": null,
+     "pct": 33.65,
+     "votes": 1587
+    }
+   ]
+  },
+  {
+   "office": "City Commission District 6 Deltona",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Chris Nabicht",
+     "party": null,
+     "pct": 49.58,
+     "votes": 2644
+    },
+    {
+     "name": "Christian O'Brien",
+     "party": null,
+     "pct": 50.42,
+     "votes": 2689
+    }
+   ]
+  },
+  {
+   "office": "City Council District 1 Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Charlotte Hope Gillis",
+     "party": null,
+     "pct": 57.43,
+     "votes": 5652
+    },
+    {
+     "name": "Chuck Martin",
+     "party": null,
+     "pct": 42.57,
+     "votes": 4189
+    }
+   ]
+  },
+  {
+   "office": "City Council District 3 Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Debbie Dolbow",
+     "party": null,
+     "pct": 55.98,
+     "votes": 5421
+    },
+    {
+     "name": "Jim McGinnis",
+     "party": null,
+     "pct": 44.02,
+     "votes": 4263
+    }
+   ]
+  },
+  {
+   "office": "Amendment 1 - Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes, in favor of adoption.",
+     "party": "?'s",
+     "pct": 74.27,
+     "votes": 7188
+    },
+    {
+     "name": "No, against adoption.",
+     "party": "?'s",
+     "pct": 25.73,
+     "votes": 2490
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 2 - Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes, in favor of adoption.",
+     "party": "?'s",
+     "pct": 66.69,
+     "votes": 6669
+    },
+    {
+     "name": "No, against adoption.",
+     "party": "?'s",
+     "pct": 33.31,
+     "votes": 3331
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 3 - Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes, in favor of adoption.",
+     "party": "?'s",
+     "pct": 85.79,
+     "votes": 8754
+    },
+    {
+     "name": "No, against adoption.",
+     "party": "?'s",
+     "pct": 14.21,
+     "votes": 1450
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 4 - Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes, in favor of adoption.",
+     "party": "?'s",
+     "pct": 77.2,
+     "votes": 7884
+    },
+    {
+     "name": "No, against adoption.",
+     "party": "?'s",
+     "pct": 22.8,
+     "votes": 2328
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 5 - Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes, in favor of adoption.",
+     "party": "?'s",
+     "pct": 77.58,
+     "votes": 7684
+    },
+    {
+     "name": "No, against adoption.",
+     "party": "?'s",
+     "pct": 22.42,
+     "votes": 2221
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Referendum - Recycling Edgewater",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 44.83,
+     "votes": 4544
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 55.17,
+     "votes": 5591
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 1 - Holly Hill",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes. Approve amending the City Charter.",
+     "party": "?'s",
+     "pct": 65.84,
+     "votes": 2307
+    },
+    {
+     "name": "No. Reject amending the City Charter.",
+     "party": "?'s",
+     "pct": 34.16,
+     "votes": 1197
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 2 - Holly Hill",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes. Approve amending the City Charter.",
+     "party": "?'s",
+     "pct": 74.39,
+     "votes": 2545
+    },
+    {
+     "name": "No. Reject amending the City Charter.",
+     "party": "?'s",
+     "pct": 25.61,
+     "votes": 876
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 3 - Holly Hill",
+   "reported": 4,
+   "precincts": 4,
+   "candidates": [
+    {
+     "name": "Yes. Approve amending the City Charter.",
+     "party": "?'s",
+     "pct": 55.19,
+     "votes": 1971
+    },
+    {
+     "name": "No. Reject amending the City Charter.",
+     "party": "?'s",
+     "pct": 44.81,
+     "votes": 1600
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Mayor New Smyrna Beach",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Fred E. Cleveland",
+     "party": null,
+     "pct": 55.77,
+     "votes": 9424
+    },
+    {
+     "name": "Lisa Martin",
+     "party": null,
+     "pct": 44.23,
+     "votes": 7474
+    }
+   ]
+  },
+  {
+   "office": "City Commissioner Zone 2 NSB",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Jennifer Devine",
+     "party": null,
+     "pct": 64.13,
+     "votes": 9961
+    },
+    {
+     "name": "Cynthia Sniezak",
+     "party": null,
+     "pct": 35.87,
+     "votes": 5571
+    }
+   ]
+  },
+  {
+   "office": "City Commission Seat 3 Oak Hill",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Joseph A. Catigano",
+     "party": null,
+     "pct": 48.2,
+     "votes": 510
+    },
+    {
+     "name": "Terry Mason",
+     "party": null,
+     "pct": 51.8,
+     "votes": 548
+    }
+   ]
+  },
+  {
+   "office": "Council Member At Large Orange City",
+   "reported": 5,
+   "precincts": 5,
+   "candidates": [
+    {
+     "name": "Stephen Gensel Jr",
+     "party": null,
+     "pct": 45.54,
+     "votes": 1989
+    },
+    {
+     "name": "Dana Knight",
+     "party": null,
+     "pct": 54.46,
+     "votes": 2379
+    }
+   ]
+  },
+  {
+   "office": "Council Member District 3 Orange City",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Brett Marquez",
+     "party": null,
+     "pct": 50.57,
+     "votes": 487
+    },
+    {
+     "name": "Sherry Pough",
+     "party": null,
+     "pct": 49.43,
+     "votes": 476
+    }
+   ]
+  },
+  {
+   "office": "City Commissioner Zone 2 Ormond Beach",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Jennifer Bright",
+     "party": null,
+     "pct": 53.07,
+     "votes": 2266
+    },
+    {
+     "name": "Travis Sargent",
+     "party": null,
+     "pct": 46.93,
+     "votes": 2004
+    }
+   ]
+  },
+  {
+   "office": "City Commissioner Zone 4 Ormond Beach",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Amber Bobak",
+     "party": null,
+     "pct": 54.95,
+     "votes": 2332
+    },
+    {
+     "name": "Harold Briley",
+     "party": null,
+     "pct": 45.05,
+     "votes": 1912
+    }
+   ]
+  },
+  {
+   "office": "Town Council Seat 1 Pierson",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Julie M. Chrisp",
+     "party": null,
+     "pct": 45.36,
+     "votes": 210
+    },
+    {
+     "name": "Linnie R. Richardson",
+     "party": null,
+     "pct": 54.64,
+     "votes": 253
+    }
+   ]
+  },
+  {
+   "office": "Amendment - Pierson",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Yes, in favor of updating the Town Charter.",
+     "party": "?'s",
+     "pct": 81.72,
+     "votes": 371
+    },
+    {
+     "name": "No, opposed to updating the Town Charter.",
+     "party": "?'s",
+     "pct": 18.28,
+     "votes": 83
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 1 - Port Orange",
+   "reported": 12,
+   "precincts": 12,
+   "candidates": [
+    {
+     "name": "YES for Approval",
+     "party": "?'s",
+     "pct": 88.43,
+     "votes": 21881
+    },
+    {
+     "name": "NO against Approval",
+     "party": "?'s",
+     "pct": 11.57,
+     "votes": 2864
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 2 - Port Orange",
+   "reported": 12,
+   "precincts": 12,
+   "candidates": [
+    {
+     "name": "YES for Approval",
+     "party": "?'s",
+     "pct": 90.02,
+     "votes": 22354
+    },
+    {
+     "name": "NO against Approval",
+     "party": "?'s",
+     "pct": 9.98,
+     "votes": 2477
+    }
+   ],
+   "group": "measure"
+  },
+  {
+   "office": "Amendment 3 - Port Orange",
+   "reported": 12,
+   "precincts": 12,
+   "candidates": [
+    {
+     "name": "YES for Approval",
+     "party": "?'s",
+     "pct": 66.79,
+     "votes": 15972
+    },
+    {
+     "name": "NO against Approval",
+     "party": "?'s",
+     "pct": 33.21,
+     "votes": 7943
+    }
+   ],
+   "group": "measure"
+  }
+ ]
+}

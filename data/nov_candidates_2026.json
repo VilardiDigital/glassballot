@@ -1,0 +1,539 @@
+{
+ "_about": "Who was still qualified for each county commission and school board race on the Nov 3, 2026 ballot, from each county Supervisor of Elections' candidate list as the nightly job read it just before results came in (repo commit a1b0d0c239, Nov 4, 2026). After the election those lists mark everyone Elected or Defeated, so they no longer tell November candidates from primary losers. Used by november_race() in pipeline/sources/results.py. Seats later found settled in August are in decided_2026.json.",
+ "counties": {
+  "alachua": {
+   "bcc-d4": [
+    "Dewayne Baines",
+    "Ken Cornell"
+   ],
+   "sb-d1": [
+    "Hunter Miller",
+    "Janine Plavac"
+   ]
+  },
+  "bay": {
+   "sb-d3": [
+    "Dr. John L. Haley",
+    "Christopher Moore"
+   ]
+  },
+  "bradford": {
+   "bcc-d2": [
+    "Jason Bennett",
+    "Jenna Talleda"
+   ]
+  },
+  "brevard": {
+   "bcc-d1": [
+    "Aldon Bookhardt",
+    "Micah Loyd",
+    "Nathan Ray Slusher"
+   ],
+   "sb-d2": [
+    "Kyle Savage",
+    "Gene Trent"
+   ],
+   "sb-d5": [
+    "Tammy Dennis",
+    "Michele McCormack"
+   ]
+  },
+  "broward": {
+   "sb-d6": [
+    "Adam Cervera",
+    "Roberto Fernandez III"
+   ]
+  },
+  "calhoun": {
+   "bcc-d4": [
+    "Jim Fields",
+    "Scott Monlyn"
+   ]
+  },
+  "charlotte": {
+   "bcc-d4": [
+    "Kim Amontree",
+    "Michael Melton"
+   ]
+  },
+  "clay": {
+   "bcc-d2": [
+    "Leroy Edwards",
+    "Lolita Smoak"
+   ]
+  },
+  "collier": {
+   "bcc-d2": [
+    "Cody Davis",
+    "Chris Hall"
+   ]
+  },
+  "columbia": {
+   "bcc-d2": [
+    "Rocky Ford",
+    "CLINT PITTMAN"
+   ],
+   "bcc-d4": [
+    "CHRIS DICKS",
+    "EVERETT A. PHILLIPS"
+   ]
+  },
+  "desoto": {
+   "bcc-d2": [
+    "Lorenzo Dixon",
+    "Buddy Johnson",
+    "Michael Martin"
+   ]
+  },
+  "dixie": {
+   "bcc-d2": [
+    "John Mash JR",
+    "Keith Tuten",
+    "Daniel Wood, III"
+   ]
+  },
+  "duval": {
+   "sb-d2": [
+    "Donovan Bradley",
+    "Donna Mae Westrich"
+   ],
+   "sb-d4": [
+    "Rhodesia \"Rho\" Butler",
+    "James \"Coach\" Jacobs",
+    "Gracie Bell Kearse-McCastler"
+   ],
+   "sb-d6": [
+    "Lindsey Denmark",
+    "Clarence \"CJ\" James"
+   ]
+  },
+  "escambia": {
+   "bcc-d2": [
+    "EErica King Pleas Sims Riley",
+    "Mike Kohler",
+    "Mathious Robinson"
+   ],
+   "bcc-d4": [
+    "Ashlee Hofberger",
+    "Joe Vinson"
+   ]
+  },
+  "flagler": {
+   "bcc-d2": [
+    "Theresa Pontieri",
+    "Raymond Royer"
+   ],
+   "bcc-d4": [
+    "Denise \"Woody\" Calderwood",
+    "Leann Pennington"
+   ],
+   "sb-d4": [
+    "Christy Chong",
+    "Trevor Tucker"
+   ]
+  },
+  "gadsden": {
+   "bcc-d4": [
+    "Marcella Blocker",
+    "Michael Brown"
+   ],
+   "sb-d2": [
+    "Rodney Moore",
+    "Tracey Stallworth"
+   ]
+  },
+  "gilchrist": {
+   "bcc-d2": [
+    "Daniel Fussell",
+    "Bill Martin",
+    "Cody NesSmith"
+   ]
+  },
+  "gulf": {
+   "sb-d1": [
+    "Chad Bailey",
+    "Pamela Palmer",
+    "Dennis Peak"
+   ]
+  },
+  "hamilton": {
+   "bcc-d4": [
+    "Travis Erixton",
+    "Annie Pinello"
+   ],
+   "sb-d4": [
+    "Kizzy Burch",
+    "Larry D. Ogburn"
+   ]
+  },
+  "highlands": {
+   "sb-d1": [
+    "James Jonsten",
+    "Kari Pritchett"
+   ],
+   "sb-d5": [
+    "Gary Brown",
+    "Andy Tuck"
+   ]
+  },
+  "indianriver": {
+   "bcc-d2": [
+    "Robert (Robbie) D. Hardingham",
+    "Nicole Paradiso",
+    "Jennifer Pippin"
+   ],
+   "bcc-d4": [
+    "Marc Jaffe",
+    "Deryl Byron Loar"
+   ]
+  },
+  "jackson": {
+   "sb-d5": [
+    "Phyllis T. Daniels",
+    "Michael MJ Jackson",
+    "Danielle Walker"
+   ]
+  },
+  "jefferson": {
+   "bcc-d4": [
+    "Austin Hosford",
+    "Lois Howell- Hunter"
+   ],
+   "sb-d2": [
+    "Jamia Bradley",
+    "Donnie Burdick"
+   ]
+  },
+  "lake": {
+   "bcc-d2": [
+    "Jose Elias-Torres",
+    "Sean M. Parks",
+    "Leighton Powers"
+   ],
+   "bcc-d4": [
+    "Leslie Campione",
+    "Egor Emery",
+    "Tommie Powers"
+   ],
+   "sb-d1": [
+    "Pat Kelley",
+    "James Smith"
+   ]
+  },
+  "lee": {
+   "bcc-d2": [
+    "Cecil L Pendergrass",
+    "Elliot Taylor"
+   ],
+   "bcc-d4": [
+    "DeMaria \"Princess\" Artis",
+    "Brian Hamman"
+   ],
+   "sb-d4": [
+    "Tony Beougher",
+    "Debbie Jordan"
+   ],
+   "sb-d5": [
+    "Crystal Johnson",
+    "Armor Persons"
+   ]
+  },
+  "leon": {
+   "bcc-d2": [
+    "Nick Maddox",
+    "Mehwish Rashid"
+   ],
+   "bcc-d3": [
+    "Charles Bryan Lorch",
+    "William Minor"
+   ],
+   "bcc-d5": [
+    "David T. Hawkins",
+    "David O Keefe"
+   ],
+   "sb-d1": [
+    "James Billingsley",
+    "Alva Swafford Smith"
+   ]
+  },
+  "levy": {
+   "bcc-d2": [
+    "Lincoln Cannon",
+    "Emily Casey",
+    "Matt Lemery"
+   ]
+  },
+  "liberty": {
+   "bcc-d2": [
+    "Andy Bailey",
+    "Jerome Flowers"
+   ],
+   "bcc-d4": [
+    "Doyle Brown",
+    "Blaine Peddie"
+   ],
+   "sb-d3": [
+    "Thornton Davis",
+    "Tommy Duggar Jr.",
+    "Erica Nobles Smith"
+   ],
+   "sb-d4": [
+    "Melissa Kincaid",
+    "Jason Singletary"
+   ]
+  },
+  "madison": {
+   "bcc-d1": [
+    "Chris O'Brian",
+    "Daniel Lee Plain",
+    "Gregory Vickers"
+   ],
+   "bcc-d2": [
+    "William Oberschlake",
+    "Tyler Shadrick",
+    "Wayne Vickers"
+   ],
+   "bcc-d4": [
+    "Alfred Martin",
+    "DeWayne O'Quinn"
+   ],
+   "sb-d1": [
+    "Katie Knight",
+    "Byron Poore"
+   ],
+   "sb-d5": [
+    "Donnell Davis",
+    "Michael Maurice",
+    "Jonathan Mazzella"
+   ]
+  },
+  "manatee": {
+   "bcc-d1": [
+    "Elizabeth Arnold",
+    "Sari Lindroos-Valimaki",
+    "Jack D May Jr"
+   ],
+   "bcc-d2": [
+    "Amanda Ballard",
+    "Charles B Smith Sr"
+   ],
+   "bcc-d6": [
+    "Reggie J Bellamy",
+    "Tara Poulton"
+   ],
+   "sb-d2": [
+    "Sharon Jefferson",
+    "Cindy Spray"
+   ],
+   "sb-d5": [
+    "Camden T Bedinghaus",
+    "Jonathan Mullis"
+   ]
+  },
+  "marion": {
+   "bcc-d4": [
+    "Jeff Bairstow",
+    "Leonard Michael Racioppi"
+   ],
+   "sb-d4": [
+    "Mike Mills",
+    "Brigitte Smith"
+   ],
+   "sb-d5": [
+    "Donald \"Donny\" Barber",
+    "Sarah James"
+   ]
+  },
+  "martin": {
+   "sb-d1": [
+    "Christia Li Roberts",
+    "Cherie White"
+   ],
+   "sb-d4": [
+    "Anthony (Tony) Anderson",
+    "Amy Pritchett"
+   ]
+  },
+  "miamidade": {
+   "sb-d1": [
+    "Linda Cothiere",
+    "Katrina Wilson"
+   ],
+   "bcc-d5": [
+    "Vicki L. Lopez",
+    "Rob Piper"
+   ]
+  },
+  "okaloosa": {
+   "sb-d3": [
+    "Linda Evanchyk",
+    "Mitch Reed"
+   ],
+   "sb-d5": [
+    "Brett Hinely",
+    "Cynthia West"
+   ]
+  },
+  "orange": {
+   "bcc-d2": [
+    "Kamia Brown",
+    "Mike Crabb"
+   ],
+   "bcc-d4": [
+    "Isabella Arthur",
+    "Brian Jones",
+    "Johanna Lopez"
+   ],
+   "bcc-d6": [
+    "Lawanna Gelzer",
+    "Michael \"Mike\" Scott"
+   ],
+   "bcc-d7": [
+    "Patricia Rumph",
+    "Vicki Vargo"
+   ],
+   "bcc-d8": [
+    "Jeannette Quinones Hernandez",
+    "Victor M. Torres Jr."
+   ],
+   "sb-d3": [
+    "Diana Moore",
+    "Susanne Peña"
+   ]
+  },
+  "osceola": {
+   "bcc-d2": [
+    "Olga Gonzalez",
+    "Viviana Janer"
+   ],
+   "bcc-d4": [
+    "Mary Downey",
+    "Donald Shroyer"
+   ]
+  },
+  "palmbeach": {
+   "bcc-d4": [
+    "Curtis Calabrese",
+    "Marci Woodward"
+   ],
+   "bcc-d6": [
+    "Sara Marie Baxter",
+    "Katherine Waldron"
+   ],
+   "sb-d4": [
+    "Christina L. Romelus",
+    "Daniel Zapata"
+   ]
+  },
+  "polk": {
+   "bcc-d4": [
+    "Omar Arroyo",
+    "Elisha Gresham"
+   ],
+   "sb-d3": [
+    "Victor Sims",
+    "Kate Wallace"
+   ]
+  },
+  "santarosa": {
+   "sb-d5": [
+    "Marie Locklin",
+    "Jill Broxson Teston"
+   ]
+  },
+  "sarasota": {
+   "bcc-d4": [
+    "Jim DeNiro",
+    "Julie London"
+   ],
+   "sb-d1": [
+    "Heidi Brandt",
+    "Jimmy Glover"
+   ]
+  },
+  "seminole": {
+   "bcc-d4": [
+    "Amy Lockhart",
+    "Charline L. Santos"
+   ]
+  },
+  "stjohns": {
+   "sb-d4": [
+    "Tammie McClafferty (N/P)",
+    "Jillian Tozer (N/P)"
+   ]
+  },
+  "stlucie": {
+   "bcc-d2": [
+    "Rolin Dorsainvil",
+    "Larry Leet"
+   ],
+   "bcc-d4": [
+    "Nicholas Burgos",
+    "Jamie Lee Fowler",
+    "Jean Eddy Leroy"
+   ],
+   "sb-d3": [
+    "Donna Mills",
+    "Ben \"Zag\" Zagrobelny"
+   ],
+   "sb-d5": [
+    "Troy Ingersoll",
+    "Lisa Kessler"
+   ]
+  },
+  "suwannee": {
+   "bcc-d2": [
+    "Stefan Blue",
+    "Shea Deloach"
+   ]
+  },
+  "taylor": {
+   "bcc-d4": [
+    "Pamela A Feagle",
+    "Wendy M Slaughter"
+   ],
+   "sb-d1": [
+    "Bonnie Sue Agner",
+    "Liddie Davis"
+   ]
+  },
+  "volusia": {
+   "bcc-county-council-at-large": [
+    "Nancy J. Miller",
+    "Mike Poniatowski"
+   ],
+   "bcc-d1": [
+    "Wendy Anderson",
+    "Don Dempsey"
+   ],
+   "bcc-d3": [
+    "Danny Robins",
+    "Bryon White"
+   ],
+   "bcc-d5": [
+    "David Santiago",
+    "J. David Sosa"
+   ],
+   "sb-d1": [
+    "Brenda Beery",
+    "Jamie Michele Haynes"
+   ]
+  },
+  "wakulla": {
+   "bcc-d4": [
+    "Patricia Sue Dyszer",
+    "Carrie Hughes",
+    "Beverly Keister"
+   ]
+  },
+  "walton": {
+   "bcc-d2": [
+    "Warren Whitaker"
+   ],
+   "bcc-d4": [
+    "Jim Bagby"
+   ]
+  }
+ }
+}

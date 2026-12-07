@@ -40,6 +40,20 @@
    "publisher": "Escambia County Supervisor of Elections",
    "tier": 1,
    "accessed": "2026-12-06"
+  },
+  "enr-esc-d4-recount": {
+   "title": "2026 General Election Recount, official totals",
+   "url": "https://enr.electionsfl.org/ESC/4133/Summary/",
+   "publisher": "Escambia County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-07"
+  },
+  "soe-esc-d4-notice": {
+   "title": "Conditional recount notice: Board of County Commissioners, District 4",
+   "url": "https://escambiavotes.gov/docs/soelibraries/notices/20261104-canvassing-board-meeting-for-the-bcc-d4-contest.pdf",
+   "publisher": "Escambia County Supervisor of Elections",
+   "tier": 1,
+   "date": "2026-11-04"
   }
  },
  "people": [
@@ -468,7 +482,14 @@
     "soe-vf"
    ],
    "onNovBallot": false,
-   "decided": "Joe Vinson (elected)"
+   "decided": "Joe Vinson (elected)",
+   "recount": {
+    "text": "The county recounted this race, and the votes shown here are its official recount totals. The county's main results page lists 13,096 for Joe Vinson and 13,077 for Ashlee Hofberger, also a 19-vote gap.",
+    "sources": [
+     "enr-esc-d4-recount",
+     "soe-esc-d4-notice"
+    ]
+   }
   },
   {
    "who": "We haven't confirmed which voters get this race. Your sample ballot shows whether it's on yours.",

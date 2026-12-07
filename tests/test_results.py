@@ -134,3 +134,67 @@ class PartyPrefix(unittest.TestCase):
         self.assertEqual(_split_party("DEM Stefan Blue", None), ("Stefan Blue", "DEM"))
         self.assertEqual(_split_party("Write-in", None), ("Write-in", None))
         self.assertEqual(_split_party("Repp Smith", None), ("Repp Smith", None))
+
+
+class NovemberRaces(unittest.TestCase):
+    """After the election the county's list says only Elected or Defeated; the results say which seats were on the Nov 3 ballot."""
+    def setup_race(self):
+        person = lambda i, n, st="open", f="Active- Defeated": {"id": i, "name": n, "status": st, "race": "bcc-d2", "finance": {"status": f}}
+        seed = {"people": [person("a", "Ann Lee", f="Active- Elected"), person("b", "Bo Diaz"), person("c", "Cy Young"), person("d", "Di Writer"), person("e", "Ed Old", "incumbent")],
+                "races": [{"id": "bcc-d2", "people": ["a", "b", "c", "d", "e"], "onNovBallot": False, "decided": "Ann Lee (elected)"}]}
+        return seed, seed["races"][0]
+
+    def test_november_candidates_stay_and_primary_losers_go(self):
+        from pipeline.sources.results import november_race
+        seed, race = self.setup_race()
+        november_race(seed, race, [{"name": "Ann Lee", "person": "a"}, {"name": "Bo Diaz", "person": "b"}, {"name": "Write-in", "person": None}], ["Ann Lee", "Bo Diaz", "Di Writer"])
+        self.assertIs(race["onNovBallot"], True)
+        self.assertNotIn("decided", race)
+        self.assertEqual(race["people"], ["a", "b", "d"])  # the write-in has no row of their own, but the county listed them
+        self.assertEqual(race["lostPrimary"], ["e"])
+        self.assertEqual([p["id"] for p in seed["people"]], ["a", "b", "d", "e"])
+
+    def test_incumbent_who_lost_the_primary_leaves_when_the_winner_is_seated(self):
+        from pipeline.sources.results import seat_winners
+        seed = {"county": {"termStart": {"commission": {"date": "2026-11-17"}}}, "people": [{"id": "a", "status": "open"}, {"id": "e", "status": "incumbent"}],
+                "races": [{"id": "bcc-d2", "people": ["a"], "lostPrimary": ["e"], "results": {"status": "official", "counted": True, "leader": "a"}}]}
+        self.assertEqual([p["status"] for p in seat_winners(seed, "2026-12-01")["people"]], ["incumbent", "former"])
+
+    def test_names_match(self):
+        from pipeline.sources.results import _last, _match
+        for a, b in (("David T. O'Keefe", "David O Keefe"), ("Lois Howell-Hunter", "Lois Howell- Hunter"), ("Jillian Tozer", "Jillian Tozer (N/P)"), ("Victor M.Torres Jr.", "Victor Torres")):
+            self.assertEqual(_last(a), _last(b))
+        people = {"x": {"name": "Amy Lockhart"}, "y": {"name": "Bob Lockhart"}}
+        self.assertEqual(_match("Bob Lockhart", ["x", "y"], people), "y")
+
+
+class OtherVendors(unittest.TestCase):
+    def test_enhanced(self):
+        from pipeline.sources.results import parse_enhanced
+        t = lambda x: [{"languageId": "en", "text": x}]
+        opt = lambda n, v, p=None: {"name": t(n), "voteCount": v, "party": {"abbreviation": p} if p else None}
+        item = lambda n, g, kind, *o: {"name": t(n), "contestGroupId": g, "contestType": kind, "reportingStatus": {"reportingUnits": 2, "totalUnits": 2}, "summaryResults": {"ballotOptions": list(o)}}
+        e = {"isOfficialResults": True, "contestGroups": [{"id": 1, "groupHeading": t("State")}, {"id": 2, "groupHeading": t("Edgewater")}]}
+        r = parse_enhanced(e, {"ballotItems": [item("Attorney General", 1, "Candidate", opt("REP Jo Ray", 3, "REP"), opt("DEM Al Fox", 1, "DEM")),
+                                               item("Amendment No. 1 - Budget", 1, "BallotMeasure", opt("Yes", 1), opt("No", 1)), item("Amendment 1 - Edgewater", 2, "BallotMeasure", opt("Yes", 1), opt("No", 1))]})
+        self.assertEqual(r["status"], "official")
+        self.assertEqual(r["races"][0]["candidates"][0], {"name": "Jo Ray", "party": "REP", "pct": 75.0, "votes": 3})
+        self.assertEqual([x.get("group") for x in r["races"]], [None, None, "measure"])  # a city's amendment is not a statewide one
+        self.assertEqual(parse_enhanced({**e, "isOfficialResults": False}, {})["status"], "unofficial")
+
+    def test_broward(self):
+        from pipeline.sources.results import parse_broward
+        row = lambda n, name, v, p: (f'<td data-race="24" data-contestant="{n}" data-candidate="true" class="c"><span aria-hidden="true">{name}</span><span id="l" class="sr-only">{name}</span></td>'
+                                     f'<td data-race="24" data-contestant="{n}" data-votes="true" class="c">{v}</td><td data-race="24" data-contestant="{n}" data-percent="true" class="c">{p}</td>')
+        page = ('<h2 id="lblOfficialResults">{}</h2>' "['reporting',346],['partial',0],['remaining',0]" '<div id="pRL_1_24"></div><div id="pRL_2_24"></div>'
+                '<span id="raceHeading_24" class="sr-only">Contest: School Board, District 6, VOTE FOR 1</span>' + row(1, "Adam Cervera", "47,129", "54.24%") + row(2, "Roberto Fernandez III", "39,754", "45.76%"))
+        r = parse_broward(page.replace("{}", "Official Election Results"))
+        self.assertEqual(r["status"], "official")
+        self.assertEqual(r["races"], [{"office": "School Board, District 6", "reported": 2, "precincts": 2, "candidates": [
+            {"name": "Adam Cervera", "party": None, "pct": 54.24, "votes": 47129}, {"name": "Roberto Fernandez III", "party": None, "pct": 45.76, "votes": 39754}]}])
+        self.assertEqual(parse_broward(page.replace("{}", "Unofficial Election Results"))["status"], "unofficial")
+
+    def test_recount_page_replaces_only_its_race(self):
+        from pipeline.sources.results import apply_recount
+        a, b, b2 = ({"office": f"County Commissioner District {d}", "candidates": [{"name": "X", "votes": v}]} for d, v in ((2, 5), (4, 7), (4, 6)))
+        self.assertEqual(apply_recount({"status": "official", "races": [a, b]}, {"races": [b2]})["races"], [a, b2])

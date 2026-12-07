@@ -1,0 +1,571 @@
+{
+ "county": "martin",
+ "url": "https://results.enr.clarityelections.com/FL/Martin/127353/",
+ "pulledAt": "2026-12-07T13:40:31Z",
+ "status": "official",
+ "updated": null,
+ "races": [
+  {
+   "office": "School Board Member, District 1",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Christia Li Roberts",
+     "party": null,
+     "pct": 60.15,
+     "votes": 36769
+    },
+    {
+     "name": "Cherie White",
+     "party": null,
+     "pct": 39.85,
+     "votes": 24363
+    }
+   ]
+  },
+  {
+   "office": "School Board Member, District 4",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Anthony 'Tony' Anderson",
+     "party": null,
+     "pct": 56.31,
+     "votes": 34847
+    },
+    {
+     "name": "Amy B. Pritchett",
+     "party": null,
+     "pct": 43.69,
+     "votes": 27039
+    }
+   ]
+  }
+ ],
+ "via": "browser",
+ "all": [
+  {
+   "office": "United States Senator",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Ashley Moody",
+     "party": "REP",
+     "pct": 62.75,
+     "votes": 47879
+    },
+    {
+     "name": "Angie Nixon",
+     "party": "DEM",
+     "pct": 36.19,
+     "votes": 27611
+    },
+    {
+     "name": "Neil J. Gillespie",
+     "party": null,
+     "pct": 1.06,
+     "votes": 810
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress, District 21",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Brian Mast",
+     "party": "REP",
+     "pct": 62.84,
+     "votes": 47992
+    },
+    {
+     "name": "James T. Martin",
+     "party": "DEM",
+     "pct": 35.9,
+     "votes": 27415
+    },
+    {
+     "name": "Alexander Cooke",
+     "party": null,
+     "pct": 1.18,
+     "votes": 899
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.09,
+     "votes": 66
+    }
+   ]
+  },
+  {
+   "office": "Governor and Lieutenant Governor",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Byron Donalds",
+     "party": "REP",
+     "pct": 60.96,
+     "votes": 46526
+    },
+    {
+     "name": "David Jolly",
+     "party": "DEM",
+     "pct": 37.78,
+     "votes": 28835
+    },
+    {
+     "name": "Scott Eckhard Jewett",
+     "party": "LPF",
+     "pct": 0.46,
+     "votes": 349
+    },
+    {
+     "name": "Charles Burkett",
+     "party": null,
+     "pct": 0.17,
+     "votes": 130
+    },
+    {
+     "name": "Frank J. Russo",
+     "party": null,
+     "pct": 0.19,
+     "votes": 144
+    },
+    {
+     "name": "Moliere 'Moe' Dimanche",
+     "party": null,
+     "pct": 0.05,
+     "votes": 41
+    },
+    {
+     "name": "Dean Ocean Abrams",
+     "party": null,
+     "pct": 0.11,
+     "votes": 81
+    },
+    {
+     "name": "Jeffrey Peter 'Dr. Jeff' Datto",
+     "party": null,
+     "pct": 0.06,
+     "votes": 47
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.22,
+     "votes": 168
+    }
+   ]
+  },
+  {
+   "office": "Attorney General",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "James Uthmeier",
+     "party": "REP",
+     "pct": 63.48,
+     "votes": 48060
+    },
+    {
+     "name": "Jose Javier Rodriguez",
+     "party": "DEM",
+     "pct": 36.52,
+     "votes": 27648
+    }
+   ]
+  },
+  {
+   "office": "Chief Financial Officer",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Blaise Ingoglia",
+     "party": "REP",
+     "pct": 62.49,
+     "votes": 46910
+    },
+    {
+     "name": "Annette Taddeo",
+     "party": "DEM",
+     "pct": 37.51,
+     "votes": 28153
+    }
+   ]
+  },
+  {
+   "office": "Commissioner of Agriculture",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Wilton Simpson",
+     "party": "REP",
+     "pct": 62.9,
+     "votes": 47312
+    },
+    {
+     "name": "Joey Mendoza Atkins",
+     "party": "DEM",
+     "pct": 36.91,
+     "votes": 27760
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.19,
+     "votes": 140
+    }
+   ]
+  },
+  {
+   "office": "State Representative, District 85",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Anthony Bonna",
+     "party": "REP",
+     "pct": 63.94,
+     "votes": 12239
+    },
+    {
+     "name": "Wayne Richter",
+     "party": "DEM",
+     "pct": 35.7,
+     "votes": 6834
+    },
+    {
+     "name": "Amr Metwally",
+     "party": "MGT",
+     "pct": 0.31,
+     "votes": 60
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.05,
+     "votes": 9
+    }
+   ]
+  },
+  {
+   "office": "State Representative, District 86",
+   "reported": 26,
+   "precincts": 26,
+   "candidates": [
+    {
+     "name": "John Snyder",
+     "party": "REP",
+     "pct": 63.52,
+     "votes": 35681
+    },
+    {
+     "name": "Elizabeth Brendel Pandich",
+     "party": "DEM",
+     "pct": 36.48,
+     "votes": 20492
+    }
+   ]
+  },
+  {
+   "office": "Justice of the Supreme Court",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 65.84,
+     "votes": 43327
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 34.16,
+     "votes": 22478
+    }
+   ]
+  },
+  {
+   "office": "Fourth DCA - Forst",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 67.91,
+     "votes": 44094
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 32.09,
+     "votes": 20839
+    }
+   ]
+  },
+  {
+   "office": "Fourth DCA - Klingensmith",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 66.82,
+     "votes": 43068
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 33.18,
+     "votes": 21386
+    }
+   ]
+  },
+  {
+   "office": "Fourth DCA - Lott",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 67.9,
+     "votes": 43843
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 32.1,
+     "votes": 20724
+    }
+   ]
+  },
+  {
+   "office": "Fourth DCA - Shaw",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 68.72,
+     "votes": 44213
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 31.28,
+     "votes": 20129
+    }
+   ]
+  },
+  {
+   "office": "Fourth DCA - Shepherd",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 68.64,
+     "votes": 43852
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 31.36,
+     "votes": 20039
+    }
+   ]
+  },
+  {
+   "office": "School Board Member, District 1",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Christia Li Roberts",
+     "party": null,
+     "pct": 60.15,
+     "votes": 36769
+    },
+    {
+     "name": "Cherie White",
+     "party": null,
+     "pct": 39.85,
+     "votes": 24363
+    }
+   ]
+  },
+  {
+   "office": "School Board Member, District 4",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Anthony 'Tony' Anderson",
+     "party": null,
+     "pct": 56.31,
+     "votes": 34847
+    },
+    {
+     "name": "Amy B. Pritchett",
+     "party": null,
+     "pct": 43.69,
+     "votes": 27039
+    }
+   ]
+  },
+  {
+   "office": "Town of Ocean Breeze Mayor Town of Ocean Breeze",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "George Ciaschi",
+     "party": null,
+     "pct": 69.61,
+     "votes": 268
+    },
+    {
+     "name": "Karen M. Ostrand",
+     "party": null,
+     "pct": 30.39,
+     "votes": 117
+    }
+   ]
+  },
+  {
+   "office": "Town of Sewall's Point Commissioner Town of Sewall's Poi",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Vinny Barile",
+     "party": null,
+     "pct": 33.71,
+     "votes": 603
+    },
+    {
+     "name": "David Kurzman",
+     "party": null,
+     "pct": 33.48,
+     "votes": 599
+    },
+    {
+     "name": "John Tompeck",
+     "party": null,
+     "pct": 32.81,
+     "votes": 587
+    }
+   ]
+  },
+  {
+   "office": "No. 1 Constitutional Amendment",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 44.11,
+     "votes": 30788
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 55.89,
+     "votes": 39010
+    }
+   ]
+  },
+  {
+   "office": "No. 2 Constitutional Amendment",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 62.96,
+     "votes": 45303
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 37.04,
+     "votes": 26653
+    }
+   ]
+  },
+  {
+   "office": "No. 3 Constitutional Amendment",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 63.51,
+     "votes": 47048
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 36.49,
+     "votes": 27035
+    }
+   ]
+  },
+  {
+   "office": "Stuart City Charter Amendment",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 84.88,
+     "votes": 5730
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 15.12,
+     "votes": 1021
+    }
+   ]
+  },
+  {
+   "office": "City of Stuart Referendum",
+   "reported": 8,
+   "precincts": 8,
+   "candidates": [
+    {
+     "name": "Yes, for approval",
+     "party": null,
+     "pct": 75.34,
+     "votes": 5014
+    },
+    {
+     "name": "No, for rejection",
+     "party": null,
+     "pct": 24.66,
+     "votes": 1641
+    }
+   ]
+  }
+ ]
+}

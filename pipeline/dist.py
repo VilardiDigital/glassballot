@@ -173,7 +173,8 @@ def page_meta(path: str, c: dict | None = None, obj: dict | None = None, people:
     a = parts[1] if len(parts) > 1 else None
     if not a:
         if _after(c):
-            return (f"{n} County 2026 election results: {_n_races(c)} local races | {site}",
+            k = _n_races(c)
+            return (f"{n} County 2026 election results{f': {k} local race' + ('s' if k != 1 else '') if k else ''} | {site}",
                     f"How the {n} County commission and school board races on the Nov 3, 2026 ballot turned out, from the county's own count. Plus how each member votes and who funds them.")
         return (f"{n} County ballot guide: {_n_races(c)} local races | {site}",
                 f"Who's running for {n} County commission and school board on the Nov 3 ballot, how incumbents voted, and who funds each campaign. A source for every fact.")

@@ -2,7 +2,8 @@
 
 Source: each county Supervisor of Elections' results page. Most counties use enr.electionsfl.org
 (VR Systems), found by tools/probe_enr.py. A few (Pinellas) use Clarity Elections, which publishes a
-summary file (json/sum.json); tools/probe_clarity.py finds those. Both are listed in data/enr_ids.json. We record exactly what the page shows:
+summary file (json/sum.json); tools/probe_clarity.py finds those. Volusia uses Enhanced Voting (a public JSON file) and Broward
+its own results page. All are listed in data/enr_ids.json. We record exactly what the page shows:
 votes, percentages, precincts reporting, and whether the county calls the results unofficial or official.
 We never call a winner ourselves before every precinct is counted.
 
@@ -112,6 +113,66 @@ def parse_clarity(summary: dict) -> dict:
     return {"status": "unofficial", "updated": None, "races": races}
 
 
+def parse_enhanced(election: dict, data: dict) -> dict:
+    """Turn an Enhanced Voting results site's public JSON (Volusia) into races. The county's own file says whether the results are official."""
+    text = lambda names: next((n["text"] for n in names if n.get("languageId") == "en"), names[0]["text"] if names else "")
+    heads = {g["id"]: text(g["groupHeading"]) for g in election.get("contestGroups", [])}
+    races = []
+    for b in data.get("ballotItems", []):
+        office = re.sub(r"\s+", " ", text(b["name"])).strip()
+        opts = b["summaryResults"]["ballotOptions"]
+        total = sum(o["voteCount"] for o in opts)
+        cands = []
+        for o in opts:
+            name, party = _split_party(re.sub(r"\s+", " ", text(o["name"])).strip(), (o.get("party") or {}).get("abbreviation"))
+            cands.append({"name": name, "party": None if party in ("", "NON", "NOP", "NPA") else party,
+                          "pct": round(100 * o["voteCount"] / total, 2) if total else 0.0, "votes": o["voteCount"]})
+        st = b.get("reportingStatus") or {}
+        race = {"office": office, "reported": st.get("reportingUnits"), "precincts": st.get("totalUnits"), "candidates": cands}
+        # City and county charter questions are also called "Amendment 1": only the state's own group holds statewide ones.
+        if b.get("contestType") == "BallotMeasure" and heads.get(b.get("contestGroupId")) not in ("State", "Judicial"):
+            race["group"] = "measure"
+        elif office.startswith("Chief Financial Office"):
+            race["group"] = "statewide"
+        races.append(race)
+    return {"status": "official" if election.get("isOfficialResults") is True else "unofficial", "updated": None, "races": races}
+
+
+def parse_broward(page: str) -> dict:
+    """Turn Broward's own results page (results.browardvotes.gov) into races. It lists every contest twice: countywide totals,
+    then one block per precinct. We read the totals, and count the precinct blocks to know how many precincts vote in each."""
+    tally = re.search(r"\['reporting',(\d+)\],\['partial',(\d+)\],\['remaining',(\d+)\]", page)
+    all_in = bool(tally) and int(tally.group(1)) > 0 and tally.group(2) == tally.group(3) == "0"
+    per = {}
+    for i in re.findall(r'id="pRL_\d+_(\d+)"', page):
+        per[i] = per.get(i, 0) + 1
+    cells = {}
+    for i, n, kind, v in re.findall(r'<td data-race="(\d+)" data-contestant="(\d+)" data-(candidate|votes|percent)="true"[^>]*>([\s\S]*?)</td>', page):
+        v = re.sub(r'<span[^>]*class="sr-only"[\s\S]*?</span>', "", v)
+        cells.setdefault(i, {}).setdefault(int(n), {})[kind] = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", v))).strip()
+    races = []
+    for i, office in re.findall(r'id="raceHeading_(\d+)" class="sr-only">Contest: ([^<]+?), VOTE FOR \d+', page):
+        office = re.sub(r"\s+", " ", html.unescape(office)).strip()
+        cands = []
+        for _, c in sorted(cells.get(i, {}).items()):
+            name, party = _split_party(c["candidate"], None)
+            cands.append({"name": name, "party": party, "pct": _num(c["percent"]), "votes": int(_num(c["votes"]))})
+        race = {"office": office, "reported": per.get(i) if all_in else None, "precincts": per.get(i), "candidates": cands}
+        if re.search(r", Question\b", office):
+            race["group"] = "measure"
+        races.append(race)
+    box = re.search(r'id="lblOfficialResults"[^>]*>([^<]*)<', page)
+    label = box.group(1) if box else ""
+    official = bool(re.search(r"\bofficial\b", label, re.I)) and not re.search(r"unofficial", label, re.I)
+    return {"status": "official" if official else "unofficial", "updated": None, "races": races}
+
+
+def apply_recount(res: dict, recount: dict) -> dict:
+    """A county that recounted one race may post the recount on its own page (Escambia). Its totals replace that race's first count."""
+    new = {_key(r["office"]): r for r in recount["races"] if _key(r["office"]) and sum(c["votes"] for c in r["candidates"])}
+    return {**res, "races": [new.get(_key(r["office"]), r) if _key(r["office"]) else r for r in res["races"]]}
+
+
 NOT_LOCAL = re.compile(r"\b(city|town|village|referendum|millage|surtax|sales tax|ad valorem|amendment|amdt|resolution|charter|funding|expenses|"
                        r"agriculture|single member|question|retention|ballot|residency)\b|amdt", re.I)
 
@@ -134,8 +195,37 @@ def _key(office: str):
 
 
 def _last(n: str) -> str:
-    w = re.sub(r'"[^"]*"|\b(Jr|Sr|II|III|IV)\b\.?', " ", n).replace(",", " ").split()
+    n = re.sub(r"\bO['\u2019]", "", n)  # O'Keefe is also listed as "O Keefe"
+    w = re.sub(r'"[^"]*"|\([^)]*\)|\b(Jr|Sr|II|III|IV)\b\.?|[,.-]', " ", n).split()
     return w[-1].lower() if w else ""
+
+
+def _match(name: str, ids: list, people: dict):
+    """The person on our list a results row is about: same last name, and the same first name when two share a last name."""
+    same = [i for i in ids if people.get(i) and _last(people[i]["name"]) == _last(name)]
+    if len(same) > 1:
+        words = set(re.findall(r"[a-z]+", name.lower())) - {_last(name)}
+        same.sort(key=lambda i: -len(words & set(re.findall(r"[a-z]+", people[i]["name"].lower()))))
+    return same[0] if same else None
+
+
+def november_race(seed: dict, race: dict, rows: list, listed: list) -> None:
+    """Automatic counties take "on the November ballot" from the candidate list, which stops saying so once the county marks
+    people Elected or Defeated. A seat with votes in the county's Nov 3 results was on that ballot, whatever the list says now.
+    Keep the people who were on it: anyone in the results, plus anyone the county listed as qualified just before the election
+    (`listed`, data/nov_candidates_2026.json: write-ins have no row of their own). The rest lost the August primary."""
+    race["onNovBallot"] = True
+    race.pop("decided", None)
+    people = {p["id"]: p for p in seed["people"]}
+    ran = {c["person"] for c in rows if c["person"]}
+    out = [i for i in race["people"] if i not in ran and i in people and people[i]["name"] not in listed
+           and re.search(r"defeated|withdr", (people[i].get("finance") or {}).get("status", ""), re.I)]
+    race["people"] = [i for i in race["people"] if i not in out]
+    race["lostPrimary"] = [i for i in out if people[i].get("status") == "incumbent"]  # seat_winners() still needs to know they left
+    elsewhere = {i for r in seed["races"] for i in r["people"]} | set(race["lostPrimary"])
+    seed["people"] = [p for p in seed["people"] if p["id"] not in out or p["id"] in elsewhere]
+    for i in race["lostPrimary"]:
+        people[i].pop("race", None)
 
 
 GROUPS = [
@@ -175,9 +265,11 @@ def merge(seed: dict, county: str) -> dict:
         if k:
             by.setdefault(k, r)
     seed["county"]["ballotResults"] = {"status": d["status"], "updated": d.get("updated") or d["pulledAt"], "url": d["url"],
-        "races": [{"office": r["office"], "group": group_of(r["office"]), "reported": r["reported"], "precincts": r["precincts"],
+        "races": [{"office": r["office"], "group": r.get("group") or group_of(r["office"]), "reported": r["reported"], "precincts": r["precincts"],
                    "total": sum(c["votes"] for c in r["candidates"]), "candidates": sorted(r["candidates"], key=lambda c: -c["votes"])}
                   for r in d.get("all", []) if r["candidates"]]}
+    nf = ROOT / "data" / "nov_candidates_2026.json"
+    listed = json.loads(nf.read_text())["counties"].get(county, {}) if nf.exists() else {}
     people = {p["id"]: p for p in seed["people"]}
     for race in seed["races"]:
         rid = race["id"]
@@ -193,8 +285,9 @@ def merge(seed: dict, county: str) -> dict:
             continue  # the county has posted the race but no votes yet
         rows = []
         for c in r["candidates"]:
-            pid = next((p for p in race["people"] if people.get(p) and _last(people[p]["name"]) == _last(c["name"])), None)
-            rows.append({**c, "person": pid})
+            rows.append({**c, "person": _match(c["name"], race["people"], people)})
+        if seed["county"].get("auto"):
+            november_race(seed, race, rows, listed.get(rid, []))
         done = r["reported"] is not None and r["precincts"] and r["reported"] >= r["precincts"]
         lead = max(rows, key=lambda c: c["votes"]) if total else None
         race["results"] = {"status": d["status"], "reported": r["reported"], "precincts": r["precincts"], "total": total,
@@ -216,7 +309,7 @@ def seat_winners(seed: dict, today: str) -> dict:
         start = (ts.get("schoolBoard" if race["id"].startswith("sb") else "commission") or {}).get("date")
         if not start or today < start:
             continue
-        for pid in race.get("people", []):
+        for pid in [*race.get("people", []), *race.get("lostPrimary", [])]:
             p = people.get(pid)
             if not p:
                 continue
@@ -232,7 +325,7 @@ def seat_winners(seed: dict, today: str) -> dict:
     return seed
 
 
-def pull(county: str, code: str, eid: int, vendor: str = "vr", base: str | None = None, certified: bool = False) -> str:
+def pull(county: str, code: str, eid: int, vendor: str = "vr", base: str | None = None, certified: bool = False, recount: int | None = None) -> str:
     from ..refresh import get
     if vendor == "clarity":
         from ..refresh import BROWSERISH
@@ -242,9 +335,20 @@ def pull(county: str, code: str, eid: int, vendor: str = "vr", base: str | None 
             raise ValueError(f"no current version number from {base}/{eid}/current_ver.txt: {ver[:60]!r}")
         res = parse_clarity(get(f"{base}/{eid}/{ver}/json/sum.json", tries=6, headers=hdr))
         url = f"{base}/{eid}/"
+    elif vendor == "enhanced":
+        url = f"{base}/elections/{eid}"
+        host, place = base.rsplit("/", 1)
+        api = f"{host}/api/elections/{place}/{eid}"
+        res = parse_enhanced(get(api), get(f"{api}/data"))
+    elif vendor == "broward":
+        url = f"{base}/{eid}/en/Index_{eid}.html"
+        from ..refresh import UA
+        res = parse_broward(get(url, as_json=False, headers={**UA, "Accept": "text/html"}))  # it answers 406 to our usual "send JSON"
     else:
         url = f"{ENR}/{code}/{eid}/Summary/"
         res = parse(get(url, as_json=False))
+        if recount:
+            res = apply_recount(res, parse(get(f"{ENR}/{code}/{recount}/Summary/", as_json=False)))
     if certified:
         res["status"] = "official"  # set by hand in data/enr_ids.json once the canvassing board certifies (Clarity pages never say so)
     keep = [r for r in res["races"] if _key(r["office"])]
@@ -263,9 +367,11 @@ def main(argv: list[str]):
     for county, v in ids.items():
         if argv and county not in argv:
             continue
+        if v.get("saved") and county not in argv:
+            continue  # already saved, and the site blocks scripts or is too big to pull nightly: re-read it by hand (see "saved" in data/enr_ids.json)
         if v.get("general"):
             try:
-                log.append(pull(county, v.get("code"), v["general"], v.get("vendor", "vr"), v.get("base"), bool(v.get("certified"))))
+                log.append(pull(county, v.get("code"), v["general"], v.get("vendor", "vr"), v.get("base"), bool(v.get("certified")), v.get("recount")))
             except Exception as e:
                 log.append(f"{county}: results pull failed: {e}")
     print("\n".join(log))

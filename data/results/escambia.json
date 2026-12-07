@@ -1,10 +1,35 @@
 {
  "county": "escambia",
- "url": "https://enr.electionsfl.org/ESC/4133/Summary/",
- "pulledAt": "2026-12-06T17:53:17Z",
- "status": "unofficial",
+ "url": "https://enr.electionsfl.org/ESC/3977/Summary/",
+ "pulledAt": "2026-12-07T13:40:29Z",
+ "status": "official",
  "updated": null,
  "races": [
+  {
+   "office": "County Commissioner District 2",
+   "reported": 16,
+   "precincts": 16,
+   "candidates": [
+    {
+     "name": "Mike Kohler",
+     "party": "REP",
+     "pct": 56.13,
+     "votes": 10067
+    },
+    {
+     "name": "Mathious D. Robinson",
+     "party": "DEM",
+     "pct": 43.55,
+     "votes": 7810
+    },
+    {
+     "name": "Write-in: Not Assigned",
+     "party": "NON",
+     "pct": 0.32,
+     "votes": 58
+    }
+   ]
+  },
   {
    "office": "County Commissioner District 4",
    "reported": 19,
@@ -27,6 +52,243 @@
  ],
  "all": [
   {
+   "office": "United States Senator",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Ashley Moody",
+     "party": "REP",
+     "pct": 54.22,
+     "votes": 63160
+    },
+    {
+     "name": "Angie Nixon",
+     "party": "DEM",
+     "pct": 44.59,
+     "votes": 51944
+    },
+    {
+     "name": "Neil J. Gillespie",
+     "party": "NPA",
+     "pct": 1.19,
+     "votes": 1384
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Jimmy Patronis",
+     "party": "REP",
+     "pct": 53.09,
+     "votes": 61735
+    },
+    {
+     "name": "Gay Valimont",
+     "party": "DEM",
+     "pct": 45.15,
+     "votes": 52493
+    },
+    {
+     "name": "Tyler L. Davis",
+     "party": "NPA",
+     "pct": 1.76,
+     "votes": 2046
+    }
+   ]
+  },
+  {
+   "office": "Governor and Lieutenant Governor",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Byron Donalds",
+     "party": "REP",
+     "pct": 53.93,
+     "votes": 62779
+    },
+    {
+     "name": "David Jolly",
+     "party": "DEM",
+     "pct": 44.39,
+     "votes": 51667
+    },
+    {
+     "name": "Scott Eckhard Jewett",
+     "party": "LPF",
+     "pct": 0.58,
+     "votes": 679
+    },
+    {
+     "name": "Charles Burkett",
+     "party": "NPA",
+     "pct": 0.2,
+     "votes": 238
+    },
+    {
+     "name": "Frank J. Russo",
+     "party": "NPA",
+     "pct": 0.3,
+     "votes": 350
+    },
+    {
+     "name": "Moliere \"Moe\" Dimanche",
+     "party": "NPA",
+     "pct": 0.13,
+     "votes": 151
+    },
+    {
+     "name": "Dean Ocean Abrams",
+     "party": "NPA",
+     "pct": 0.19,
+     "votes": 219
+    },
+    {
+     "name": "Jeffrey Peter \"Dr. Jeff\" Datto",
+     "party": "NPA",
+     "pct": 0.09,
+     "votes": 105
+    },
+    {
+     "name": "Write-in: Not Assigned",
+     "party": "NON",
+     "pct": 0.18,
+     "votes": 214
+    }
+   ]
+  },
+  {
+   "office": "Attorney General",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "James Uthmeier",
+     "party": "REP",
+     "pct": 55.14,
+     "votes": 63774
+    },
+    {
+     "name": "Jose Javier Rodriguez",
+     "party": "DEM",
+     "pct": 44.86,
+     "votes": 51874
+    }
+   ]
+  },
+  {
+   "office": "Chief Financial Officer",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Blaise Ingoglia",
+     "party": "REP",
+     "pct": 55.2,
+     "votes": 63431
+    },
+    {
+     "name": "Annette Taddeo",
+     "party": "DEM",
+     "pct": 44.8,
+     "votes": 51490
+    }
+   ]
+  },
+  {
+   "office": "Commissioner of Agriculture",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Wilton Simpson",
+     "party": "REP",
+     "pct": 55.11,
+     "votes": 63456
+    },
+    {
+     "name": "Joey Mendoza Atkins",
+     "party": "DEM",
+     "pct": 44.67,
+     "votes": 51434
+    },
+    {
+     "name": "Write-in: Not Assigned",
+     "party": "NON",
+     "pct": 0.22,
+     "votes": 259
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 1",
+   "reported": 41,
+   "precincts": 41,
+   "candidates": [
+    {
+     "name": "Michelle Salzman",
+     "party": "REP",
+     "pct": 59.55,
+     "votes": 38034
+    },
+    {
+     "name": "Francesca Yabraian",
+     "party": "DEM",
+     "pct": 40.45,
+     "votes": 25831
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 2",
+   "reported": 43,
+   "precincts": 43,
+   "candidates": [
+    {
+     "name": "Jon Fay",
+     "party": "REP",
+     "pct": 52.46,
+     "votes": 27079
+    },
+    {
+     "name": "Johnny Austin Thompson",
+     "party": "DEM",
+     "pct": 47.54,
+     "votes": 24535
+    }
+   ]
+  },
+  {
+   "office": "County Commissioner District 2",
+   "reported": 16,
+   "precincts": 16,
+   "candidates": [
+    {
+     "name": "Mike Kohler",
+     "party": "REP",
+     "pct": 56.13,
+     "votes": 10067
+    },
+    {
+     "name": "Mathious D. Robinson",
+     "party": "DEM",
+     "pct": 43.55,
+     "votes": 7810
+    },
+    {
+     "name": "Write-in: Not Assigned",
+     "party": "NON",
+     "pct": 0.32,
+     "votes": 58
+    }
+   ]
+  },
+  {
    "office": "County Commissioner District 4",
    "reported": 19,
    "precincts": 19,
@@ -42,6 +304,278 @@
      "party": "NPA",
      "pct": 50.04,
      "votes": 13087
+    }
+   ]
+  },
+  {
+   "office": "Emerald Coast Utilities Authority District 2",
+   "reported": 16,
+   "precincts": 16,
+   "candidates": [
+    {
+     "name": "Lois Benson",
+     "party": "REP",
+     "pct": 58.2,
+     "votes": 10237
+    },
+    {
+     "name": "Gloria G. Horning",
+     "party": "IND",
+     "pct": 41.8,
+     "votes": 7353
+    }
+   ]
+  },
+  {
+   "office": "Emerald Coast Utilities Authority District 4",
+   "reported": 19,
+   "precincts": 19,
+   "candidates": [
+    {
+     "name": "Greg Litton",
+     "party": "REP",
+     "pct": 53.5,
+     "votes": 14071
+    },
+    {
+     "name": "Jacob Cavender",
+     "party": "DEM",
+     "pct": 40.67,
+     "votes": 10697
+    },
+    {
+     "name": "Ralph H. Schofield Jr.",
+     "party": "NPA",
+     "pct": 5.83,
+     "votes": 1532
+    }
+   ]
+  },
+  {
+   "office": "Retain Justice Carlos G. Muniz",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 56.98,
+     "votes": 60850
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 43.02,
+     "votes": 45936
+    }
+   ]
+  },
+  {
+   "office": "Retain Judge Joseph Lewis Jr.",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 59.52,
+     "votes": 63358
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 40.48,
+     "votes": 43092
+    }
+   ]
+  },
+  {
+   "office": "Retain Judge Rachel Nordby",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 58.99,
+     "votes": 62554
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 41.01,
+     "votes": 43482
+    }
+   ]
+  },
+  {
+   "office": "Retain Judge Tim Osterhaus",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 57.9,
+     "votes": 61214
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 42.1,
+     "votes": 44507
+    }
+   ]
+  },
+  {
+   "office": "Retain Judge Clay Roberts",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 57.25,
+     "votes": 60693
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 42.75,
+     "votes": 45322
+    }
+   ]
+  },
+  {
+   "office": "Retain Judge Raymond Treadwell",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 58.26,
+     "votes": 61677
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 41.74,
+     "votes": 44197
+    }
+   ]
+  },
+  {
+   "office": "Pensacola City Council District 2",
+   "reported": 2,
+   "precincts": 2,
+   "candidates": [
+    {
+     "name": "Charles Bare",
+     "party": "NON",
+     "pct": 45.48,
+     "votes": 1133
+    },
+    {
+     "name": "Sherri Myers",
+     "party": "NON",
+     "pct": 54.52,
+     "votes": 1358
+    }
+   ]
+  },
+  {
+   "office": "Pensacola City Council District 4",
+   "reported": 3,
+   "precincts": 3,
+   "candidates": [
+    {
+     "name": "Brian Cole",
+     "party": "NON",
+     "pct": 48.6,
+     "votes": 1756
+    },
+    {
+     "name": "Boyce White",
+     "party": "NON",
+     "pct": 51.4,
+     "votes": 1857
+    }
+   ]
+  },
+  {
+   "office": "Amendment 1",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 46.19,
+     "votes": 51180
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 53.81,
+     "votes": 59618
+    }
+   ]
+  },
+  {
+   "office": "Amendment 2",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 65.17,
+     "votes": 72591
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 34.83,
+     "votes": 38798
+    }
+   ]
+  },
+  {
+   "office": "Amendment 3",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": "NON",
+     "pct": 65.94,
+     "votes": 74123
+    },
+    {
+     "name": "No",
+     "party": "NON",
+     "pct": 34.06,
+     "votes": 38293
+    }
+   ]
+  },
+  {
+   "office": "County Referendum",
+   "reported": 80,
+   "precincts": 80,
+   "candidates": [
+    {
+     "name": "FOR the one-cent sales tax",
+     "party": "NON",
+     "pct": 74.97,
+     "votes": 84509
+    },
+    {
+     "name": "AGAINST the one-cent sales tax",
+     "party": "NON",
+     "pct": 25.03,
+     "votes": 28218
     }
    ]
   }

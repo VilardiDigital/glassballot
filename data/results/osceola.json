@@ -1,0 +1,768 @@
+{
+ "county": "osceola",
+ "url": "https://results.enr.clarityelections.com/FL/Osceola/127292/",
+ "pulledAt": "2026-12-07T13:40:31Z",
+ "status": "unofficial",
+ "updated": null,
+ "races": [
+  {
+   "office": "County Commissioner District 2",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "Olga Gonzalez",
+     "party": "REP",
+     "pct": 31.3,
+     "votes": 6452
+    },
+    {
+     "name": "Viviana Janer",
+     "party": "DEM",
+     "pct": 68.7,
+     "votes": 14163
+    }
+   ]
+  },
+  {
+   "office": "County Commissioner District 4",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Donald Shroyer",
+     "party": "REP",
+     "pct": 41.12,
+     "votes": 9078
+    },
+    {
+     "name": "Mary Downey",
+     "party": "DEM",
+     "pct": 58.88,
+     "votes": 13001
+    }
+   ]
+  }
+ ],
+ "via": "browser",
+ "all": [
+  {
+   "office": "United States Senator",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Ashley Moody",
+     "party": "REP",
+     "pct": 40.2,
+     "votes": 53002
+    },
+    {
+     "name": "Angie Nixon",
+     "party": "DEM",
+     "pct": 58.64,
+     "votes": 77327
+    },
+    {
+     "name": "Neil J. Gillespie",
+     "party": null,
+     "pct": 1.16,
+     "votes": 1532
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress District 9",
+   "reported": 122,
+   "precincts": 122,
+   "candidates": [
+    {
+     "name": "Dan Green",
+     "party": "REP",
+     "pct": 38.79,
+     "votes": 41452
+    },
+    {
+     "name": "Darren Soto",
+     "party": "DEM",
+     "pct": 61.21,
+     "votes": 65419
+    }
+   ]
+  },
+  {
+   "office": "Representative in Congress District 18",
+   "reported": 28,
+   "precincts": 28,
+   "candidates": [
+    {
+     "name": "Scott Franklin",
+     "party": "REP",
+     "pct": 34.09,
+     "votes": 8350
+    },
+    {
+     "name": "Curtis Gibson",
+     "party": "DEM",
+     "pct": 64.25,
+     "votes": 15739
+    },
+    {
+     "name": "Deva Simmons",
+     "party": null,
+     "pct": 1.67,
+     "votes": 408
+    }
+   ]
+  },
+  {
+   "office": "Governor and Lieutenant Governor",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Byron Donalds",
+     "party": "REP",
+     "pct": 40.24,
+     "votes": 52999
+    },
+    {
+     "name": "David Jolly",
+     "party": "DEM",
+     "pct": 58.02,
+     "votes": 76418
+    },
+    {
+     "name": "Scott Eckhard Jewett",
+     "party": "LPF",
+     "pct": 0.46,
+     "votes": 601
+    },
+    {
+     "name": "Charles Burkett",
+     "party": null,
+     "pct": 0.24,
+     "votes": 314
+    },
+    {
+     "name": "Frank J. Russo",
+     "party": null,
+     "pct": 0.43,
+     "votes": 565
+    },
+    {
+     "name": "Moliere 'Moe' Dimanche",
+     "party": null,
+     "pct": 0.14,
+     "votes": 189
+    },
+    {
+     "name": "Dean Ocean Abrams",
+     "party": null,
+     "pct": 0.18,
+     "votes": 241
+    },
+    {
+     "name": "Jeffrey Peter 'Dr. Jeff' Datto",
+     "party": null,
+     "pct": 0.18,
+     "votes": 237
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.12,
+     "votes": 157
+    }
+   ]
+  },
+  {
+   "office": "Attorney General",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "James Uthmeier",
+     "party": "REP",
+     "pct": 39.76,
+     "votes": 51916
+    },
+    {
+     "name": "Jose Javier Rodriguez",
+     "party": "DEM",
+     "pct": 60.24,
+     "votes": 78658
+    }
+   ]
+  },
+  {
+   "office": "Chief Financial Officer",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Blaise Ingoglia",
+     "party": "REP",
+     "pct": 40.45,
+     "votes": 52552
+    },
+    {
+     "name": "Annette Taddeo",
+     "party": "DEM",
+     "pct": 59.55,
+     "votes": 77381
+    }
+   ]
+  },
+  {
+   "office": "Commissioner of Agriculture",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Wilton Simpson",
+     "party": "REP",
+     "pct": 39.93,
+     "votes": 52191
+    },
+    {
+     "name": "Joey Mendoza Atkins",
+     "party": "DEM",
+     "pct": 59.89,
+     "votes": 78282
+    },
+    {
+     "name": "Write-in",
+     "party": null,
+     "pct": 0.18,
+     "votes": 241
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 35",
+   "reported": 30,
+   "precincts": 30,
+   "candidates": [
+    {
+     "name": "Erika Booth",
+     "party": "REP",
+     "pct": 54.49,
+     "votes": 10507
+    },
+    {
+     "name": "Eric Gray",
+     "party": "DEM",
+     "pct": 45.51,
+     "votes": 8775
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 45",
+   "reported": 23,
+   "precincts": 23,
+   "candidates": [
+    {
+     "name": "Erin Huntley",
+     "party": "REP",
+     "pct": 41.51,
+     "votes": 6155
+    },
+    {
+     "name": "Leonard Spencer",
+     "party": "DEM",
+     "pct": 58.49,
+     "votes": 8673
+    }
+   ]
+  },
+  {
+   "office": "State Representative District 46",
+   "reported": 53,
+   "precincts": 53,
+   "candidates": [
+    {
+     "name": "Michael Cruz",
+     "party": "REP",
+     "pct": 30.35,
+     "votes": 13629
+    },
+    {
+     "name": "Jose Alvarez",
+     "party": "DEM",
+     "pct": 67.74,
+     "votes": 30422
+    },
+    {
+     "name": "Ivan A. Rivera",
+     "party": null,
+     "pct": 1.91,
+     "votes": 859
+    }
+   ]
+  },
+  {
+   "office": "County Commissioner District 2",
+   "reported": 15,
+   "precincts": 15,
+   "candidates": [
+    {
+     "name": "Olga Gonzalez",
+     "party": "REP",
+     "pct": 31.3,
+     "votes": 6452
+    },
+    {
+     "name": "Viviana Janer",
+     "party": "DEM",
+     "pct": 68.7,
+     "votes": 14163
+    }
+   ]
+  },
+  {
+   "office": "County Commissioner District 4",
+   "reported": 29,
+   "precincts": 29,
+   "candidates": [
+    {
+     "name": "Donald Shroyer",
+     "party": "REP",
+     "pct": 41.12,
+     "votes": 9078
+    },
+    {
+     "name": "Mary Downey",
+     "party": "DEM",
+     "pct": 58.88,
+     "votes": 13001
+    }
+   ]
+  },
+  {
+   "office": "Justice of the Supreme Court Carlos G. Muniz",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 57.05,
+     "votes": 70181
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 42.95,
+     "votes": 52845
+    }
+   ]
+  },
+  {
+   "office": "Circuit Judge 9th Judicial Circuit Group 1",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Temika Hampton-Johnson",
+     "party": null,
+     "pct": 59.59,
+     "votes": 71146
+    },
+    {
+     "name": "Charles Hart",
+     "party": null,
+     "pct": 40.41,
+     "votes": 48237
+    }
+   ]
+  },
+  {
+   "office": "Kissimmee City Commissoner Seat 4",
+   "reported": 22,
+   "precincts": 22,
+   "candidates": [
+    {
+     "name": "Tiffany Jeffers",
+     "party": null,
+     "pct": 45.5,
+     "votes": 7320
+    },
+    {
+     "name": "Janette Martinez",
+     "party": null,
+     "pct": 54.5,
+     "votes": 8767
+    }
+   ]
+  },
+  {
+   "office": "St. Cloud City Council Member Seat 5",
+   "reported": 30,
+   "precincts": 30,
+   "candidates": [
+    {
+     "name": "Alex Rodriguez",
+     "party": null,
+     "pct": 57.39,
+     "votes": 13679
+    },
+    {
+     "name": "Kirk Zilke",
+     "party": null,
+     "pct": 42.61,
+     "votes": 10157
+    }
+   ]
+  },
+  {
+   "office": "Anthem Park Community Development District Seat 1",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Timothy S. Fuller",
+     "party": null,
+     "pct": 62.88,
+     "votes": 376
+    },
+    {
+     "name": "Jerry Harrington",
+     "party": null,
+     "pct": 37.12,
+     "votes": 222
+    }
+   ]
+  },
+  {
+   "office": "Anthem Park Community Development District Seat 2",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Vik Mahadeo",
+     "party": null,
+     "pct": 55.93,
+     "votes": 330
+    },
+    {
+     "name": "Robert J. Trace",
+     "party": null,
+     "pct": 44.07,
+     "votes": 260
+    }
+   ]
+  },
+  {
+   "office": "Anthem Park Community Development District Seat 3",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "She-Lia Henry",
+     "party": null,
+     "pct": 61.02,
+     "votes": 360
+    },
+    {
+     "name": "Blair Possenriede",
+     "party": null,
+     "pct": 38.98,
+     "votes": 230
+    }
+   ]
+  },
+  {
+   "office": "Concorde Estates Community Development District Seat 1",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Joselynn Colon",
+     "party": null,
+     "pct": 41.42,
+     "votes": 210
+    },
+    {
+     "name": "Jim Turner",
+     "party": null,
+     "pct": 58.58,
+     "votes": 297
+    }
+   ]
+  },
+  {
+   "office": "Concorde Estates Community Development District Seat 2",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Zahira Colls Lopez de Victoria",
+     "party": null,
+     "pct": 59.84,
+     "votes": 307
+    },
+    {
+     "name": "Victor Cruz",
+     "party": null,
+     "pct": 20.27,
+     "votes": 104
+    },
+    {
+     "name": "Robin McNeil",
+     "party": null,
+     "pct": 19.88,
+     "votes": 102
+    }
+   ]
+  },
+  {
+   "office": "Concorde Estates Community Development District Seat 3",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Cesar Goyetche",
+     "party": null,
+     "pct": 19.61,
+     "votes": 100
+    },
+    {
+     "name": "Aidee M. Velez",
+     "party": null,
+     "pct": 80.39,
+     "votes": 410
+    }
+   ]
+  },
+  {
+   "office": "Gramercy Farms Community Development District Seat 1",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Joel Sanchez",
+     "party": null,
+     "pct": 65.1,
+     "votes": 429
+    },
+    {
+     "name": "Steven Sircus",
+     "party": null,
+     "pct": 34.9,
+     "votes": 230
+    }
+   ]
+  },
+  {
+   "office": "Harmony Community Development District Seat 2",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Marcela Bartlett",
+     "party": null,
+     "pct": 51.5,
+     "votes": 754
+    },
+    {
+     "name": "John Light",
+     "party": null,
+     "pct": 48.5,
+     "votes": 710
+    }
+   ]
+  },
+  {
+   "office": "Harmony Community Development District Seat 4",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Mike Scarborough",
+     "party": null,
+     "pct": 56.89,
+     "votes": 842
+    },
+    {
+     "name": "Melissa Vrobel",
+     "party": null,
+     "pct": 43.11,
+     "votes": 638
+    }
+   ]
+  },
+  {
+   "office": "Reunion East Community Development District Seat 5",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Diana Boyce",
+     "party": null,
+     "pct": 54.73,
+     "votes": 266
+    },
+    {
+     "name": "Jill Mulhere",
+     "party": null,
+     "pct": 45.27,
+     "votes": 220
+    }
+   ]
+  },
+  {
+   "office": "Town of Kindred Community Development District Seat 3",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Jose L. Albarran",
+     "party": null,
+     "pct": 48.21,
+     "votes": 337
+    },
+    {
+     "name": "Antonio Aponte",
+     "party": null,
+     "pct": 51.79,
+     "votes": 362
+    }
+   ]
+  },
+  {
+   "office": "VillaSol Community Development District Seat 1",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Mario A. Cordova",
+     "party": null,
+     "pct": 76.44,
+     "votes": 318
+    },
+    {
+     "name": "Timothy Gagnon",
+     "party": null,
+     "pct": 23.56,
+     "votes": 98
+    }
+   ]
+  },
+  {
+   "office": "VillaSol Community Development District Seat 4",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Servando 'Junior' Comas",
+     "party": null,
+     "pct": 37.2,
+     "votes": 154
+    },
+    {
+     "name": "Corey T. Gagnon",
+     "party": null,
+     "pct": 62.8,
+     "votes": 260
+    }
+   ]
+  },
+  {
+   "office": "VillaSol Community Development District Seat 5",
+   "reported": 1,
+   "precincts": 1,
+   "candidates": [
+    {
+     "name": "Ramon E. Bermudez",
+     "party": null,
+     "pct": 28.61,
+     "votes": 121
+    },
+    {
+     "name": "Herman Perez",
+     "party": null,
+     "pct": 71.39,
+     "votes": 302
+    }
+   ]
+  },
+  {
+   "office": "No. 1 Constitutional Amendment",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 42.13,
+     "votes": 53525
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 57.87,
+     "votes": 73529
+    }
+   ]
+  },
+  {
+   "office": "No. 2 Constitutional Amendment",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 60.37,
+     "votes": 76914
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 39.63,
+     "votes": 50482
+    }
+   ]
+  },
+  {
+   "office": "No. 3 Constitutional Amendment",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 65.5,
+     "votes": 83165
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 34.5,
+     "votes": 43802
+    }
+   ]
+  },
+  {
+   "office": "Ad Valorem Tax Levy Ballot Question",
+   "reported": 150,
+   "precincts": 150,
+   "candidates": [
+    {
+     "name": "Yes",
+     "party": null,
+     "pct": 63.99,
+     "votes": 81184
+    },
+    {
+     "name": "No",
+     "party": null,
+     "pct": 36.01,
+     "votes": 45695
+    }
+   ]
+  }
+ ]
+}

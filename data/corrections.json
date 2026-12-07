@@ -149,5 +149,32 @@
   "after": "Says the county recounted the race on Nov 10 and that the county's count has Walter Shea DeLoach one vote ahead of Stefan Blue.",
   "why": "The recount had already happened; the page still read as if it might.",
   "source": "https://www.wctv.tv/2026/11/10/suwannee-county-commission-candidate-wins-race-by-1-vote-after-recount/"
+ },
+ {
+  "date": "2026-12-07",
+  "county": null,
+  "subject": "County commission and school board races on the Nov 3 ballot, in the automatic counties",
+  "before": "After counties marked candidates \"Elected\" or \"Defeated\" on their lists, many races decided on Nov 3 were shown as \"settled before November\", and some race pages also listed people who had lost the August primary.",
+  "after": "Every seat with votes in the county's Nov 3 results is shown as a November race again, with the candidates who were on that ballot. Vote counts did not change.",
+  "why": "Our nightly job took \"on the November ballot\" from the candidate list, which stops saying so after the election. It now goes by the county's own Nov 3 results.",
+  "source": "https://enr.electionsfl.org/SUW/4112/Summary/"
+ },
+ {
+  "date": "2026-12-07",
+  "county": null,
+  "subject": "Results added for Broward, Martin, Osceola and Volusia, and completed for Escambia",
+  "before": "No county results for Broward, Martin, Osceola or Volusia. Escambia showed only the County Commission District 4 recount, labeled unofficial.",
+  "after": "Every race and question from each county's results page. All are official except Osceola, whose page doesn't say so yet. Escambia's District 4 page says the county recounted the race and shows its official recount totals.",
+  "why": "These counties use results sites our reader couldn't read before.",
+  "source": "https://enr.electionsfl.org/ESC/3977/Summary/"
+ },
+ {
+  "date": "2026-12-07",
+  "county": null,
+  "subject": "Results status in Alachua, Bradford, Calhoun, Columbia, DeSoto, Glades, Okeechobee and Wakulla counties",
+  "before": "Labeled \"unofficial\".",
+  "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
+  "why": "Each county's elections office says so on its own site: Alachua posted the canvassing board's signed certificate (Nov 13); Bradford, Calhoun, DeSoto and Glades posted the audit report that follows certification (Nov 17 and 18); Columbia, Okeechobee and Wakulla label the results \"official\" on their home pages.",
+  "source": "https://www.votealachua.gov/DocumentCenter/View/667/2026-General-Signed-Official-Results"
  }
 ]
