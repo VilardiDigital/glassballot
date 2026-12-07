@@ -144,3 +144,4 @@ Each weekly check-in adds one short dated line here: what it checked, what it fi
   Dec 6, Pinellas Nov 27 (certified). Fixed Nov 3 races shown as "settled before November" in most automatic counties.
   Added results for Broward, Martin, Osceola, Volusia and full Escambia. 9 more counties official (19 left). Nov pushes:
   161; repo public. Last reader-facing correction before today was Nov 30.
+  Also stopped saying "Hasn't served on this board" about officials who just left office.

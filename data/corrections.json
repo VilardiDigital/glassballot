@@ -176,5 +176,14 @@
   "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
   "why": "Each county's elections office says so on its own site: Alachua posted the canvassing board's signed certificate (Nov 13); Bradford, Calhoun, DeSoto and Glades posted the audit report that follows certification (Nov 17 and 18); Columbia, Okeechobee and Wakulla label the results \"official\" on their home pages.",
   "source": "https://www.votealachua.gov/DocumentCenter/View/667/2026-General-Signed-Official-Results"
+ },
+ {
+  "date": "2026-12-07",
+  "county": null,
+  "subject": "Former officials who lost in 2026",
+  "before": "Some pages said \"Hasn't served on this board\" about a commissioner or school board member who had just left office, such as Ashlee Hofberger in Escambia County.",
+  "after": "That line no longer appears for former officials.",
+  "why": "The page only checked whether someone is in office now.",
+  "source": "https://enr.electionsfl.org/ESC/4133/Summary/"
  }
 ]

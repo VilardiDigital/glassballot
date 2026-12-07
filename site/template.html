@@ -940,7 +940,7 @@ views.race = id => {
     <section class="stack-sm">
       <span class="kicker">${r.onNovBallot === false ? "Decided before November" : after() ? "On the Nov 3, 2026 ballot" : "On your ballot Nov 3"}</span>
       <h1 class="h1">${esc(r.title)}</h1>
-      <p class="lede">Who votes: ${esc(whoVotes(r))}.</p>
+      <p class="lede">Who votes: ${esc(whoVotes(r).replace(/\.$/, ""))}.</p>
       <div class="row">${shareBtn(`${r.title}, ${C.county.name}`, after() ? `2026 results for ${r.title} in ${C.county.name}, plus each candidate's record and money, with a source for every fact.` : `Who's running for ${r.title} in ${C.county.name}: their votes, their money and their promises, with a source for every fact.`)}</div>
       <p class="job"><b>What the job does:</b> ${esc(jobLine(r))}${jobSrc(r)}</p>
       ${r.note && !r.results ? `<p class="notice">${esc(r.note)}</p>` : ""}
@@ -950,7 +950,7 @@ views.race = id => {
       <p class="small muted">Listed in alphabetical order by last name. We never rank or recommend candidates.${isSchool(r) ? " School board races are nonpartisan, so party isn't on the ballot." : ""}</p>
       <div class="cands">${ppl.slice().sort((a,b) => lastName(a).localeCompare(lastName(b))).map(p => {
         const camp = (p.links || []).find(l => l.kind === "campaign");
-        const votes = p.tally ? `Voted on ${(p.tally.aye + p.tally.nay + p.tally.abstain).toLocaleString()} items as a commissioner` : (p.status !== "incumbent" ? "Hasn't served on this board" : null);
+        const votes = p.tally ? `Voted on ${(p.tally.aye + p.tally.nay + p.tally.abstain).toLocaleString()} items as a commissioner` : (!["incumbent", "former"].includes(p.status) ? "Hasn't served on this board" : null);
         return `<article class="cand">
           <div class="ch">${face(p, "md", !evenPhotos(r))}<div class="stack-sm" style="gap:2px"><h2 class="h3" style="font-size:19px">${esc(p.name)}</h2><span class="small muted">${statusText(p)}${partyOf(p) && !isSchool(r) ? " · " + esc(partyOf(p)) : ""}</span></div></div>
           <dl>
@@ -1143,7 +1143,7 @@ function shortVersion(p, fn, has) {
   const fv = f => { const x = p.facts[f]; return x && x.label !== "unknown" && x.value != null ? shownText(x.value) : null; };
   const lines = [];
   if (p.tally) { const n = p.tally.aye + p.tally.nay + p.tally.abstain; lines.push(["hv", "Votes", `${n.toLocaleString()} votes cast: ${p.tally.aye.toLocaleString()} yes, ${p.tally.nay.toLocaleString()} no${p.tally.absent ? `, missed ${p.tally.absent.toLocaleString()}` : ""}`]); }
-  else if (p.status !== "incumbent") lines.push(["hv", "Votes", `Hasn't served on this board yet, so no votes to show`]);
+  else if (!["incumbent", "former"].includes(p.status)) lines.push(["hv", "Votes", `Hasn't served on this board yet, so no votes to show`]);
   const f = p.funding;
   if (f && f.total) { const top = f.sectors.find(x => !["unstated","nojob","other-job","other-business"].includes(x.id));
     lines.push(["mo", "Money", `Raised ${usd(f.total)}${f.cycle && f.cycle !== "2026" ? ` for the ${esc(f.cycle)} race` : ""}${top ? `. Biggest industry: ${esc(top.label.toLowerCase())} (${pctTxt(top.amount, f.total)})` : ""}`]); }
