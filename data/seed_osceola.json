@@ -18,28 +18,28 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=osceola&el=17",
    "publisher": "Osceola County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-08"
+   "accessed": "2026-12-10"
   },
   "soe-vf-2024": {
    "title": "Osceola County Supervisor of Elections: 2024 candidates",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=osceola&el=16",
    "publisher": "Osceola County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-08"
+   "accessed": "2026-12-10"
   },
   "soe-vf-2022": {
    "title": "Osceola County Supervisor of Elections: 2022 candidates",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=osceola&el=14",
    "publisher": "Osceola County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-08"
+   "accessed": "2026-12-10"
   },
   "soe-cf-osceola": {
    "title": "Osceola Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=osceola&el=17",
    "publisher": "Osceola County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-08"
+   "accessed": "2026-12-10"
   }
  },
  "people": [
@@ -131,7 +131,7 @@
     ],
     "raised": [
      {
-      "value": "$143,116 in contributions, plus $863 in-kind (as of Dec 8, 2026)",
+      "value": "$143,116 in contributions, plus $863 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -143,7 +143,7 @@
    "race": "bcc-d2",
    "finance": {
     "voterfocusId": "745",
-    "status": "Active- Qualified"
+    "status": "Active- Elected"
    }
   },
   {
@@ -178,13 +178,13 @@
       "source": "soe-vf"
      },
      {
-      "value": "Democrat",
+      "value": "Republican",
       "source": "soe-cf-osceola"
      }
     ],
     "raised": [
      {
-      "value": "$14,841 in contributions, plus $1,974 in-kind (as of Dec 8, 2026)",
+      "value": "$9,572 in contributions (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -194,7 +194,7 @@
    "district": "2",
    "race": "bcc-d2",
    "finance": {
-    "voterfocusId": "827",
+    "voterfocusId": "746",
     "status": "Active- Defeated"
    }
   },
@@ -214,7 +214,7 @@
     ],
     "raised": [
      {
-      "value": "$102,096 in contributions, plus $6,151.02 in-kind (as of Dec 8, 2026)",
+      "value": "$102,096 in contributions, plus $6,151.02 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -225,7 +225,97 @@
    "race": "bcc-d4",
    "finance": {
     "voterfocusId": "736",
-    "status": "Active- Qualified"
+    "status": "Active- Elected"
+   }
+  },
+  {
+   "id": "josegonzalez",
+   "name": "Jose Gonzalez",
+   "claims": {
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Democrat",
+      "source": "soe-cf-osceola"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$14,841 in contributions, plus $1,974 in-kind (as of Dec 10, 2026)",
+      "source": "soe-cf-osceola"
+     }
+    ]
+   },
+   "office": "Candidate, County Commission",
+   "status": "open",
+   "district": "4",
+   "race": "bcc-d4",
+   "finance": {
+    "voterfocusId": "827",
+    "status": "Active- Defeated"
+   }
+  },
+  {
+   "id": "hernandez",
+   "name": "Nelly Hernandez",
+   "claims": {
+    "party": [
+     {
+      "value": "Republican",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Republican",
+      "source": "soe-cf-osceola"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$7,907 in contributions, plus $2,414.40 in-kind (as of Dec 10, 2026)",
+      "source": "soe-cf-osceola"
+     }
+    ]
+   },
+   "office": "Candidate, County Commission",
+   "status": "open",
+   "district": "4",
+   "race": "bcc-d4",
+   "finance": {
+    "voterfocusId": "741",
+    "status": "Active- Defeated"
+   }
+  },
+  {
+   "id": "lebron",
+   "name": "Rafael A. Lebron",
+   "claims": {
+    "party": [
+     {
+      "value": "Democrat",
+      "source": "soe-vf"
+     },
+     {
+      "value": "Democrat",
+      "source": "soe-cf-osceola"
+     }
+    ],
+    "raised": [
+     {
+      "value": "$53,165 in contributions, plus $640 in-kind (as of Dec 10, 2026)",
+      "source": "soe-cf-osceola"
+     }
+    ]
+   },
+   "office": "Candidate, County Commission",
+   "status": "open",
+   "district": "4",
+   "race": "bcc-d4",
+   "finance": {
+    "voterfocusId": "740",
+    "status": "Active- Defeated"
    }
   },
   {
@@ -244,7 +334,7 @@
     ],
     "raised": [
      {
-      "value": "$14,383 in contributions, plus $50 in-kind (as of Dec 8, 2026)",
+      "value": "$14,383 in contributions, plus $50 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -255,7 +345,7 @@
    "race": "bcc-d4",
    "finance": {
     "voterfocusId": "737",
-    "status": "Active- Qualified"
+    "status": "Active- Defeated"
    }
   },
   {
@@ -264,7 +354,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$65,771 in contributions, plus $2,571.17 in-kind (as of Dec 8, 2026)",
+      "value": "$65,771 in contributions, plus $2,571.17 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -285,7 +375,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$32,506.85 in contributions, plus $200 in-kind (as of Dec 8, 2026)",
+      "value": "$32,506.85 in contributions, plus $200 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -306,7 +396,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$22,610 in contributions, plus $3,847 in-kind (as of Dec 8, 2026)",
+      "value": "$22,610 in contributions, plus $3,847 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -327,7 +417,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$9,380.75 in contributions, plus $619.70 in-kind (as of Dec 8, 2026)",
+      "value": "$9,380.75 in contributions, plus $619.70 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -348,7 +438,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$29,800 in contributions, plus $1,601.04 in-kind (as of Dec 8, 2026)",
+      "value": "$29,800 in contributions, plus $1,601.04 in-kind (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -359,7 +449,7 @@
    "race": "sb-d4",
    "finance": {
     "voterfocusId": "750",
-    "status": "Active- Unopposed"
+    "status": "Active- Elected"
    },
    "nonpartisan": true
   },
@@ -369,7 +459,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$1,750 in contributions (as of Dec 8, 2026)",
+      "value": "$1,750 in contributions (as of Dec 10, 2026)",
       "source": "soe-cf-osceola"
      }
     ]
@@ -380,7 +470,7 @@
    "race": "sb-d5",
    "finance": {
     "voterfocusId": "739",
-    "status": "Active- Unopposed"
+    "status": "Active- Elected"
    },
    "nonpartisan": true
   }
@@ -398,7 +488,8 @@
    "sources": [
     "soe-vf"
    ],
-   "onNovBallot": true
+   "onNovBallot": false,
+   "decided": "Viviana Janer (elected)"
   },
   {
    "who": "We haven't confirmed which voters get this race. Your sample ballot shows whether it's on yours.",
@@ -407,12 +498,16 @@
    "office": "County Commissioner District 4",
    "people": [
     "downey",
+    "josegonzalez",
+    "hernandez",
+    "lebron",
     "shroyer"
    ],
    "sources": [
     "soe-vf"
    ],
-   "onNovBallot": true
+   "onNovBallot": false,
+   "decided": "Mary Downey (elected)"
   },
   {
    "who": "We haven't confirmed which voters get this race. Your sample ballot shows whether it's on yours.",
@@ -456,7 +551,7 @@
     "soe-vf"
    ],
    "onNovBallot": false,
-   "decided": "Heather Kahoun (unopposed)"
+   "decided": "Heather Kahoun (elected)"
   },
   {
    "who": "We haven't confirmed which voters get this race. Your sample ballot shows whether it's on yours.",
@@ -470,7 +565,7 @@
     "soe-vf"
    ],
    "onNovBallot": false,
-   "decided": "Paula Bronson (unopposed)"
+   "decided": "Paula Bronson (elected)"
   }
  ],
  "votes": [],
