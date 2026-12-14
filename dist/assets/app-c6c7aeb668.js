@@ -625,7 +625,7 @@ views.officials = () => {
       <span class="title" style="font-family:var(--head);font-size:17px">${esc(p.name)}</span>
       <span class="small muted">${p.district ? `District ${esc(p.district)}` : ""}${partyOf(p) ? " · " + esc(partyOf(p)) : ""}</span>
       ${p.leftAfter ? `<span class="pill" style="align-self:flex-start;margin-top:4px">Left office ${esc(fmtDate(p.leftAfter.date))}</span>`
-        : p.race ? `<span class="pill blue" style="align-self:flex-start;margin-top:4px">${!after() ? "On your Nov 3 ballot" : p.seatedAfter ? "Took office " + esc(fmtDate(p.seatedAfter.date)) : "Ran Nov 3, 2026"}</span>` : ""}
+        : p.race ? `<span class="pill blue" style="align-self:flex-start;margin-top:4px">${!after() ? "On your Nov 3 ballot" : p.seatedAfter ? "Took office " + esc(fmtDate(p.seatedAfter.date)) : (C.races.find(r => r.id === p.race) || {}).onNovBallot === false ? "Ran in 2026" : "Ran Nov 3, 2026"}</span>` : ""}
     </span>${chev}</a>`;
   return `<div class="stack-lg view">
     ${band(esc(C.county.name), "Your county commissioners", `These ${bcc.length} people run ${esc(cname(CK))} County government right now. Tap a name to see how they've voted and who funds their campaigns.`, "10-local-government-boardroom")}
