@@ -322,7 +322,52 @@ def seat_winners(seed: dict, today: str) -> dict:
                 p["status"] = "former"
                 p.pop("contact", None)
                 p["leftAfter"] = {"race": race["id"], "date": start, "source": x.get("source")}
+    for race in seed["races"]:
+        if not race.get("results") and race.get("decided"):
+            seat_early_winner(seed, race, people, ts, today)
     return seed
+
+
+def _same_person(a: str, b: str) -> bool:
+    """Two spellings of one name, as county lists give them ("Mark D. Bogen" and "Mark David Bogen", "Sanders Cheryl K")."""
+    w = lambda n: set(re.findall(r"[a-z]{2,}", re.sub(r"\b(jr|sr|ii|iii|iv)\b", "", n.lower()))) - {"jr", "sr"}
+    return _last(a) == _last(b) or len(w(a) & w(b)) >= 2
+
+
+def seat_early_winner(seed: dict, race: dict, people: dict, ts: dict, today: str) -> None:
+    """A seat settled before November (won outright in the Aug 18 primary, or nobody else qualified) has no Nov 3 results,
+    so seat_winners() can't see it. On the day terms begin, list the person the county's records show won it as in office,
+    and the person they replace as a former official. If the winner's name is in the county's Nov 3 results after all,
+    the seat may have been on that ballot, so it waits until those results are official."""
+    sb = race["id"].startswith("sb")
+    start = (ts.get("schoolBoard" if sb else "commission") or {}).get("date")
+    if not start or today < start:
+        return
+    name = race["decided"].split(" (")[0].strip()
+    wid = _match(name, race.get("people", []), people)
+    if not wid:
+        return
+    br = seed["county"].get("ballotResults") or {}
+    board = "schools" if sb else "county"
+    on_nov = any(_last(c["name"]) == _last(name) for r in br.get("races", []) if r.get("group") == board for c in r["candidates"])
+    if on_nov and br.get("status") != "official":
+        return
+    src = race.get("decidedSource") or (race.get("sources") or ["soe-vf"])[-1]
+    dist = (re.search(r"-d(\d+)$", race["id"]) or [None, None])[1]
+    winner = people[wid]
+    seat = [p for p in seed["people"] if p.get("status") == "incumbent" and p["id"] != wid
+            and (p["id"] in race["people"] or (dist and str(p.get("district")) == dist and not p.get("race")
+                                               and bool(re.search(r"school", p.get("office") or "", re.I)) == sb))]
+    if any(_same_person(p["name"], winner["name"]) for p in seat if p["id"] not in race["people"]):
+        return  # already listed in office under another spelling: they won re-election, nothing to change
+    if winner.get("status") != "incumbent":
+        winner["status"] = "incumbent"
+        winner["office"] = "School Board Member" if sb else "County Commissioner"
+        winner["seatedAfter"] = {"race": race["id"], "date": start, "source": src}
+    for p in seat:
+        p["status"] = "former"
+        p.pop("contact", None)
+        p["leftAfter"] = {"race": race["id"], "date": start, "source": src}
 
 
 def pull(county: str, code: str, eid: int, vendor: str = "vr", base: str | None = None, certified: bool = False, recount: int | None = None) -> str:

@@ -127,6 +127,41 @@ class Seating(unittest.TestCase):
             self.assertEqual((p["a"]["status"], p["b"]["status"]), ("incumbent", "challenger"))
 
 
+class EarlyWinners(unittest.TestCase):
+    """Seats settled in August or with one qualified candidate have no Nov 3 results; the winner still takes office."""
+    def seed(self, status="official", nov=False, old="Ed Old"):
+        rows = [{"name": "Ann Lee", "votes": 5}] if nov else []
+        return {"county": {"termStart": {"commission": {"date": "2026-11-17"}},
+                           "ballotResults": {"status": status, "races": [{"group": "county", "candidates": rows}]}},
+                "people": [{"id": "a", "name": "Ann Lee", "status": "open", "race": "bcc-d2"},
+                           {"id": "e", "name": old, "status": "incumbent", "office": "County Commissioner", "district": "2", "contact": {"phone": "1"}}],
+                "races": [{"id": "bcc-d2", "people": ["a"], "onNovBallot": False, "decided": "Ann Lee (unopposed)", "sources": ["soe-vf"]}]}
+
+    def test_winner_takes_office_and_predecessor_leaves(self):
+        from pipeline.sources.results import seat_winners
+        p = {x["id"]: x for x in seat_winners(self.seed(), "2026-11-17")["people"]}
+        self.assertEqual((p["a"]["status"], p["a"]["office"], p["a"]["seatedAfter"]["source"]), ("incumbent", "County Commissioner", "soe-vf"))
+        self.assertEqual(p["e"]["status"], "former")
+        self.assertNotIn("contact", p["e"])
+
+    def test_nothing_before_term_start(self):
+        from pipeline.sources.results import seat_winners
+        p = {x["id"]: x for x in seat_winners(self.seed(), "2026-11-16")["people"]}
+        self.assertEqual((p["a"]["status"], p["e"]["status"]), ("open", "incumbent"))
+
+    def test_waits_if_winner_is_in_unofficial_november_results(self):
+        from pipeline.sources.results import seat_winners
+        p = {x["id"]: x for x in seat_winners(self.seed("unofficial", nov=True), "2026-12-01")["people"]}
+        self.assertEqual((p["a"]["status"], p["e"]["status"]), ("open", "incumbent"))
+        p = {x["id"]: x for x in seat_winners(self.seed("official", nov=True), "2026-12-01")["people"]}
+        self.assertEqual(p["a"]["status"], "incumbent")
+
+    def test_reelected_incumbent_under_another_spelling_is_left_alone(self):
+        from pipeline.sources.results import seat_winners
+        p = {x["id"]: x for x in seat_winners(self.seed(old="Ann B. Lee"), "2026-12-01")["people"]}
+        self.assertEqual((p["a"]["status"], p["e"]["status"]), ("open", "incumbent"))
+
+
 class PartyPrefix(unittest.TestCase):
     def test_split(self):
         from pipeline.sources.results import _split_party

@@ -185,5 +185,14 @@
   "after": "That line no longer appears for former officials.",
   "why": "The page only checked whether someone is in office now.",
   "source": "https://enr.electionsfl.org/ESC/4133/Summary/"
+ },
+ {
+  "date": "2026-12-14",
+  "county": null,
+  "subject": "Officials who won their seats before November",
+  "before": "People who won outright in the Aug 18 primary, or were the only qualified candidate, were still listed as candidates after new terms began on Nov 17, and in some counties the person they replaced was still listed as in office (for example Kathryn Birren and John Mitten, Hernando County Commission District 2; Warren Whitaker and Danny Glidewell, Walton County Commission District 2).",
+  "after": "193 winners in 61 counties are now listed as in office from Nov 17, and 28 officials they replaced are listed as former officials. Each links to the county's own candidate list or primary results.",
+  "why": "We only moved people into office from Nov 3 results, so seats settled earlier were missed.",
+  "source": "https://www.hernandovotes.gov/DocumentCenter/View/798"
  }
 ]
