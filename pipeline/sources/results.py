@@ -309,7 +309,10 @@ def seat_winners(seed: dict, today: str) -> dict:
         start = (ts.get("schoolBoard" if race["id"].startswith("sb") else "commission") or {}).get("date")
         if not start or today < start:
             continue
-        for pid in [*race.get("people", []), *race.get("lostPrimary", [])]:
+        outside = _sitting_in_seat(seed, race, x["leader"])
+        if any(_same_person(p["name"], people[x["leader"]]["name"]) for p in outside if x["leader"] in people):
+            outside = []  # the winner is already listed in office under another spelling
+        for pid in [*race.get("people", []), *race.get("lostPrimary", []), *[p["id"] for p in outside]]:
             p = people.get(pid)
             if not p:
                 continue
@@ -334,6 +337,18 @@ def _same_person(a: str, b: str) -> bool:
     return _last(a) == _last(b) or len(w(a) & w(b)) >= 2
 
 
+def _sitting_in_seat(seed: dict, race: dict, wid: str) -> list:
+    """Officials listed in this seat (same board, same district) who weren't candidates in the race, such as a
+    commissioner who didn't run again. Their term ends when the winner's begins."""
+    sb = race["id"].startswith("sb")
+    dist = (re.search(r"-d(\d+)$", race["id"]) or [None, None])[1]
+    if not dist:
+        return []
+    return [p for p in seed["people"] if p.get("status") == "incumbent" and p["id"] != wid and p["id"] not in race.get("people", [])
+            and p["id"] not in race.get("lostPrimary", []) and not p.get("race") and str(p.get("district")) == dist
+            and bool(re.search(r"school", p.get("office") or "", re.I)) == sb]
+
+
 def seat_early_winner(seed: dict, race: dict, people: dict, ts: dict, today: str) -> None:
     """A seat settled before November (won outright in the Aug 18 primary, or nobody else qualified) has no Nov 3 results,
     so seat_winners() can't see it. On the day terms begin, list the person the county's records show won it as in office,
@@ -353,13 +368,12 @@ def seat_early_winner(seed: dict, race: dict, people: dict, ts: dict, today: str
     if on_nov and br.get("status") != "official":
         return
     src = race.get("decidedSource") or (race.get("sources") or ["soe-vf"])[-1]
-    dist = (re.search(r"-d(\d+)$", race["id"]) or [None, None])[1]
     winner = people[wid]
-    seat = [p for p in seed["people"] if p.get("status") == "incumbent" and p["id"] != wid
-            and (p["id"] in race["people"] or (dist and str(p.get("district")) == dist and not p.get("race")
-                                               and bool(re.search(r"school", p.get("office") or "", re.I)) == sb))]
-    if any(_same_person(p["name"], winner["name"]) for p in seat if p["id"] not in race["people"]):
+    seat = [p for p in seed["people"] if p.get("status") == "incumbent" and p["id"] != wid and p["id"] in race["people"]]
+    outside = _sitting_in_seat(seed, race, wid)
+    if any(_same_person(p["name"], winner["name"]) for p in outside):
         return  # already listed in office under another spelling: they won re-election, nothing to change
+    seat += outside
     if winner.get("status") != "incumbent":
         winner["status"] = "incumbent"
         winner["office"] = "School Board Member" if sb else "County Commissioner"

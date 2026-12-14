@@ -162,6 +162,18 @@ class EarlyWinners(unittest.TestCase):
         self.assertEqual((p["a"]["status"], p["e"]["status"]), ("open", "incumbent"))
 
 
+class SeatHolderWhoDidNotRun(unittest.TestCase):
+    def test_leaves_when_the_november_winner_is_seated(self):
+        from pipeline.sources.results import seat_winners
+        seed = {"county": {"termStart": {"commission": {"date": "2026-11-17"}}},
+                "people": [{"id": "b", "name": "Bo Diaz", "status": "open", "race": "bcc-d4"},
+                           {"id": "z", "name": "Zed Old", "status": "incumbent", "office": "County Commissioner", "district": "4"},
+                           {"id": "y", "name": "Yo Other", "status": "incumbent", "office": "County Commissioner", "district": "3"}],
+                "races": [{"id": "bcc-d4", "people": ["b"], "results": {"status": "official", "counted": True, "leader": "b", "source": "x"}}]}
+        p = {x["id"]: x for x in seat_winners(seed, "2026-11-17")["people"]}
+        self.assertEqual((p["b"]["status"], p["z"]["status"], p["y"]["status"]), ("incumbent", "former", "incumbent"))
+
+
 class PartyPrefix(unittest.TestCase):
     def test_split(self):
         from pipeline.sources.results import _split_party

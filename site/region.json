@@ -17825,7 +17825,7 @@
      "office": "County Commissioner",
      "district": "5",
      "seatType": "At-large",
-     "status": "incumbent",
+     "status": "former",
      "finance": {
       "voterfocusId": "2611",
       "status": "Active- Defeated"
@@ -18061,13 +18061,10 @@
       "through": "2026-08-17",
       "source": "soe-itemized"
      },
-     "contact": {
-      "office": "Hillsborough County Commission, District 5 (Countywide)",
-      "officeUrl": "https://hcfl.gov/commissioners/donna-cameron-cepeda",
-      "phone": "(813) 272-5725",
-      "email": "",
-      "address": "601 E. Kennedy Blvd., Tampa, FL 33602",
-      "source": "https://hcfl.gov/commissioners/donna-cameron-cepeda"
+     "leftAfter": {
+      "race": "bcc-d5",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
      },
      "facts": {
       "party": {
@@ -18207,8 +18204,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [
       {
@@ -38044,7 +38040,7 @@
      "office": "County Commissioner",
      "district": "4",
      "seatType": "At-large",
-     "status": "incumbent",
+     "status": "former",
      "note": "Not seeking re-election in 2026 (tbb-qualify).",
      "dig": {
       "electionHistory": [
@@ -38359,13 +38355,10 @@
       "through": "2022-08-29",
       "source": "soe-itemized-2022"
      },
-     "contact": {
-      "office": "Hernando County Commission, District 4",
-      "officeUrl": "https://www.hernandocounty.us/county-government/board-of-county-commissioners/districts/#district-4",
-      "phone": "(352) 247-1292",
-      "email": "JerryC@HernandoCounty.us",
-      "address": "",
-      "source": "https://www.hernandocounty.us/county-government/board-of-county-commissioners/districts/"
+     "leftAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
      },
      "facts": {
       "party": {
@@ -38496,8 +38489,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [
       {
@@ -57789,7 +57781,7 @@
      "id": "thompson",
      "name": "Kenny Thompson",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "2",
      "fromElections": true,
      "funding": {
@@ -57819,6 +57811,11 @@
       "prior": 0,
       "through": "2022-08-18",
       "source": "soe-itemized-2022"
+     },
+     "leftAfter": {
+      "race": "bcc-d2",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
      },
      "facts": {
       "party": {
@@ -57924,8 +57921,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -59434,7 +59430,7 @@
     "single": 19,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 15
+    "unknown": 14
    }
   },
   "brevard": {
@@ -61020,9 +61016,14 @@
      "id": "delaney",
      "name": "Katie Alexandra Delaney",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "1",
      "fromElections": true,
+     "leftAfter": {
+      "race": "bcc-d1",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -61127,8 +61128,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -66535,7 +66535,7 @@
     "single": 33,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 21
+    "unknown": 20
    }
   },
   "broward": {
@@ -91818,7 +91818,7 @@
      "id": "compere",
      "name": "Alexandra Compere",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "2",
      "fromElections": true,
      "funding": {
@@ -92042,6 +92042,11 @@
       "through": "2022-12-29",
       "source": "soe-itemized-2022"
      },
+     "leftAfter": {
+      "race": "bcc-d2",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -92146,8 +92151,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -94663,7 +94667,7 @@
     "single": 22,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 19
+    "unknown": 18
    }
   },
   "collier": {
@@ -99863,9 +99867,14 @@
      "id": "phillips",
      "name": "Everett Phillips",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "4",
      "fromElections": true,
+     "leftAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": null,
@@ -99967,8 +99976,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -101417,7 +101425,7 @@
     "single": 12,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 26
+    "unknown": 25
    }
   },
   "desoto": {
@@ -146371,7 +146379,7 @@
      "id": "flescher",
      "name": "Joseph E. Flescher",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "2",
      "fromElections": true,
      "funding": {
@@ -146704,6 +146712,11 @@
       "through": "2022-08-16",
       "source": "soe-itemized-2022"
      },
+     "leftAfter": {
+      "race": "bcc-d2",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -146808,8 +146821,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -149091,7 +149103,7 @@
     "single": 20,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 20
+    "unknown": 19
    }
   },
   "jackson": {
@@ -171240,7 +171252,7 @@
      "id": "caban",
      "name": "Christian Caban",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "2",
      "fromElections": true,
      "funding": {
@@ -171428,6 +171440,11 @@
       "through": "2024-07-25",
       "source": "soe-itemized-2024"
      },
+     "leftAfter": {
+      "race": "bcc-d2",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": null,
@@ -171529,8 +171546,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -175563,7 +175579,7 @@
     "single": 16,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 36
+    "unknown": 35
    }
   },
   "levy": {
@@ -176798,7 +176814,7 @@
      "id": "meeks",
      "name": "Rock Meeks",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "2",
      "fromElections": true,
      "funding": {
@@ -176832,6 +176848,11 @@
       "prior": 0,
       "through": "2022-02-16",
       "source": "soe-itemized-2022"
+     },
+     "leftAfter": {
+      "race": "bcc-d2",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
      },
      "facts": {
       "party": {
@@ -176937,8 +176958,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -178943,7 +178963,7 @@
     "single": 25,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 19
+    "unknown": 18
    }
   },
   "liberty": {
@@ -186241,7 +186261,7 @@
      "id": "felts",
      "name": "Carol Ann Felts",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "1",
      "fromElections": true,
      "funding": {
@@ -186373,6 +186393,11 @@
       "through": "2024-11-01",
       "source": "soe-itemized-2024"
      },
+     "leftAfter": {
+      "race": "bcc-d1",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -186477,8 +186502,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -188294,7 +188318,7 @@
      "id": "bearden",
      "name": "Jason Bearden",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "6",
      "fromElections": true,
      "funding": {
@@ -188604,6 +188628,11 @@
       "through": "2022-11-03",
       "source": "soe-itemized-2022"
      },
+     "leftAfter": {
+      "race": "bcc-d6",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -188708,8 +188737,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -192103,7 +192131,7 @@
     "single": 35,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 26
+    "unknown": 24
    }
   },
   "marion": {
@@ -194852,7 +194880,7 @@
      "id": "zalak",
      "name": "Carl Zalak III",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "4",
      "fromElections": true,
      "funding": {
@@ -195234,6 +195262,11 @@
       "through": "2022-10-28",
       "source": "soe-itemized-2022"
      },
+     "leftAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -195338,8 +195371,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -199417,7 +199449,7 @@
     "single": 66,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 20
+    "unknown": 19
    }
   },
   "martin": {
@@ -212781,7 +212813,7 @@
      "id": "higgins",
      "name": "Eileen Higgins",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "5",
      "fromElections": true,
      "funding": {
@@ -213235,6 +213267,11 @@
       "through": "2024-06-07",
       "source": "soe-itemized-2024"
      },
+     "leftAfter": {
+      "race": "bcc-d5",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "NOP",
@@ -213339,8 +213376,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -225404,7 +225440,7 @@
     "single": 54,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 39
+    "unknown": 38
    }
   },
   "monroe": {
@@ -242538,7 +242574,7 @@
      "id": "moore",
      "name": "Christine Moore",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "2",
      "fromElections": true,
      "funding": {
@@ -242980,6 +243016,11 @@
       "through": "2022-08-17",
       "source": "soe-itemized-2022"
      },
+     "leftAfter": {
+      "race": "bcc-d2",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": null,
@@ -243081,8 +243122,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -243102,7 +243142,7 @@
      "id": "cordero",
      "name": "Maribel Gomez Cordero",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "4",
      "fromElections": true,
      "funding": {
@@ -243375,6 +243415,11 @@
       "through": "2022-11-03",
       "source": "soe-itemized-2022"
      },
+     "leftAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": null,
@@ -243476,8 +243521,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -250704,7 +250748,7 @@
     "single": 25,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 49
+    "unknown": 47
    }
   },
   "osceola": {
@@ -260714,9 +260758,14 @@
      "id": "baxter",
      "name": "Sara Baxter",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "6",
      "fromElections": true,
+     "leftAfter": {
+      "race": "bcc-d6",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -260821,8 +260870,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -265688,7 +265736,7 @@
     "single": 27,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 28
+    "unknown": 27
    }
   },
   "polk": {
@@ -268249,7 +268297,7 @@
      "id": "santiago",
      "name": "Martha Santiago",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "4",
      "fromElections": true,
      "funding": {
@@ -268631,6 +268679,11 @@
       "through": "2022-11-02",
       "source": "soe-itemized-2022"
      },
+     "leftAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -268735,8 +268788,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -272436,7 +272488,7 @@
     "single": 54,
     "unverified": 0,
     "conflict": 0,
-    "unknown": 21
+    "unknown": 20
    }
   },
   "putnam": {
@@ -536436,10 +536488,10 @@
   {
    "date": "2026-12-14",
    "county": null,
-   "subject": "Officials who won their seats before November",
-   "before": "People who won outright in the Aug 18 primary, or were the only qualified candidate, were still listed as candidates after new terms began on Nov 17, and in some counties the person they replaced was still listed as in office (for example Kathryn Birren and John Mitten, Hernando County Commission District 2; Warren Whitaker and Danny Glidewell, Walton County Commission District 2).",
-   "after": "193 winners in 61 counties are now listed as in office from Nov 17, and 28 officials they replaced are listed as former officials. Each links to the county's own candidate list or primary results.",
-   "why": "We only moved people into office from Nov 3 results, so seats settled earlier were missed.",
+   "subject": "Who holds each seat after the 2026 election",
+   "before": "People who won outright in the Aug 18 primary, or were the only qualified candidate, were still listed as candidates after new terms began on Nov 17, and some officials whose seats changed hands were still listed as in office, including ones who didn't run again or lost in August (for example John Mitten, Hernando County Commission District 2, and Donna Cameron Cepeda, Hillsborough County Commission District 5). The \"Who's in office\" pages also listed former commissioners alongside current ones.",
+   "after": "193 winners in 62 counties are now listed as in office from Nov 17, and 45 officials they replaced are listed as former officials, in their own section. Each change links to the county's own results or candidate list.",
+   "why": "We only moved people into office from Nov 3 results, and only retired officials who were on that ballot.",
    "source": "https://www.hernandovotes.gov/DocumentCenter/View/798"
   }
  ],

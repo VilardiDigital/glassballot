@@ -94,7 +94,7 @@ Around elections it is a ballot guide, then a results guide.
       winner of a seat settled before November (race "decided", from the county's candidate list or
       data/decided_2026.json) on the term start date and moves the person they replace to former. It waits if the winner
       also appears in the county's still-unofficial Nov 3 results, and leaves a re-elected incumbent listed under another
-      spelling alone. 193 winners seated and 28 predecessors retired in 61 counties; Hernando's reviewed seed got
+      spelling alone. The November path now also retires a seat holder who wasn't on the ballot (Cepeda, Campbell), and the officials page lists only people in office, with a "Left office" section. 193 winners seated and 45 predecessors retired in 62 counties; Hernando's reviewed seed got
       `decided` for BCC D2, SB D1, SB D3. Logged on /corrections. Left over: Hardee (all five seats), Lafayette (all
       five) and Gadsden BCC D2 / SB D4 have no winner recorded at all; check their primary results and add them to
       data/decided_2026.json. St. Johns school board names carry "(N/P)" from the county list.
@@ -159,5 +159,5 @@ Each weekly check-in adds one short dated line here: what it checked, what it fi
 - 2026-12-14: Nightly runs succeeded every day Dec 7 to 13 (GitHub starts them hours late). New: every Legistar pull
   has been 403 (Akamai bot block) since Dec 7, so commission votes are stuck at Dec 6; needs the owner. "districts
   pull failed" (state TLS) continues. Live site loads; Hernando results updated Dec 13. Fixed seats won before
-  November: 193 winners now in office, 28 predecessors former. Osceola re-read: unchanged since Nov 17, still not
+  November (and officials who left without running): 193 winners now in office, 45 predecessors former; officials pages no longer list former commissioners as current. Osceola re-read: unchanged since Nov 17, still not
   official; Highlands has no 2026 notice. Nov pushes: 161; repo public.

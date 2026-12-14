@@ -1069,12 +1069,16 @@ function agreement(bcc) {
 }
 
 views.officials = () => {
-  const bcc = C.people.filter(p => p.office === "County Commissioner").sort((a,b) => String(a.district).localeCompare(String(b.district), undefined, {numeric:true}));
+  const byDistrict = (a,b) => String(a.district).localeCompare(String(b.district), undefined, {numeric:true});
+  // Only people in office now; anyone who has left is listed further down with the date they left.
+  const bcc = C.people.filter(p => p.office === "County Commissioner" && p.status !== "former").sort(byDistrict);
+  const left = C.people.filter(p => p.status === "former" && p.leftAfter).sort(byDistrict);
   const others = C.people.filter(p => p.office !== "County Commissioner" && p.status !== "former");
   const row = p => `<a href="${href("p/" + p.id)}">${face(p)}<span class="body">
       <span class="title" style="font-family:var(--head);font-size:17px">${esc(p.name)}</span>
       <span class="small muted">${p.district ? `District ${esc(p.district)}` : ""}${partyOf(p) ? " · " + esc(partyOf(p)) : ""}</span>
-      ${p.race ? `<span class="pill blue" style="align-self:flex-start;margin-top:4px">${after() ? "Ran Nov 3, 2026" : "On your Nov 3 ballot"}</span>` : ""}
+      ${p.leftAfter ? `<span class="pill" style="align-self:flex-start;margin-top:4px">Left office ${esc(fmtDate(p.leftAfter.date))}</span>`
+        : p.race ? `<span class="pill blue" style="align-self:flex-start;margin-top:4px">${!after() ? "On your Nov 3 ballot" : p.seatedAfter ? "Took office " + esc(fmtDate(p.seatedAfter.date)) : "Ran Nov 3, 2026"}</span>` : ""}
     </span>${chev}</a>`;
   return `<div class="stack-lg view">
     ${band(esc(C.county.name), "Your county commissioners", `These ${bcc.length} people run ${esc(cname(CK))} County government right now. Tap a name to see how they've voted and who funds their campaigns.`, "10-local-government-boardroom")}
@@ -1084,7 +1088,8 @@ views.officials = () => {
     ${(() => { if (!after()) return others.length ? `<section class="stack"><h2 class="h2">Other candidates on your ballot</h2><div class="list">${others.map(row).join("")}</div></section>` : "";
       const sb = others.filter(p => p.status === "incumbent"), ran = others.filter(p => p.status !== "incumbent");
       return `${sb.length ? `<section class="stack"><h2 class="h2">Your school board</h2><div class="list">${sb.map(row).join("")}</div></section>` : ""}
-        ${ran.length ? `<section class="stack"><h2 class="h2">Also ran in 2026</h2><p class="small muted">Candidates who don't hold a seat now. Kept here as part of the public record.</p><div class="list">${ran.map(row).join("")}</div></section>` : ""}`; })()}
+        ${ran.length ? `<section class="stack"><h2 class="h2">Also ran in 2026</h2><p class="small muted">Candidates who don't hold a seat now. Kept here as part of the public record.</p><div class="list">${ran.map(row).join("")}</div></section>` : ""}
+        ${left.length ? `<section class="stack"><h2 class="h2">Left office after the 2026 election</h2><p class="small muted">Their voting records stay on their pages.</p><div class="list">${left.map(row).join("")}</div></section>` : ""}`; })()}
   </div>`;
 };
 
