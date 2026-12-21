@@ -827,7 +827,7 @@ function plainResult(r, where, scope) {
   const head = called ? `Projected winner: ${esc(r.winner)}` : !r.total ? "Waiting for the first results" : cs.length === 1 ? `${esc(top.name)} (only candidate on the ballot)` : yesno ? `${esc(top.name)} leads${scope ? " in " + esc(scope) : ""}${done ? " with every precinct reported" : ""}` : `Most votes${scope ? " in " + esc(scope) : ""}${done ? " with every precinct reported" : " so far"}: ${esc(top.name)}${cs.length > 2 && !scope ? " · some races elect more than one person" : ""}`;
   return `<details class="panel stack-sm small"><summary class="between" style="gap:8px;cursor:pointer"><span><b>${esc(r.office)}</b><br><span class="tiny muted">${head}</span></span><span class="tiny muted">${r.precincts ? `${r.reported}/${r.precincts} precincts` : ""}</span></summary>
     <ul class="plain rlist" style="margin-top:8px">${cs.map(c => `<li><span class="rn">${esc(c.name)}${c.party && c.party !== "NON" ? ` <span class="tiny muted">(${esc(c.party)})</span>` : ""}</span><span class="rb"><span style="width:${Math.max(1, c.pct || 0)}%"></span></span><b class="num">${(c.pct || 0).toFixed(1)}%</b><span class="num muted small">${(c.votes || 0).toLocaleString()}</span></li>`).join("")}</ul>
-    ${where ? `<p class="tiny muted">${where}</p>` : ""}
+    ${blankNote(r)}${where ? `<p class="tiny muted">${where}</p>` : ""}
     ${called ? `<p class="tiny muted">Projected by ${r.call.url ? `<a href="${esc(r.call.url)}" target="_blank" rel="noopener">${esc(r.call.by)}</a>` : esc(r.call.by)}.</p>` : `<p class="tiny muted">Unofficial. We don't call races.</p>`}
   </details>`;
 }
@@ -896,6 +896,12 @@ function recountNote(x, r) {
   if (r && r.recount && r.recount.text) return `<p class="notice small" style="margin:4px 0"><span><b>Within recount range.</b> The gap is ${(c[0].votes - c[1].votes).toLocaleString()} vote${c[0].votes - c[1].votes === 1 ? "" : "s"} (${m.toFixed(2)}%). ${esc(r.recount.text)} ${srcLinks(r.recount.sources)}</span></p>`;
   return `<p class="notice small" style="margin:4px 0"><span><b>Close enough for a recount.</b> The gap is ${(c[0].votes - c[1].votes).toLocaleString()} vote${c[0].votes - c[1].votes === 1 ? "" : "s"} (${m.toFixed(2)}%). Florida law calls for a machine recount when the margin is 0.5% or less${m <= 0.25 ? ", and a hand review of over- and undervotes at 0.25% or less" : ""}, unless the trailing candidate declines in writing. We'll show any new count as soon as the county posts it.</span></p>`;
 }
+// Over- and undervotes some counties list with a race (Calhoun). Shown apart: they aren't votes for anyone.
+function blankNote(x) {
+  const b = x && x.blank; if (!b || !(b.under || b.over)) return "";
+  const part = (n, one, many, what) => `${(n || 0).toLocaleString()} ${n === 1 ? one : many} (${what})`;
+  return `<p class="tiny muted">The county also counts ${part(b.under, "undervote", "undervotes", "ballots that skipped this race")} and ${part(b.over, "overvote", "overvotes", "ballots marked for too many choices")}. These aren't votes for anyone, so they're listed here instead of with the candidates. Percentages are the county's own.</p>`;
+}
 const NOT_IN_RESULTS = "This seat isn't in the county's Nov 3 results, so it was most likely settled in the August primary or had only one qualified candidate. We're checking and will update this page.";
 function resultsBlock(r, big) {
   const x = r.results; if (!x || !x.total) return "";
@@ -905,7 +911,7 @@ function resultsBlock(r, big) {
   const head = x.counted ? (x.status === "official" ? `<b>Winner: ${esc((P[top.person] || top).name)}</b>` : `<b>${esc((P[top.person] || top).name)} leads with all precincts counted</b>`) : `<b>${esc((P[top.person] || top).name)} leads</b>`;
   return `<div class="results${big ? " big" : ""}"><div class="between" style="gap:8px;flex-wrap:wrap">${head}<span class="tiny muted">${st}${prog ? " · " + prog : ""}</span></div>
     ${recountNote(x, r)}<ul class="plain rlist">${x.candidates.map(c => `<li><span class="rn">${big && c.person && P[c.person] ? `<a href="${href("p/" + c.person)}">${esc(P[c.person].name)}</a>` : esc(c.person && P[c.person] ? P[c.person].name : c.name)}</span><span class="rb"><span style="width:${Math.max(1, c.pct)}%"></span></span><b class="num">${c.pct.toFixed(1)}%</b><span class="num muted small">${c.votes.toLocaleString()}</span></li>`).join("")}</ul>
-    <p class="tiny muted">${x.counted && x.status !== "official" ? "Every precinct is in, but counties keep counting mail and provisional ballots for several days, and results become official after the canvassing board certifies them. " : !x.counted ? "Still counting. We don't call races; the county does. " : ""}From the ${esc(C.county.name)} Supervisor of Elections.${big ? " " + srcLinks([x.source]) : ""}</p></div>`;
+    ${blankNote(x)}<p class="tiny muted">${x.counted && x.status !== "official" ? "Every precinct is in, but counties keep counting mail and provisional ballots for several days, and results become official after the canvassing board certifies them. " : !x.counted ? "Still counting. We don't call races; the county does. " : ""}From the ${esc(C.county.name)} Supervisor of Elections.${big ? " " + srcLinks([x.source]) : ""}</p></div>`;
 }
 
 function raceCard(r) {

@@ -251,6 +251,21 @@ def group_of(office: str) -> str:
     return "other"
 
 
+def split_blank(cands: list) -> tuple[list, dict]:
+    """Some counties (Calhoun) list over- and undervotes as rows of the race ("UnderVotes", party "STATS").
+    They aren't votes for anyone, so keep them out of the candidate list and the total, but keep the county's
+    own numbers, including its percentages, exactly as posted."""
+    real, blank = [], {}
+    for c in cands:
+        m = re.fullmatch(r"(under|over)\s*votes?", (c.get("name") or "").strip(), re.I)
+        if m or (c.get("party") or "").upper() == "STATS":
+            kind = m.group(1).lower() if m else re.sub(r"\W", "", c["name"]).lower()
+            blank[kind] = blank.get(kind, 0) + int(c.get("votes") or 0)
+        else:
+            real.append(c)
+    return real, blank
+
+
 def merge(seed: dict, county: str) -> dict:
     """Attach results to the county's races when we have them."""
     f = ROOT / "data" / "results" / f"{county}.json"
@@ -259,6 +274,10 @@ def merge(seed: dict, county: str) -> dict:
     d = json.loads(f.read_text())
     seed["sources"].setdefault("enr-2026g", {"title": "2026 General Election results", "url": d["url"],
                                             "publisher": f"{seed['county']['name']} Supervisor of Elections", "tier": 1, "accessed": d["pulledAt"][:10]})
+    for r in d["races"] + d.get("all", []):
+        r["candidates"], blank = split_blank(r["candidates"])
+        if blank:
+            r["blank"] = blank
     by = {}
     for r in d["races"]:
         k = _key(r["office"])
@@ -266,7 +285,8 @@ def merge(seed: dict, county: str) -> dict:
             by.setdefault(k, r)
     seed["county"]["ballotResults"] = {"status": d["status"], "updated": d.get("updated") or d["pulledAt"], "url": d["url"],
         "races": [{"office": r["office"], "group": r.get("group") or group_of(r["office"]), "reported": r["reported"], "precincts": r["precincts"],
-                   "total": sum(c["votes"] for c in r["candidates"]), "candidates": sorted(r["candidates"], key=lambda c: -c["votes"])}
+                   "total": sum(c["votes"] for c in r["candidates"]), "candidates": sorted(r["candidates"], key=lambda c: -c["votes"]),
+                   **({"blank": r["blank"]} if r.get("blank") else {})}
                   for r in d.get("all", []) if r["candidates"]]}
     nf = ROOT / "data" / "nov_candidates_2026.json"
     listed = json.loads(nf.read_text())["counties"].get(county, {}) if nf.exists() else {}
@@ -292,7 +312,8 @@ def merge(seed: dict, county: str) -> dict:
         lead = max(rows, key=lambda c: c["votes"]) if total else None
         race["results"] = {"status": d["status"], "reported": r["reported"], "precincts": r["precincts"], "total": total,
                            "candidates": sorted(rows, key=lambda c: -c["votes"]), "counted": bool(done),
-                           "leader": lead["person"] if lead else None, "updated": d.get("updated") or d["pulledAt"], "source": "enr-2026g"}
+                           "leader": lead["person"] if lead else None, "updated": d.get("updated") or d["pulledAt"], "source": "enr-2026g",
+                           **({"blank": r["blank"]} if r.get("blank") else {})}
     return seed
 
 

@@ -194,5 +194,14 @@
   "after": "193 winners in 62 counties are now listed as in office from Nov 17, and 45 officials they replaced are listed as former officials, in their own section. Each change links to the county's own results or candidate list.",
   "why": "We only moved people into office from Nov 3 results, and only retired officials who were on that ballot.",
   "source": "https://www.hernandovotes.gov/DocumentCenter/View/798"
+ },
+ {
+  "date": "2026-12-21",
+  "county": "calhoun",
+  "subject": "Calhoun County results: over- and undervotes",
+  "before": "Calhoun County's results listed \"OverVotes\" and \"UnderVotes\" as if they were candidates, for example in County Commission District 4.",
+  "after": "They are now shown in a note under each race (\"ballots that skipped this race\" and \"ballots marked for too many choices\") instead of with the candidates. The county's own vote counts and percentages are unchanged.",
+  "why": "The county's results page lists them as rows of each race.",
+  "source": "https://enr.electionsfl.org/CAL/4054/Summary/"
  }
 ]

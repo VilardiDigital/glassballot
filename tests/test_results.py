@@ -245,3 +245,22 @@ class OtherVendors(unittest.TestCase):
         from pipeline.sources.results import apply_recount
         a, b, b2 = ({"office": f"County Commissioner District {d}", "candidates": [{"name": "X", "votes": v}]} for d, v in ((2, 5), (4, 7), (4, 6)))
         self.assertEqual(apply_recount({"status": "official", "races": [a, b]}, {"races": [b2]})["races"], [a, b2])
+
+
+class BlankRows(unittest.TestCase):
+    def test_split_blank_keeps_county_numbers(self):
+        from pipeline.sources.results import split_blank
+        rows = [{"name": "Jim Fields", "party": "REP", "pct": 39.47, "votes": 150},
+                {"name": "Scott Monlyn", "party": "DEM", "pct": 60.0, "votes": 228},
+                {"name": "OverVotes", "party": "STATS", "pct": 0.0, "votes": 0},
+                {"name": "UnderVotes", "party": "STATS", "pct": 0.53, "votes": 2}]
+        real, blank = split_blank(rows)
+        self.assertEqual([c["name"] for c in real], ["Jim Fields", "Scott Monlyn"])
+        self.assertEqual(real[1]["pct"], 60.0)
+        self.assertEqual(blank, {"over": 0, "under": 2})
+
+    def test_split_blank_leaves_write_ins(self):
+        from pipeline.sources.results import split_blank
+        real, blank = split_blank([{"name": "Write-in", "party": None, "pct": 11.8, "votes": 7782}])
+        self.assertEqual(len(real), 1)
+        self.assertEqual(blank, {})
