@@ -61,6 +61,11 @@ Around elections it is a ballot guide, then a results guide.
       Baker's home page says "OFFICIAL RESULTS" but the results page it links says "UNOFFICIAL", so it stays unofficial.
       Gulf, Suwannee and Lafayette have a "View Official Results" button, which could be standard wording; look for a
       certificate or audit report before counting it.
+      Done Dec 21: Charlotte and Gilchrist (home pages now link the results as "OFFICIAL RESULTS"; both said
+      "UNOFFICIAL" on Dec 7). Logged on /corrections. 17 left: baker, bay, franklin, gadsden, gulf, hardee, hendry,
+      highlands, holmes, lafayette, liberty, osceola, sarasota, suwannee, union, walton, washington. Walton's results,
+      notices and canvassing board pages and Hendry's home page had nothing on Dec 21. Hardee's results page was last
+      updated Dec 4 (most others Nov 13 to 16); worth a look.
       Leads: WGCU (Nov 17) reports Charlotte, Sarasota, DeSoto, Okeechobee, Glades, Highlands and Hendry also
       certified, but news isn't enough; find each SOE's own notice. sarasotavotes.gov's News Flash had nothing.
 - [x] **Pinellas School Board D3 recount.** No recount: Dawn Peters told the elections office she would not contest
@@ -98,8 +103,9 @@ Around elections it is a ballot guide, then a results guide.
       `decided` for BCC D2, SB D1, SB D3. Logged on /corrections. Left over: Hardee (all five seats), Lafayette (all
       five) and Gadsden BCC D2 / SB D4 have no winner recorded at all; check their primary results and add them to
       data/decided_2026.json. St. Johns school board names carry "(N/P)" from the county list.
-- [ ] **Calhoun counts blank ballots.** Its results page lists "UnderVotes" and "OverVotes" as rows, so they show like
-      candidates. Label or separate them without changing the county's numbers.
+- [x] **Calhoun counts blank ballots.** Done Dec 21: split_blank() in pipeline/sources/results.py takes over- and
+      undervote rows (party "STATS") out of the candidate list and total when results are merged; race pages show them in
+      a note under the race. The county's counts and percentages are unchanged. Only Calhoun does this today.
 - [ ] **Write-in candidates on race pages.** Hernando County Commission D4 lists Donald Bigelow as a candidate, but
       the county reports his votes only as "Write-in" (11.8%), so his row shows no votes. Show write-in candidates'
       votes under their own name when the county lists them as write-ins, or label the row "Write-in (Donald Bigelow)"
@@ -161,3 +167,7 @@ Each weekly check-in adds one short dated line here: what it checked, what it fi
   pull failed" (state TLS) continues. Live site loads; Hernando results updated Dec 13. Fixed seats won before
   November (and officials who left without running): 193 winners now in office, 45 predecessors former; officials pages no longer list former commissioners as current. Osceola re-read: unchanged since Nov 17, still not
   official; Highlands has no 2026 notice. Nov pushes: 161; repo public.
+- 2026-12-21: Nightly runs succeeded every day Dec 14 to 20 (Dec 21 not yet run at check time). Same expected failures:
+  Legistar 403 for all 10 counties (votes still frozen at Dec 6; needs the owner) and "districts pull failed" (state
+  TLS). Live site loads; Pinellas, Hillsborough, Pasco, Hernando updated Dec 20. Calhoun over/undervotes now shown apart
+  from candidates. Charlotte and Gilchrist now official (17 left). Dec pushes so far: about 25; repo public.

@@ -82354,7 +82354,7 @@
      "2022": 25
     },
     "ballotResults": {
-     "status": "unofficial",
+     "status": "official",
      "updated": "2026-12-20T15:15:23Z",
      "url": "https://enr.electionsfl.org/CHA/4062/Summary/",
      "races": [
@@ -84354,7 +84354,7 @@
      "id": "deutsch",
      "name": "Stephen R Deutsch",
      "office": "County Commissioner",
-     "status": "incumbent",
+     "status": "former",
      "district": "4",
      "fromElections": true,
      "finance": {
@@ -84573,6 +84573,11 @@
       "through": "2026-08-19",
       "source": "soe-itemized"
      },
+     "leftAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -84681,8 +84686,7 @@
       }
      },
      "required": [
-      "party",
-      "inOfficeSince"
+      "party"
      ],
      "links": [],
      "votes": [],
@@ -85009,8 +85013,8 @@
     {
      "id": "amontree",
      "name": "Kim Amontree",
-     "office": "Candidate, County Commission",
-     "status": "open",
+     "office": "County Commissioner",
+     "status": "incumbent",
      "district": "4",
      "race": "bcc-d4",
      "finance": {
@@ -85442,6 +85446,11 @@
       "through": "2026-10-25",
       "source": "soe-itemized"
      },
+     "seatedAfter": {
+      "race": "bcc-d4",
+      "date": "2026-11-17",
+      "source": "enr-2026g"
+     },
      "facts": {
       "party": {
        "value": "Republican",
@@ -85548,6 +85557,7 @@
      },
      "required": [
       "party",
+      "inOfficeSince",
       "raised",
       "promises"
      ],
@@ -86222,7 +86232,7 @@
       "deutsch"
      ],
      "results": {
-      "status": "unofficial",
+      "status": "official",
       "reported": 40,
       "precincts": 40,
       "total": 96683,
@@ -123614,7 +123624,7 @@
      "2022": 20
     },
     "ballotResults": {
-     "status": "unofficial",
+     "status": "official",
      "updated": "2026-12-20T15:15:27Z",
      "url": "https://enr.electionsfl.org/GIL/4055/Summary/",
      "races": [
@@ -531484,6 +531494,15 @@
    "after": "They are now shown in a note under each race (\"ballots that skipped this race\" and \"ballots marked for too many choices\") instead of with the candidates. The county's own vote counts and percentages are unchanged.",
    "why": "The county's results page lists them as rows of each race.",
    "source": "https://enr.electionsfl.org/CAL/4054/Summary/"
+  },
+  {
+   "date": "2026-12-21",
+   "county": null,
+   "subject": "Results status in Charlotte and Gilchrist counties",
+   "before": "Labeled \"unofficial\".",
+   "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
+   "why": "Both counties' elections offices now label their 2026 General Election results \"OFFICIAL RESULTS\" on their home pages (on Dec 7 both still said \"UNOFFICIAL RESULTS\").",
+   "source": "https://www.soecharlottecountyfl.gov/"
   }
  ],
  "zips": {

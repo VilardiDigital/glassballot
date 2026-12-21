@@ -113,7 +113,9 @@
    ]
   ],
   "primary": 4016,
-  "general": 4062
+  "general": 4062,
+  "certified": true,
+  "certifiedNote": "Charlotte County Supervisor of Elections' home page (soecharlottecountyfl.gov) links this results page as '2026 General Election (11/3/2026) OFFICIAL RESULTS' (it said 'UNOFFICIAL RESULTS' on Dec 7). The results page itself says neither and was last updated 11/13/2026. Checked 2026-12-21."
  },
  "citrus": {
   "code": "CIT",
@@ -295,7 +297,9 @@
     "11/3/2026"
    ]
   ],
-  "general": 4055
+  "general": 4055,
+  "certified": true,
+  "certifiedNote": "Gilchrist County Supervisor of Elections' home page (votegilchrist.com) links this results page as '2026 General Election (11/3/2026) OFFICIAL RESULTS' (it said 'UNOFFICIAL RESULTS' on Dec 7). The results page itself says neither. Checked 2026-12-21."
  },
  "glades": {
   "code": "GLA",

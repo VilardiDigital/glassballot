@@ -203,5 +203,14 @@
   "after": "They are now shown in a note under each race (\"ballots that skipped this race\" and \"ballots marked for too many choices\") instead of with the candidates. The county's own vote counts and percentages are unchanged.",
   "why": "The county's results page lists them as rows of each race.",
   "source": "https://enr.electionsfl.org/CAL/4054/Summary/"
+ },
+ {
+  "date": "2026-12-21",
+  "county": null,
+  "subject": "Results status in Charlotte and Gilchrist counties",
+  "before": "Labeled \"unofficial\".",
+  "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
+  "why": "Both counties' elections offices now label their 2026 General Election results \"OFFICIAL RESULTS\" on their home pages (on Dec 7 both still said \"UNOFFICIAL RESULTS\").",
+  "source": "https://www.soecharlottecountyfl.gov/"
  }
 ]
