@@ -17,14 +17,21 @@
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=lafayette&el=8",
    "publisher": "Lafayette County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-27"
+   "accessed": "2026-12-28"
+  },
+  "enr-2026p": {
+   "title": "Lafayette County Supervisor of Elections: 2026 primary election results",
+   "url": "https://enr.electionsfl.org/LAF/4033/Summary/",
+   "publisher": "Lafayette County Supervisor of Elections",
+   "tier": 1,
+   "accessed": "2026-12-28"
   },
   "soe-cf-lafayette": {
    "title": "Lafayette Supervisor of Elections campaign finance reports, 2026 cycle",
    "url": "https://www.voterfocus.com/CampaignFinance/candidate_pr.php?c=lafayette&el=8",
    "publisher": "Lafayette County Supervisor of Elections",
    "tier": 1,
-   "accessed": "2026-12-27"
+   "accessed": "2026-12-28"
   }
  },
  "people": [
@@ -44,7 +51,7 @@
     ],
     "raised": [
      {
-      "value": "$100 in contributions (as of Dec 27, 2026)",
+      "value": "$100 in contributions (as of Dec 28, 2026)",
       "source": "soe-cf-lafayette"
      }
     ]
@@ -74,7 +81,7 @@
     ],
     "raised": [
      {
-      "value": "$200 in contributions (as of Dec 27, 2026)",
+      "value": "$200 in contributions (as of Dec 28, 2026)",
       "source": "soe-cf-lafayette"
      }
     ]
@@ -94,7 +101,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$100 in contributions (as of Dec 27, 2026)",
+      "value": "$100 in contributions (as of Dec 28, 2026)",
       "source": "soe-cf-lafayette"
      }
     ]
@@ -115,7 +122,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$550 in contributions (as of Dec 27, 2026)",
+      "value": "$550 in contributions (as of Dec 28, 2026)",
       "source": "soe-cf-lafayette"
      }
     ]
@@ -136,7 +143,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$50 in contributions (as of Dec 27, 2026)",
+      "value": "$50 in contributions (as of Dec 28, 2026)",
       "source": "soe-cf-lafayette"
      }
     ]
@@ -157,7 +164,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$2,320 in contributions (as of Dec 27, 2026)",
+      "value": "$2,320 in contributions (as of Dec 28, 2026)",
       "source": "soe-cf-lafayette"
      }
     ]
@@ -178,7 +185,7 @@
    "claims": {
     "raised": [
      {
-      "value": "$2,500 in contributions, plus $200 in-kind (as of Dec 27, 2026)",
+      "value": "$2,500 in contributions, plus $200 in-kind (as of Dec 28, 2026)",
       "source": "soe-cf-lafayette"
      }
     ]
@@ -244,9 +251,12 @@
     "mccray"
    ],
    "sources": [
-    "soe-vf"
+    "soe-vf",
+    "enr-2026p"
    ],
-   "onNovBallot": false
+   "onNovBallot": false,
+   "decided": "Mary Anne McCray (won outright in the Aug 18 primary)",
+   "note": "Mary Anne McCray won outright in the Aug 18 primary with 54.1% (1,031 votes to 873). The county's results list her as Mary Anne Koon McCray."
   },
   {
    "who": "We haven't confirmed which voters get this race. Your sample ballot shows whether it's on yours.",
@@ -258,9 +268,12 @@
     "murphy"
    ],
    "sources": [
-    "soe-vf"
+    "soe-vf",
+    "enr-2026p"
    ],
-   "onNovBallot": false
+   "onNovBallot": false,
+   "decided": "Kristyn Folsom (won outright in the Aug 18 primary)",
+   "note": "Kristyn Folsom won outright in the Aug 18 primary with 57.4% (1,094 votes to 813)."
   }
  ],
  "votes": [],
