@@ -140,6 +140,46 @@
      "detail": "Jim Bagby won the Aug 18 Republican primary with 37.8%."
     }
    }
+  },
+  "lafayette": {
+   "source": {
+    "id": "enr-2026p",
+    "title": "Lafayette County Supervisor of Elections: 2026 primary election results",
+    "url": "https://enr.electionsfl.org/LAF/4033/Summary/",
+    "publisher": "Lafayette County Supervisor of Elections",
+    "tier": 1,
+    "accessed": "2026-12-28"
+   },
+   "races": {
+    "sb-d3": {
+     "decided": "Mary Anne McCray (won outright in the Aug 18 primary)",
+     "detail": "Mary Anne McCray won outright in the Aug 18 primary with 54.1% (1,031 votes to 873). The county's results list her as Mary Anne Koon McCray."
+    },
+    "sb-d5": {
+     "decided": "Kristyn Folsom (won outright in the Aug 18 primary)",
+     "detail": "Kristyn Folsom won outright in the Aug 18 primary with 57.4% (1,094 votes to 813)."
+    }
+   }
+  },
+  "gadsden": {
+   "source": {
+    "id": "enr-2026p",
+    "title": "Gadsden County Supervisor of Elections: 2026 primary election results",
+    "url": "https://enr.electionsfl.org/GAD/4009/Summary/",
+    "publisher": "Gadsden County Supervisor of Elections",
+    "tier": 1,
+    "accessed": "2026-12-28"
+   },
+   "races": {
+    "bcc-d2": {
+     "decided": "Alonzetta Simpkins (won the Aug 18 Democratic primary; the seat was not on the Nov 3 ballot)",
+     "detail": "Alonzetta Simpkins won the Aug 18 Democratic primary with 63.7%. The county's results list her as Alonzetta Johnson-Simpkins."
+    },
+    "sb-d4": {
+     "decided": "Charlie Frost (won outright in the Aug 18 primary)",
+     "detail": "Charlie Frost won outright in the Aug 18 primary with 52.6% (1,066 votes to 962)."
+    }
+   }
   }
  }
 }

@@ -212,5 +212,23 @@
   "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
   "why": "Both counties' elections offices now label their 2026 General Election results \"OFFICIAL RESULTS\" on their home pages (on Dec 7 both still said \"UNOFFICIAL RESULTS\").",
   "source": "https://www.soecharlottecountyfl.gov/"
+ },
+ {
+  "date": "2026-12-28",
+  "county": "highlands",
+  "subject": "Results status in Highlands County",
+  "before": "Labeled \"unofficial\".",
+  "after": "Labeled official, and certified winners whose terms have begun are now shown as in office. Vote counts did not change.",
+  "why": "The Highlands County elections office's home page now lists its 2026 General Election results under the heading \"OFFICIAL RESULTS\" (on Dec 14 we found no 2026 notice).",
+  "source": "https://www.votehighlands.gov/"
+ },
+ {
+  "date": "2026-12-28",
+  "county": null,
+  "subject": "Seats settled in the August primary in Lafayette and Gadsden counties",
+  "before": "Lafayette School Board Districts 3 and 5 and Gadsden County Commission District 2 and School Board District 4 showed no winner.",
+  "after": "Each now shows the winner from the county's Aug 18 primary results (Mary Anne McCray, Kristyn Folsom, Alonzetta Simpkins and Charlie Frost), listed as in office from the start of the term.",
+  "why": "None of these seats was on the Nov 3 ballot, so the November results couldn't show who won. Lafayette's and Gadsden's primary results pages do.",
+  "source": "https://enr.electionsfl.org/GAD/4009/Summary/"
  }
 ]

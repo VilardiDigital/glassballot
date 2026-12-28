@@ -66,6 +66,14 @@ Around elections it is a ballot guide, then a results guide.
       highlands, holmes, lafayette, liberty, osceola, sarasota, suwannee, union, walton, washington. Walton's results,
       notices and canvassing board pages and Hendry's home page had nothing on Dec 21. Hardee's results page was last
       updated Dec 4 (most others Nov 13 to 16); worth a look.
+      Done Dec 28: Highlands (home page now heads its results link "OFFICIAL RESULTS"; nothing on Dec 14). Logged on
+      /corrections. 16 left: baker, bay, franklin, gadsden, gulf, hardee, hendry, holmes, lafayette, liberty, osceola,
+      sarasota, suwannee, union, walton, washington. Checked Dec 28 with nothing found: Hendry (home and archived
+      results pages), Hardee (election reports page has only 2024 files), Sarasota (home page), Osceola (Clarity page
+      unchanged since Nov 17; results and canvassing board pages say nothing). bayvotes.gov wouldn't load in the browser.
+      Franklin's "Post Election Audit" notice gives the audit date as Oct 10, 2026, which can't be right for a Nov 3
+      election, so it doesn't count. floridaelectionwatch.gov heads its 2026 General pages "Official Election Results",
+      but that covers state and federal contests, not each county's local races.
       Leads: WGCU (Nov 17) reports Charlotte, Sarasota, DeSoto, Okeechobee, Glades, Highlands and Hendry also
       certified, but news isn't enough; find each SOE's own notice. sarasotavotes.gov's News Flash had nothing.
 - [x] **Pinellas School Board D3 recount.** No recount: Dawn Peters told the elections office she would not contest
@@ -102,7 +110,13 @@ Around elections it is a ballot guide, then a results guide.
       spelling alone. The November path now also retires a seat holder who wasn't on the ballot (Cepeda, Campbell), and the officials page lists only people in office, with a "Left office" section. 193 winners seated and 45 predecessors retired in 62 counties; Hernando's reviewed seed got
       `decided` for BCC D2, SB D1, SB D3. Logged on /corrections. Left over: Hardee (all five seats), Lafayette (all
       five) and Gadsden BCC D2 / SB D4 have no winner recorded at all; check their primary results and add them to
-      data/decided_2026.json. St. Johns school board names carry "(N/P)" from the county list.
+      data/decided_2026.json. Done Dec 28: Lafayette SB D3 and D5 and Gadsden BCC D2 and SB D4 added from the counties'
+      Aug 18 primary results (logged on /corrections). Still open: Lafayette BCC D2 (Byrd), BCC D4 (Adams) and SB D1
+      (Driver) each have one candidate on the county's list but no race on either ballot; confirm they qualified
+      unopposed (a qualified-candidates list from the SOE) before seating them. Hardee has no primary in
+      data/enr_ids.json and no local races in its Nov 3 results; its "2026 Local Qualified Candidates" PDF
+      (hardeeflvotes.gov/wp-content/uploads/2026/06/2026-Local-Qualified-Candidates-06122026.pdf) wouldn't open in the
+      browser or download on Dec 28. BCC D4 has two candidates (Bergens, Melendy), so look for a Hardee primary too. St. Johns school board names carry "(N/P)" from the county list.
 - [x] **Calhoun counts blank ballots.** Done Dec 21: split_blank() in pipeline/sources/results.py takes over- and
       undervote rows (party "STATS") out of the candidate list and total when results are merged; race pages show them in
       a note under the race. The county's counts and percentages are unchanged. Only Calhoun does this today.
@@ -171,3 +185,8 @@ Each weekly check-in adds one short dated line here: what it checked, what it fi
   Legistar 403 for all 10 counties (votes still frozen at Dec 6; needs the owner) and "districts pull failed" (state
   TLS). Live site loads; Pinellas, Hillsborough, Pasco, Hernando updated Dec 20. Calhoun over/undervotes now shown apart
   from candidates. Charlotte and Gilchrist now official (17 left). Dec pushes so far: about 25; repo public.
+- 2026-12-28: Nightly runs succeeded every day Dec 21 to 27 (Dec 28 not yet run at check time). Same expected failures:
+  Legistar 403 for all 10 counties (votes frozen at Dec 6 for three weeks now; needs the owner) and "districts pull
+  failed" (state TLS). Live site loads; Hillsborough, Pasco, Hernando updated Dec 27, Pinellas Nov 27 (certified).
+  Highlands now official (16 left). Seated four August primary winners in Lafayette and Gadsden. Dec pushes: 33,
+  Nov: 161; repo public. Last correction before today: Dec 21.
